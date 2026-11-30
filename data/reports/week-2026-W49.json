@@ -1,0 +1,482 @@
+{
+ "key": "2026-W49",
+ "label": "周报",
+ "type": "week",
+ "date_from": "2026-11-30",
+ "date_to": "2026-11-30",
+ "days": 1,
+ "dates": [
+  "2026-11-30"
+ ],
+ "avg_mood": -1.1,
+ "mood_series": [
+  {
+   "date": "2026-11-30",
+   "mood": -1.1
+  }
+ ],
+ "keywords": [
+  {
+   "word": "程序",
+   "count": 103,
+   "weight": 1.0
+  },
+  {
+   "word": "微信",
+   "count": 93,
+   "weight": 0.903
+  },
+  {
+   "word": "事儿",
+   "count": 93,
+   "weight": 0.903
+  },
+  {
+   "word": "基金",
+   "count": 73,
+   "weight": 0.709
+  },
+  {
+   "word": "信息",
+   "count": 54,
+   "weight": 0.524
+  },
+  {
+   "word": "整理",
+   "count": 49,
+   "weight": 0.476
+  },
+  {
+   "word": "产品",
+   "count": 49,
+   "weight": 0.476
+  },
+  {
+   "word": "股票",
+   "count": 40,
+   "weight": 0.388
+  },
+  {
+   "word": "销售",
+   "count": 37,
+   "weight": 0.359
+  },
+  {
+   "word": "比例",
+   "count": 33,
+   "weight": 0.32
+  },
+  {
+   "word": "客户",
+   "count": 33,
+   "weight": 0.32
+  },
+  {
+   "word": "账户",
+   "count": 32,
+   "weight": 0.311
+  },
+  {
+   "word": "机制",
+   "count": 31,
+   "weight": 0.301
+  },
+  {
+   "word": "核心",
+   "count": 30,
+   "weight": 0.291
+  },
+  {
+   "word": "管理费",
+   "count": 28,
+   "weight": 0.272
+  },
+  {
+   "word": "实际",
+   "count": 27,
+   "weight": 0.262
+  },
+  {
+   "word": "交易",
+   "count": 27,
+   "weight": 0.262
+  },
+  {
+   "word": "平台",
+   "count": 26,
+   "weight": 0.252
+  },
+  {
+   "word": "资料",
+   "count": 26,
+   "weight": 0.252
+  },
+  {
+   "word": "口径",
+   "count": 26,
+   "weight": 0.252
+  },
+  {
+   "word": "个人",
+   "count": 26,
+   "weight": 0.252
+  },
+  {
+   "word": "材料",
+   "count": 25,
+   "weight": 0.243
+  },
+  {
+   "word": "费率",
+   "count": 25,
+   "weight": 0.243
+  },
+  {
+   "word": "设备",
+   "count": 24,
+   "weight": 0.233
+  },
+  {
+   "word": "价格",
+   "count": 24,
+   "weight": 0.233
+  },
+  {
+   "word": "服务费",
+   "count": 24,
+   "weight": 0.233
+  },
+  {
+   "word": "版权",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "商业用途",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "正文",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "指数",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "费用",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "彩票",
+   "count": 23,
+   "weight": 0.223
+  },
+  {
+   "word": "收益",
+   "count": 22,
+   "weight": 0.214
+  },
+  {
+   "word": "公告",
+   "count": 21,
+   "weight": 0.204
+  },
+  {
+   "word": "风险",
+   "count": 20,
+   "weight": 0.194
+  },
+  {
+   "word": "机构",
+   "count": 20,
+   "weight": 0.194
+  },
+  {
+   "word": "年度",
+   "count": 20,
+   "weight": 0.194
+  },
+  {
+   "word": "工程",
+   "count": 19,
+   "weight": 0.184
+  },
+  {
+   "word": "电价",
+   "count": 19,
+   "weight": 0.184
+  },
+  {
+   "word": "电量",
+   "count": 19,
+   "weight": 0.184
+  },
+  {
+   "word": "轮胎",
+   "count": 19,
+   "weight": 0.184
+  },
+  {
+   "word": "供水",
+   "count": 18,
+   "weight": 0.175
+  },
+  {
+   "word": "波动",
+   "count": 18,
+   "weight": 0.175
+  },
+  {
+   "word": "调查",
+   "count": 17,
+   "weight": 0.165
+  },
+  {
+   "word": "订单",
+   "count": 17,
+   "weight": 0.165
+  },
+  {
+   "word": "数字",
+   "count": 17,
+   "weight": 0.165
+  },
+  {
+   "word": "涨价",
+   "count": 17,
+   "weight": 0.165
+  },
+  {
+   "word": "成本",
+   "count": 16,
+   "weight": 0.155
+  },
+  {
+   "word": "资金",
+   "count": 16,
+   "weight": 0.155
+  },
+  {
+   "word": "手机号",
+   "count": 16,
+   "weight": 0.155
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "纳斯达克100",
+   "avg_score": 36.0,
+   "max_score": 36.0,
+   "min_score": 36.0,
+   "news_count": 1
+  },
+  {
+   "sector": "PCB",
+   "avg_score": 29.3,
+   "max_score": 29.3,
+   "min_score": 29.3,
+   "news_count": 6
+  },
+  {
+   "sector": "中证A500",
+   "avg_score": 5.2,
+   "max_score": 5.2,
+   "min_score": 5.2,
+   "news_count": 14
+  },
+  {
+   "sector": "固收+",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "港股创新药",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "中证红利低波",
+   "avg_score": -11.8,
+   "max_score": -11.8,
+   "min_score": -11.8,
+   "news_count": 6
+  }
+ ],
+ "nav_series": [
+  {
+   "date": "2026-11-30",
+   "total": 4444.55,
+   "earn": -980.88,
+   "today_income": 118.82
+  }
+ ],
+ "holding_change": [
+  {
+   "code": "021000",
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "sector": "纳斯达克100",
+   "money": 1672.18,
+   "weight": 37.62,
+   "earn_pct": -11.99,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "022459",
+   "name": "易方达中证A500ETF联接A",
+   "sector": "中证A500",
+   "money": 1113.88,
+   "weight": 25.06,
+   "earn_pct": -13.19,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "720001",
+   "name": "财通价值动量混合A",
+   "sector": "PCB",
+   "money": 902.4,
+   "weight": 20.3,
+   "earn_pct": -37.93,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "019671",
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "sector": "港股创新药",
+   "money": 273.97,
+   "weight": 6.16,
+   "earn_pct": -8.68,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "007466",
+   "name": "华泰柏瑞中证红利低波ETF联接A",
+   "sector": "中证红利低波",
+   "money": 256.0,
+   "weight": 5.76,
+   "earn_pct": 3.65,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "000143",
+   "name": "鹏华双债加利债券A",
+   "sector": "固收+",
+   "money": 226.12,
+   "weight": 5.09,
+   "earn_pct": -6.39,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  }
+ ],
+ "advice_consistency": [
+  {
+   "name": "财通价值动量混合A",
+   "dominant": "可考虑加仓",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "可考虑加仓": 1
+   }
+  },
+  {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "鹏华双债加利债券A",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "华泰柏瑞中证红利低波ETF联接A",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "易方达中证A500ETF联接A",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  }
+ ],
+ "top_events": [
+  {
+   "date": "2026-11-30",
+   "title": "具身智能前5月收入增22.4%：整机跑得快，核心零部件只增6.8%",
+   "heat": 88.0,
+   "sentiment": 8,
+   "category": "财经"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "中国药企一年引进海外管线超20亿美元：从卖管线走向全球买药",
+   "heat": 91.0,
+   "sentiment": 6,
+   "category": "财经"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "评论区留言后，绑定手机号每条8.5元被卖：“精准获客”成了个人信息黑产的门面",
+   "heat": 93.0,
+   "sentiment": -5,
+   "category": "时政"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "黑客抢专家号、改电子秤、盗AI算力：代码已经伸进挂号、称重和企业账单",
+   "heat": 91.0,
+   "sentiment": -5,
+   "category": "时政"
+  }
+ ],
+ "stats": {
+  "news_total": 23,
+  "xwlb_total": 0
+ },
+ "generated_at": "2026-11-30T06:13:20",
+ "type_label": "周报"
+}

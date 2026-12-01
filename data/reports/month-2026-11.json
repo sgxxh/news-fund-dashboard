@@ -33,7 +33,7 @@
   "2026-11-29",
   "2026-11-30"
  ],
- "avg_mood": 6.0,
+ "avg_mood": 6.2,
  "mood_series": [
   {
    "date": "2026-11-01",
@@ -137,99 +137,104 @@
   },
   {
    "date": "2026-11-30",
-   "mood": -1.1
+   "mood": 3.7
   }
  ],
  "keywords": [
   {
    "word": "程序",
-   "count": 2378,
+   "count": 2382,
    "weight": 1.0
   },
   {
    "word": "微信",
-   "count": 2196,
-   "weight": 0.923
+   "count": 2201,
+   "weight": 0.924
   },
   {
    "word": "事儿",
-   "count": 2162,
-   "weight": 0.909
+   "count": 2167,
+   "weight": 0.91
   },
   {
    "word": "信息",
-   "count": 1224,
-   "weight": 0.515
+   "count": 1230,
+   "weight": 0.516
+  },
+  {
+   "word": "整理",
+   "count": 1100,
+   "weight": 0.462
   },
   {
    "word": "服务",
    "count": 1099,
-   "weight": 0.462
-  },
-  {
-   "word": "整理",
-   "count": 1098,
-   "weight": 0.462
+   "weight": 0.461
   },
   {
    "word": "平台",
-   "count": 858,
-   "weight": 0.361
+   "count": 855,
+   "weight": 0.359
   },
   {
    "word": "产品",
-   "count": 814,
-   "weight": 0.342
+   "count": 808,
+   "weight": 0.339
   },
   {
    "word": "成本",
-   "count": 737,
-   "weight": 0.31
+   "count": 745,
+   "weight": 0.313
   },
   {
    "word": "风险",
-   "count": 681,
-   "weight": 0.286
+   "count": 684,
+   "weight": 0.287
   },
   {
    "word": "核心",
-   "count": 638,
+   "count": 639,
    "weight": 0.268
   },
   {
    "word": "机构",
-   "count": 565,
-   "weight": 0.238
+   "count": 578,
+   "weight": 0.243
   },
   {
    "word": "价格",
-   "count": 565,
-   "weight": 0.238
+   "count": 574,
+   "weight": 0.241
   },
   {
    "word": "正文",
-   "count": 541,
+   "count": 542,
    "weight": 0.228
   },
   {
    "word": "版权",
-   "count": 537,
+   "count": 538,
    "weight": 0.226
   },
   {
+   "word": "资金",
+   "count": 537,
+   "weight": 0.225
+  },
+  {
    "word": "商业用途",
-   "count": 533,
+   "count": 534,
    "weight": 0.224
   },
   {
-   "word": "资金",
-   "count": 516,
-   "weight": 0.217
+   "word": "银行",
+   "count": 501,
+   "weight": 0.21
   },
   {
-   "word": "银行",
-   "count": 475,
-   "weight": 0.2
+   "word": "订单",
+   "count": 465,
+   "weight": 0.195
   },
   {
    "word": "学校",
@@ -238,18 +243,13 @@
   },
   {
    "word": "设备",
-   "count": 450,
-   "weight": 0.189
-  },
-  {
-   "word": "订单",
-   "count": 439,
-   "weight": 0.185
+   "count": 442,
+   "weight": 0.186
   },
   {
    "word": "国家",
    "count": 437,
-   "weight": 0.184
+   "weight": 0.183
   },
   {
    "word": "管理",
@@ -258,13 +258,13 @@
   },
   {
    "word": "实际",
-   "count": 418,
-   "weight": 0.176
+   "count": 424,
+   "weight": 0.178
   },
   {
    "word": "变化",
-   "count": 414,
-   "weight": 0.174
+   "count": 420,
+   "weight": 0.176
   },
   {
    "word": "影响",
@@ -272,29 +272,24 @@
    "weight": 0.17
   },
   {
-   "word": "规则",
-   "count": 352,
-   "weight": 0.148
-  },
-  {
    "word": "政策",
    "count": 345,
    "weight": 0.145
   },
   {
-   "word": "系统",
-   "count": 315,
-   "weight": 0.132
-  },
-  {
-   "word": "客户",
-   "count": 305,
-   "weight": 0.128
+   "word": "规则",
+   "count": 338,
+   "weight": 0.142
   },
   {
    "word": "安全",
    "count": 304,
    "weight": 0.128
+  },
+  {
+   "word": "系统",
+   "count": 300,
+   "weight": 0.126
   },
   {
    "word": "记录",
@@ -303,18 +298,28 @@
   },
   {
    "word": "交易",
-   "count": 293,
-   "weight": 0.123
+   "count": 298,
+   "weight": 0.125
   },
   {
-   "word": "家庭",
-   "count": 292,
-   "weight": 0.123
+   "word": "客户",
+   "count": 297,
+   "weight": 0.125
   },
   {
    "word": "能力",
-   "count": 276,
-   "weight": 0.116
+   "count": 291,
+   "weight": 0.122
+  },
+  {
+   "word": "家庭",
+   "count": 278,
+   "weight": 0.117
+  },
+  {
+   "word": "学生",
+   "count": 274,
+   "weight": 0.115
   },
   {
    "word": "医保",
@@ -327,7 +332,7 @@
    "weight": 0.11
   },
   {
-   "word": "学生",
+   "word": "资料",
    "count": 250,
    "weight": 0.105
   },
@@ -337,33 +342,33 @@
    "weight": 0.104
   },
   {
-   "word": "资料",
-   "count": 248,
-   "weight": 0.104
+   "word": "利率",
+   "count": 241,
+   "weight": 0.101
   },
   {
    "word": "标准",
    "count": 237,
-   "weight": 0.1
-  },
-  {
-   "word": "口径",
-   "count": 236,
    "weight": 0.099
   },
   {
-   "word": "资产",
-   "count": 232,
-   "weight": 0.098
+   "word": "口径",
+   "count": 235,
+   "weight": 0.099
   },
   {
    "word": "用户",
    "count": 220,
-   "weight": 0.093
+   "weight": 0.092
   },
   {
    "word": "数字",
-   "count": 216,
+   "count": 218,
+   "weight": 0.092
+  },
+  {
+   "word": "资产",
+   "count": 217,
    "weight": 0.091
   },
   {
@@ -382,11 +387,6 @@
    "weight": 0.087
   },
   {
-   "word": "利率",
-   "count": 205,
-   "weight": 0.086
-  },
-  {
    "word": "消费者",
    "count": 203,
    "weight": 0.085
@@ -394,32 +394,32 @@
  ],
  "sectors": [
   {
-   "sector": "纳斯达克100",
-   "avg_score": 9.2,
-   "max_score": 36.0,
-   "min_score": 0.0,
-   "news_count": 7
-  },
-  {
    "sector": "中证A500",
-   "avg_score": 8.9,
+   "avg_score": 9.8,
    "max_score": 39.3,
    "min_score": 0.0,
-   "news_count": 31
-  },
-  {
-   "sector": "PCB",
-   "avg_score": 7.7,
-   "max_score": 29.3,
-   "min_score": 0.0,
-   "news_count": 14
+   "news_count": 17
   },
   {
    "sector": "中证红利低波",
-   "avg_score": 4.7,
+   "avg_score": 8.8,
    "max_score": 35.3,
-   "min_score": -11.8,
-   "news_count": 19
+   "min_score": 0.0,
+   "news_count": 13
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": 2.5,
+   "max_score": 10.2,
+   "min_score": 0.0,
+   "news_count": 6
+  },
+  {
+   "sector": "PCB",
+   "avg_score": 2.4,
+   "max_score": 9.4,
+   "min_score": 0.0,
+   "news_count": 8
   },
   {
    "sector": "固收+",
@@ -460,12 +460,6 @@
    "total": 4444.55,
    "earn": -980.88,
    "today_income": 164.06
-  },
-  {
-   "date": "2026-11-30",
-   "total": 4444.55,
-   "earn": -980.88,
-   "today_income": 118.82
   }
  ],
  "holding_change": [
@@ -511,7 +505,7 @@
   },
   {
    "code": "007466",
-   "name": "华泰柏瑞中证红利低波ETF联接A",
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
    "sector": "中证红利低波",
    "money": 256.0,
    "weight": 5.76,
@@ -534,33 +528,21 @@
   {
    "name": "鹏华双债加利债券A",
    "dominant": "持有偏乐观",
-   "days": 5,
-   "total_days": 5,
+   "days": 4,
+   "total_days": 4,
    "ratio": 100,
    "detail": {
-    "持有偏乐观": 5
-   }
-  },
-  {
-   "name": "广发港股创新药ETF联接(QDII)C",
-   "dominant": "持有偏乐观",
-   "days": 4,
-   "total_days": 5,
-   "ratio": 80,
-   "detail": {
-    "持有偏乐观": 4,
-    "维持观望": 1
+    "持有偏乐观": 4
    }
   },
   {
    "name": "财通价值动量混合A",
    "dominant": "维持观望",
    "days": 4,
-   "total_days": 5,
-   "ratio": 80,
+   "total_days": 4,
+   "ratio": 100,
    "detail": {
-    "维持观望": 4,
-    "可考虑加仓": 1
+    "维持观望": 4
    }
   },
   {
@@ -575,36 +557,36 @@
    }
   },
   {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "持有偏乐观",
+   "days": 3,
+   "total_days": 4,
+   "ratio": 75,
+   "detail": {
+    "持有偏乐观": 3,
+    "维持观望": 1
+   }
+  },
+  {
    "name": "易方达中证A500ETF联接A",
    "dominant": "持有偏谨慎",
    "days": 3,
-   "total_days": 5,
-   "ratio": 60,
+   "total_days": 4,
+   "ratio": 75,
    "detail": {
     "持有偏乐观": 1,
-    "持有偏谨慎": 3,
-    "维持观望": 1
+    "持有偏谨慎": 3
    }
   },
   {
    "name": "南方纳斯达克100指数发起(QDII)I",
    "dominant": "维持观望",
-   "days": 3,
-   "total_days": 5,
-   "ratio": 60,
+   "days": 2,
+   "total_days": 4,
+   "ratio": 50,
    "detail": {
-    "维持观望": 3,
+    "维持观望": 2,
     "持有偏谨慎": 2
-   }
-  },
-  {
-   "name": "华泰柏瑞中证红利低波ETF联接A",
-   "dominant": "维持观望",
-   "days": 1,
-   "total_days": 1,
-   "ratio": 100,
-   "detail": {
-    "维持观望": 1
    }
   }
  ],
@@ -751,9 +733,9 @@
   }
  ],
  "stats": {
-  "news_total": 533,
-  "xwlb_total": 453
+  "news_total": 534,
+  "xwlb_total": 475
  },
- "generated_at": "2026-11-30T06:13:20",
+ "generated_at": "2026-12-01T14:19:23",
  "type_label": "月报"
 }

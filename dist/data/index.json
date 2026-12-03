@@ -2,16 +2,16 @@
  "dates": [
   {
    "date": "2026-12-03",
-   "title": "",
-   "mood": 0,
-   "mood_level": "中性",
-   "news_total": 0,
-   "xwlb_total": 0,
-   "total_money": 4600.77,
-   "total_earn": -824.66,
-   "today_income": -2.96,
-   "today_income_rate": -0.06,
-   "generated_at": ""
+   "title": "12月3日日知录-反垄断严查“全网最低价”、公用事业搭售、排斥外地经营者",
+   "mood": 21.3,
+   "mood_level": "温和偏多",
+   "news_total": 24,
+   "xwlb_total": 23,
+   "total_money": 4590.2,
+   "total_earn": -835.24,
+   "today_income": -10.58,
+   "today_income_rate": -0.23,
+   "generated_at": "2026-12-03T23:47:55"
   },
   {
    "date": "2026-12-02",
@@ -20,11 +20,11 @@
    "mood_level": "中性",
    "news_total": 22,
    "xwlb_total": 30,
-   "total_money": 4600.77,
-   "total_earn": -824.66,
-   "today_income": 48.47,
-   "today_income_rate": 1.06,
-   "generated_at": "2026-12-02T20:07:50"
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-03T23:47:35"
   },
   {
    "date": "2026-12-01",
@@ -1588,5 +1588,5 @@
   }
  ],
  "latest": "2026-12-03",
- "updated_at": "2026-12-03T04:26:05"
+ "updated_at": "2026-12-03T23:47:56"
 }

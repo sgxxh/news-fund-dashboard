@@ -3,16 +3,17 @@
  "label": "周报",
  "type": "week",
  "date_from": "2026-11-30",
- "date_to": "2026-12-04",
- "days": 5,
+ "date_to": "2026-12-06",
+ "days": 6,
  "dates": [
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-06"
  ],
- "avg_mood": 6.1,
+ "avg_mood": 5.3,
  "mood_series": [
   {
    "date": "2026-11-30",
@@ -33,258 +34,262 @@
   {
    "date": "2026-12-04",
    "mood": 5.9
+  },
+  {
+   "date": "2026-12-06",
+   "mood": 1.2
   }
  ],
  "keywords": [
   {
    "word": "程序",
-   "count": 555,
+   "count": 657,
    "weight": 1.0
   },
   {
    "word": "微信",
-   "count": 478,
-   "weight": 0.861
+   "count": 576,
+   "weight": 0.877
   },
   {
    "word": "事儿",
-   "count": 474,
-   "weight": 0.854
+   "count": 572,
+   "weight": 0.871
   },
   {
    "word": "信息",
-   "count": 280,
-   "weight": 0.505
+   "count": 339,
+   "weight": 0.516
   },
   {
    "word": "服务",
-   "count": 248,
-   "weight": 0.447
+   "count": 313,
+   "weight": 0.476
   },
   {
    "word": "整理",
-   "count": 244,
-   "weight": 0.44
+   "count": 293,
+   "weight": 0.446
   },
   {
    "word": "平台",
-   "count": 162,
-   "weight": 0.292
-  },
-  {
-   "word": "机构",
-   "count": 147,
-   "weight": 0.265
-  },
-  {
-   "word": "价格",
-   "count": 144,
-   "weight": 0.259
-  },
-  {
-   "word": "订单",
-   "count": 141,
-   "weight": 0.254
+   "count": 196,
+   "weight": 0.298
   },
   {
    "word": "风险",
-   "count": 140,
-   "weight": 0.252
+   "count": 189,
+   "weight": 0.288
+  },
+  {
+   "word": "订单",
+   "count": 178,
+   "weight": 0.271
+  },
+  {
+   "word": "价格",
+   "count": 171,
+   "weight": 0.26
+  },
+  {
+   "word": "机构",
+   "count": 165,
+   "weight": 0.251
   },
   {
    "word": "核心",
-   "count": 138,
-   "weight": 0.249
-  },
-  {
-   "word": "国家",
-   "count": 126,
-   "weight": 0.227
-  },
-  {
-   "word": "版权",
-   "count": 124,
-   "weight": 0.223
-  },
-  {
-   "word": "正文",
-   "count": 119,
-   "weight": 0.214
-  },
-  {
-   "word": "商业用途",
-   "count": 117,
-   "weight": 0.211
+   "count": 162,
+   "weight": 0.247
   },
   {
    "word": "产品",
-   "count": 115,
-   "weight": 0.207
+   "count": 158,
+   "weight": 0.24
+  },
+  {
+   "word": "版权",
+   "count": 148,
+   "weight": 0.225
+  },
+  {
+   "word": "国家",
+   "count": 147,
+   "weight": 0.224
+  },
+  {
+   "word": "正文",
+   "count": 143,
+   "weight": 0.218
+  },
+  {
+   "word": "商业用途",
+   "count": 141,
+   "weight": 0.215
   },
   {
    "word": "能力",
-   "count": 112,
-   "weight": 0.202
+   "count": 134,
+   "weight": 0.204
+  },
+  {
+   "word": "成本",
+   "count": 131,
+   "weight": 0.199
+  },
+  {
+   "word": "客户",
+   "count": 121,
+   "weight": 0.184
+  },
+  {
+   "word": "规则",
+   "count": 110,
+   "weight": 0.167
+  },
+  {
+   "word": "实际",
+   "count": 98,
+   "weight": 0.149
+  },
+  {
+   "word": "学校",
+   "count": 98,
+   "weight": 0.149
+  },
+  {
+   "word": "设备",
+   "count": 92,
+   "weight": 0.14
   },
   {
    "word": "资料",
    "count": 91,
-   "weight": 0.164
+   "weight": 0.139
   },
   {
    "word": "材料",
    "count": 91,
-   "weight": 0.164
+   "weight": 0.139
   },
   {
    "word": "家庭",
    "count": 91,
-   "weight": 0.164
+   "weight": 0.139
   },
   {
-   "word": "成本",
+   "word": "收费",
+   "count": 91,
+   "weight": 0.139
+  },
+  {
+   "word": "部门",
+   "count": 89,
+   "weight": 0.135
+  },
+  {
+   "word": "口径",
+   "count": 88,
+   "weight": 0.134
+  },
+  {
+   "word": "利率",
    "count": 82,
-   "weight": 0.148
+   "weight": 0.125
   },
   {
-   "word": "客户",
-   "count": 81,
-   "weight": 0.146
+   "word": "变化",
+   "count": 80,
+   "weight": 0.122
+  },
+  {
+   "word": "人员",
+   "count": 80,
+   "weight": 0.122
   },
   {
    "word": "基金",
    "count": 79,
-   "weight": 0.142
+   "weight": 0.12
   },
   {
    "word": "任务",
    "count": 79,
-   "weight": 0.142
+   "weight": 0.12
   },
   {
-   "word": "实际",
-   "count": 77,
-   "weight": 0.139
+   "word": "标准",
+   "count": 79,
+   "weight": 0.12
+  },
+  {
+   "word": "管理",
+   "count": 78,
+   "weight": 0.119
   },
   {
    "word": "数字",
    "count": 77,
-   "weight": 0.139
+   "weight": 0.117
   },
   {
-   "word": "规则",
-   "count": 77,
-   "weight": 0.139
+   "word": "系统",
+   "count": 73,
+   "weight": 0.111
   },
   {
-   "word": "学校",
-   "count": 74,
-   "weight": 0.133
-  },
-  {
-   "word": "设备",
+   "word": "安全",
    "count": 71,
-   "weight": 0.128
+   "weight": 0.108
   },
   {
    "word": "条件",
    "count": 71,
-   "weight": 0.128
+   "weight": 0.108
   },
   {
-   "word": "口径",
+   "word": "银行",
    "count": 69,
-   "weight": 0.124
+   "weight": 0.105
   },
   {
-   "word": "部门",
-   "count": 68,
-   "weight": 0.123
+   "word": "单位",
+   "count": 66,
+   "weight": 0.1
   },
   {
    "word": "老人",
    "count": 66,
-   "weight": 0.119
-  },
-  {
-   "word": "收费",
-   "count": 66,
-   "weight": 0.119
+   "weight": 0.1
   },
   {
    "word": "生产",
    "count": 65,
-   "weight": 0.117
-  },
-  {
-   "word": "变化",
-   "count": 64,
-   "weight": 0.115
-  },
-  {
-   "word": "利率",
-   "count": 60,
-   "weight": 0.108
+   "weight": 0.099
   },
   {
    "word": "交易",
    "count": 60,
-   "weight": 0.108
-  },
-  {
-   "word": "标准",
-   "count": 59,
-   "weight": 0.106
-  },
-  {
-   "word": "系统",
-   "count": 57,
-   "weight": 0.103
+   "weight": 0.091
   },
   {
    "word": "投资",
    "count": 56,
-   "weight": 0.101
+   "weight": 0.085
   },
   {
    "word": "专业",
    "count": 56,
-   "weight": 0.101
-  },
-  {
-   "word": "人员",
-   "count": 55,
-   "weight": 0.099
-  },
-  {
-   "word": "管理",
-   "count": 54,
-   "weight": 0.097
+   "weight": 0.085
   },
   {
    "word": "记录",
    "count": 52,
-   "weight": 0.094
+   "weight": 0.079
   },
   {
    "word": "岗位",
    "count": 52,
-   "weight": 0.094
-  },
-  {
-   "word": "政府",
-   "count": 50,
-   "weight": 0.09
-  },
-  {
-   "word": "学生",
-   "count": 48,
-   "weight": 0.086
-  },
-  {
-   "word": "银行",
-   "count": 47,
-   "weight": 0.085
+   "weight": 0.079
   }
  ],
  "sectors": [
@@ -465,6 +470,20 @@
  ],
  "top_events": [
   {
+   "date": "2026-12-06",
+   "title": "德国天然气库存提前五周跌破50%：寒冬会先挤压工业成本",
+   "heat": 97.0,
+   "sentiment": -13,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "霍尔木兹5艘油轮起火，沙特同时反击胡塞：油价风险先从运费和保险传来",
+   "heat": 98.0,
+   "sentiment": -12,
+   "category": "财经"
+  },
+  {
    "date": "2026-12-03",
    "title": "NAND五强营收增长25.2%：AI服务器拿走高端产能，手机电脑厂商先吃成本",
    "heat": 95.0,
@@ -507,11 +526,25 @@
    "category": "财经"
   },
   {
+   "date": "2026-12-06",
+   "title": "2亿灵活就业者面对一张全额社保账单：参保设计要先分清收入和责任",
+   "heat": 98.0,
+   "sentiment": 5,
+   "category": "时政"
+  },
+  {
    "date": "2026-11-30",
    "title": "具身智能前5月收入增22.4%：整机跑得快，核心零部件只增6.8%",
    "heat": 88.0,
    "sentiment": 8,
    "category": "财经"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "“小巨人”超过1.9万家：称号扩容后，稀缺的是链主复购和现金回款",
+   "heat": 91.0,
+   "sentiment": 7,
+   "category": "科技"
   },
   {
    "date": "2026-12-01",
@@ -575,40 +608,12 @@
    "heat": 89.0,
    "sentiment": 6,
    "category": "财经"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "涉企乱收费有了统一处理办法，多收费用可责令退还",
-   "heat": 98.0,
-   "sentiment": -3,
-   "category": "时政"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "黑客抢专家号、改电子秤、盗AI算力：代码已经伸进挂号、称重和企业账单",
-   "heat": 91.0,
-   "sentiment": -5,
-   "category": "时政"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "纪事| 中国药企在全球研发链条上换了位置：从卖出管线到接手研发",
-   "heat": 91.0,
-   "sentiment": 4,
-   "category": "纪事"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "浮动费率基金增至200只：亏10%少收600元，剩下的跌幅仍由你承担",
-   "heat": 90.0,
-   "sentiment": -4,
-   "category": "财经"
   }
  ],
  "stats": {
-  "news_total": 117,
-  "xwlb_total": 119
+  "news_total": 141,
+  "xwlb_total": 138
  },
- "generated_at": "2026-12-04T12:58:42",
+ "generated_at": "2026-12-07T06:16:38",
  "type_label": "周报"
 }

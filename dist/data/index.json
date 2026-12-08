@@ -7,10 +7,10 @@
    "mood_level": "偏多",
    "news_total": 21,
    "xwlb_total": 0,
-   "total_money": 4439.95,
-   "total_earn": -985.48,
-   "today_income": 2.98,
-   "today_income_rate": 0.07,
+   "total_money": 4441.9,
+   "total_earn": -982.78,
+   "today_income": 2.73,
+   "today_income_rate": 0.06,
    "generated_at": "2026-12-08T09:51:54"
   },
   {
@@ -1640,5 +1640,5 @@
   }
  ],
  "latest": "2026-12-08",
- "updated_at": "2026-12-08T09:51:54"
+ "updated_at": "2026-12-08T12:30:58"
 }

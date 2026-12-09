@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-08",
-   "title": "12月8日日知录-政治局会议部署投资止跌回稳：钱已到位，投资为何还在下滑？",
-   "mood": 43.7,
-   "mood_level": "偏多",
-   "news_total": 21,
+   "date": "2026-12-09",
+   "title": "12月9日日知录-车机数据正式进入理赔！北京上线国内首个智能网联车险",
+   "mood": -12.2,
+   "mood_level": "温和偏空",
+   "news_total": 22,
    "xwlb_total": 0,
    "total_money": 4441.9,
    "total_earn": -982.78,
-   "today_income": 2.73,
-   "today_income_rate": 0.06,
-   "generated_at": "2026-12-08T09:51:54"
+   "today_income": -15.34,
+   "today_income_rate": -0.35,
+   "generated_at": "2026-12-09T09:41:44"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "12月8日日知录-政治局会议部署投资止跌回稳：钱已到位，投资为何还在下滑？",
+   "mood": 31.2,
+   "mood_level": "温和偏多",
+   "news_total": 21,
+   "xwlb_total": 15,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-09T09:41:17"
   },
   {
    "date": "2026-12-07",
@@ -1639,6 +1652,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-08",
- "updated_at": "2026-12-08T16:03:58"
+ "latest": "2026-12-09",
+ "updated_at": "2026-12-09T09:41:44"
 }

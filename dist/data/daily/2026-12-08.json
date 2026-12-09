@@ -1,154 +1,13 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T09:51:54",
+ "generated_at": "2026-12-09T09:41:17",
  "session": "auto",
  "digest_title": "12月8日日知录-政治局会议部署投资止跌回稳：钱已到位，投资为何还在下滑？",
  "funds": {
-  "ok": true,
-  "reason": "",
-  "summary": {
-   "hold_cost": 5424.69,
-   "today_income": 2.73,
-   "today_income_rate": 0.06,
-   "total_money": 4441.9,
-   "total_earn": -982.78,
-   "count": 6,
-   "total_earn_pct": -18.12
-  },
-  "holdings": [
-   {
-    "account": "默认",
-    "fund_id": "23918",
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "money": 1697.43,
-    "earn": -202.62,
-    "earn_pct": -10.66,
-    "share": 830.73,
-    "cost": 2.2872,
-    "category": 3,
-    "nav": 2.0433,
-    "day_pct": -1.51,
-    "nav_date": "2026-12-08",
-    "est_pct": -1.51,
-    "est_date": "2026-12-07",
-    "year_pct": 1.26,
-    "sector": "纳斯达克100",
-    "sector_pct": 0.07,
-    "market_type": "us",
-    "weight": 38.21
-   },
-   {
-    "account": "默认",
-    "fund_id": "25645",
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "money": 1111.42,
-    "earn": -171.67,
-    "earn_pct": -13.38,
-    "share": 1022.47,
-    "cost": 1.2549,
-    "category": 3,
-    "nav": 1.087,
-    "day_pct": 0.98,
-    "nav_date": "2026-12-08",
-    "est_pct": 0.98,
-    "est_date": "2026-12-08",
-    "year_pct": -12.55,
-    "sector": "中证A500",
-    "sector_pct": 1.01,
-    "market_type": "ch",
-    "weight": 25.02
-   },
-   {
-    "account": "默认",
-    "fund_id": "138",
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "money": 856.48,
-    "earn": -597.27,
-    "earn_pct": -41.08,
-    "share": 98.13,
-    "cost": 14.8145,
-    "category": 1,
-    "nav": 8.728,
-    "day_pct": 1.26,
-    "nav_date": "2026-12-08",
-    "est_pct": 1.26,
-    "est_date": "2026-12-08",
-    "year_pct": 4.78,
-    "sector": "PCB",
-    "sector_pct": 1.85,
-    "market_type": "ch",
-    "weight": 19.28
-   },
-   {
-    "account": "默认",
-    "fund_id": "22504",
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "money": 294.07,
-    "earn": -5.93,
-    "earn_pct": -1.98,
-    "share": 222.85,
-    "cost": 1.34619699,
-    "category": 6,
-    "nav": 1.3196,
-    "day_pct": 2.3,
-    "nav_date": "2026-12-08",
-    "est_pct": 2.3,
-    "est_date": "2026-12-08",
-    "year_pct": 2.81,
-    "sector": "港股创新药",
-    "sector_pct": 2.57,
-    "market_type": "hk",
-    "weight": 6.62
-   },
-   {
-    "account": "默认",
-    "fund_id": "5773",
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
-    "money": 254.62,
-    "earn": 8.38,
-    "earn_pct": 3.4,
-    "share": 150.67,
-    "cost": 1.6342938,
-    "category": 3,
-    "nav": 1.6899,
-    "day_pct": -0.26,
-    "nav_date": "2026-12-08",
-    "est_pct": -0.26,
-    "est_date": "2026-12-08",
-    "year_pct": 6.05,
-    "sector": "中证红利低波",
-    "sector_pct": -0.3,
-    "market_type": "ch",
-    "weight": 5.73
-   },
-   {
-    "account": "默认",
-    "fund_id": "11353",
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "money": 227.88,
-    "earn": -13.67,
-    "earn_pct": -5.66,
-    "share": 109.78,
-    "cost": 2.20030971,
-    "category": 2,
-    "nav": 2.0758,
-    "day_pct": 0.62,
-    "nav_date": "2026-12-08",
-    "est_pct": 0.62,
-    "est_date": "2026-12-08",
-    "year_pct": -0.39,
-    "sector": "固收+",
-    "sector_pct": 0.24,
-    "market_type": "ch",
-    "weight": 5.13
-   }
-  ],
+  "ok": false,
+  "reason": "HISTORICAL_NO_SNAPSHOT",
+  "summary": {},
+  "holdings": [],
   "index": []
  },
  "analysis": {
@@ -454,401 +313,18 @@
     "weight": 0.176
    }
   ],
-  "market_mood": 43.7,
-  "market_mood_level": "偏多",
-  "sector_impacts": {
-   "PCB": {
-    "sector": "PCB",
-    "news_count": 10,
-    "score": 57.1,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "全球百强军工收入升至7660亿美元：AI公司首次进榜，收入入口扩到自治系统与指挥软件",
-      "sentiment": 8,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "新高",
-       "加快",
-       "支持"
-      ]
-     },
-     {
-      "title": "欧盟通过新版并购指南：2027年起，赴欧交易先算研发、规模与供应链",
-      "sentiment": 6,
-      "heat": 90.0,
-      "hits": [
-       "扩大",
-       "支持",
-       "签约",
-       "创新"
-      ]
-     },
-     {
-      "title": "特斯拉6.4万元套件开通、小鹏定下2027年订阅：车企开始把免费智驾用户变成付费用户",
-      "sentiment": 4,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "支持",
-       "合作"
-      ]
-     },
-     {
-      "title": "我国国家标准物质突破2万项：医疗、环保和芯片检测要补高端标尺",
-      "sentiment": 4,
-      "heat": 72.0,
-      "hits": [
-       "突破",
-       "领先",
-       "提升"
-      ]
-     }
-    ]
-   },
-   "中证A500": {
-    "sector": "中证A500",
-    "news_count": 11,
-    "score": 53.9,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "全球百强军工收入升至7660亿美元：AI公司首次进榜，收入入口扩到自治系统与指挥软件",
-      "sentiment": 8,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "新高",
-       "加快",
-       "支持"
-      ]
-     },
-     {
-      "title": "一个月三次加码稳市：国家队、类平准基金之后，稳市场写入2027年部署",
-      "sentiment": 7,
-      "heat": 95.0,
-      "hits": [
-       "上涨",
-       "盈利",
-       "上市",
-       "回购"
-      ]
-     },
-     {
-      "title": "重庆出台民间投资26条：部分政企合作项目可由民企独资，经营权和现金流决定机会",
-      "sentiment": 6,
-      "heat": 90.0,
-      "hits": [
-       "支持",
-       "盈利",
-       "合作",
-       "开放"
-      ]
-     },
-     {
-      "title": "欧盟通过新版并购指南：2027年起，赴欧交易先算研发、规模与供应链",
-      "sentiment": 6,
-      "heat": 90.0,
-      "hits": [
-       "扩大",
-       "支持",
-       "签约",
-       "创新"
-      ]
-     }
-    ]
-   },
-   "中证红利低波": {
-    "sector": "中证红利低波",
-    "news_count": 12,
-    "score": 56.9,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "全球百强军工收入升至7660亿美元：AI公司首次进榜，收入入口扩到自治系统与指挥软件",
-      "sentiment": 8,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "新高",
-       "加快",
-       "支持"
-      ]
-     },
-     {
-      "title": "一个月三次加码稳市：国家队、类平准基金之后，稳市场写入2027年部署",
-      "sentiment": 7,
-      "heat": 95.0,
-      "hits": [
-       "上涨",
-       "盈利",
-       "上市",
-       "回购"
-      ]
-     },
-     {
-      "title": "重庆出台民间投资26条：部分政企合作项目可由民企独资，经营权和现金流决定机会",
-      "sentiment": 6,
-      "heat": 90.0,
-      "hits": [
-       "支持",
-       "盈利",
-       "合作",
-       "开放"
-      ]
-     },
-     {
-      "title": "欧盟通过新版并购指南：2027年起，赴欧交易先算研发、规模与供应链",
-      "sentiment": 6,
-      "heat": 90.0,
-      "hits": [
-       "扩大",
-       "支持",
-       "签约",
-       "创新"
-      ]
-     }
-    ]
-   },
-   "固收+": {
-    "sector": "固收+",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "港股创新药": {
-    "sector": "港股创新药",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "纳斯达克100": {
-    "sector": "纳斯达克100",
-    "news_count": 4,
-    "score": 81.0,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "全球百强军工收入升至7660亿美元：AI公司首次进榜，收入入口扩到自治系统与指挥软件",
-      "sentiment": 8,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "新高",
-       "加快",
-       "支持"
-      ]
-     },
-     {
-      "title": "特斯拉6.4万元套件开通、小鹏定下2027年订阅：车企开始把免费智驾用户变成付费用户",
-      "sentiment": 4,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "支持",
-       "合作"
-      ]
-     },
-     {
-      "title": "特斯拉与SpaceX终止合并谈判：特斯拉一天跌10%，并购溢价先被市场拿走",
-      "sentiment": 3,
-      "heat": 94.0,
-      "hits": [
-       "增长",
-       "盈利",
-       "合作",
-       "上市"
-      ]
-     },
-     {
-      "title": "日本三季度实际GDP年率下修至-0.8%：日银加息更难走快",
-      "sentiment": 3,
-      "heat": 86.0,
-      "hits": [
-       "增长",
-       "上涨",
-       "复苏",
-       "扩大"
-      ]
-     }
-    ]
-   }
-  },
-  "advices": [
-   {
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
-    "sector": "中证红利低波",
-    "weight": 5.77,
-    "tiny": false,
-    "earn_pct": 3.66,
-    "day_pct": 0.4,
-    "year_pct": 6.05,
-    "news_score": 56.9,
-    "news_count": 12,
-    "news_level": "偏多",
-    "momentum": 17.9,
-    "deviation": 65.4,
-    "total_score": 46.9,
-    "action": "可考虑加仓",
-    "reason": "板块命中 12 条相关新闻，消息面偏多；动量中性；仓位占比 5.8% 偏低"
-   },
-   {
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "sector": "PCB",
-    "weight": 19.05,
-    "tiny": false,
-    "earn_pct": -41.82,
-    "day_pct": -4.49,
-    "year_pct": 4.78,
-    "news_score": 57.1,
-    "news_count": 10,
-    "news_level": "偏多",
-    "momentum": -16.1,
-    "deviation": -14.3,
-    "total_score": 28.9,
-    "action": "持有偏乐观",
-    "reason": "板块命中 10 条相关新闻，消息面偏多；动量中性；浮亏 -41.8%，关注补仓成本"
-   },
-   {
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "sector": "中证A500",
-    "weight": 24.79,
-    "tiny": false,
-    "earn_pct": -14.22,
-    "day_pct": -0.41,
-    "year_pct": -12.55,
-    "news_score": 53.9,
-    "news_count": 11,
-    "news_level": "偏多",
-    "momentum": -31.8,
-    "deviation": -48.7,
-    "total_score": 15.7,
-    "action": "持有偏乐观",
-    "reason": "板块命中 11 条相关新闻，消息面偏多；中期动量走弱；仓位占比 24.8% 偏集中；浮亏 -14.2%，关注补仓成本"
-   },
-   {
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "sector": "港股创新药",
-    "weight": 6.47,
-    "tiny": false,
-    "earn_pct": -4.18,
-    "day_pct": 0.45,
-    "year_pct": 2.81,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": 11.0,
-    "deviation": 61.2,
-    "total_score": 15.5,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 6.5% 偏低"
-   },
-   {
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "sector": "纳斯达克100",
-    "weight": 38.82,
-    "tiny": false,
-    "earn_pct": -9.29,
-    "day_pct": -2.46,
-    "year_pct": 1.26,
-    "news_score": 81.0,
-    "news_count": 4,
-    "news_level": "偏多",
-    "momentum": -17.3,
-    "deviation": -100,
-    "total_score": 15.3,
-    "action": "持有偏乐观",
-    "reason": "板块命中 4 条相关新闻，消息面偏多；动量中性；仓位占比 38.8% 偏集中；浮亏 -9.3%，关注补仓成本"
-   },
-   {
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "sector": "固收+",
-    "weight": 5.1,
-    "tiny": false,
-    "earn_pct": -6.24,
-    "day_pct": -0.36,
-    "year_pct": -0.39,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": -4.5,
-    "deviation": 69.4,
-    "total_score": 12.5,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 5.1% 偏低"
-   }
-  ],
-  "forecast": [
-   {
-    "sector": "纳斯达克100",
-    "bias": "看多",
-    "prob": 68,
-    "confidence": "中",
-    "news_count": 4,
-    "blend": 50.3,
-    "note": "消息面 +81 / 中期动量 +4"
-   },
-   {
-    "sector": "中证红利低波",
-    "bias": "看多",
-    "prob": 65,
-    "confidence": "高",
-    "news_count": 12,
-    "blend": 42.1,
-    "note": "消息面 +57 / 中期动量 +20"
-   },
-   {
-    "sector": "PCB",
-    "bias": "看多",
-    "prob": 64,
-    "confidence": "高",
-    "news_count": 10,
-    "blend": 40.6,
-    "note": "消息面 +57 / 中期动量 +16"
-   },
-   {
-    "sector": "中证A500",
-    "bias": "偏多震荡",
-    "prob": 55,
-    "confidence": "高",
-    "news_count": 11,
-    "blend": 16.5,
-    "note": "消息面 +54 / 中期动量 -40"
-   },
-   {
-    "sector": "港股创新药",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": 3.7,
-    "note": "消息面 +0 / 中期动量 +9"
-   },
-   {
-    "sector": "固收+",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": -0.5,
-    "note": "消息面 +0 / 中期动量 -1"
-   }
-  ],
+  "market_mood": 31.2,
+  "market_mood_level": "温和偏多",
+  "sector_impacts": {},
+  "advices": [],
+  "forecast": [],
   "category_dist": {
    "时政": 9,
    "话题": 1,
    "财经": 9,
    "纪事": 1,
-   "科技": 1
+   "科技": 1,
+   "新闻联播": 15
   },
   "top_news": [
    {
@@ -1046,7 +522,7 @@
    },
    {
     "id": 29239,
-    "title": "来源：微信小程序「晓事儿」｜京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
+    "title": "京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】生物类似药集采允许医院按厂牌填报需求，让真实用药习惯进入采购入口。患者最终使用哪个产品，仍要经过中选、医院采购和医生处方。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 96.0,
@@ -1244,7 +720,7 @@
    },
    {
     "id": 29263,
-    "title": "纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
+    "title": "来源：微信小程序「晓事儿」｜纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【纪事金句】17年来，她一直在追问同一件事：那个深夜看到的信号，究竟是什么。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "纪事",
     "heat": 94.0,
@@ -1351,7 +827,7 @@
    },
    {
     "id": 29239,
-    "title": "来源：微信小程序「晓事儿」｜京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
+    "title": "京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】生物类似药集采允许医院按厂牌填报需求，让真实用药习惯进入采购入口。患者最终使用哪个产品，仍要经过中选、医院采购和医生处方。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 96.0,
@@ -1494,7 +970,7 @@
    },
    {
     "id": 29263,
-    "title": "纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
+    "title": "来源：微信小程序「晓事儿」｜纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【纪事金句】17年来，她一直在追问同一件事：那个深夜看到的信号，究竟是什么。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "纪事",
     "heat": 94.0,
@@ -1967,15 +1443,235 @@
     "publish_time": "2026-12-08T10:46:01",
     "source": "日知录",
     "story_len": 2371
+   },
+   {
+    "id": "xwlb-0",
+    "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 3,
+    "sent_hits": [
+     "创新",
+     "繁荣"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-1",
+    "title": "央视快评：坚定文化自信 矢志创新创造 努力实干担当",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 1,
+    "sent_hits": [
+     "创新"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-2",
+    "title": "习近平会见波兰总理",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-3",
+    "title": "习近平同冰岛总统就中冰建交55周年互致贺电",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-4",
+    "title": "赵乐际会见波兰总理",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-5",
+    "title": "赵乐际同智利参议长会谈",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-6",
+    "title": "2026两岸企业家峰会年会召开 王沪宁致信祝贺",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-7",
+    "title": "【勇毅前行开新局——2026年中国经济回望】我国持续推进高水平对外开放",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 1,
+    "sent_hits": [
+     "开放"
+    ],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "经济"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-8",
+    "title": "今年前11个月我国货物贸易进出口49.8万亿元",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-9",
+    "title": "服务业发展促就业行动开展",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "就业"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-10",
+    "title": "1—11月全国期货市场累计成交额同比增长33.92%",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 2,
+    "sent_hits": [
+     "增长"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-11",
+    "title": "首届中非政党对话会在贵州贵阳举行",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-12",
+    "title": "2026年丝绸之路电视共同体高峰论坛在北京举行",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-13",
+    "title": "俄称未就举行新一轮俄美乌会谈达成协议",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-14",
+    "title": "伊朗称停火协议须保证避免新军事侵略",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
    }
   ],
   "stats": {
    "news_total": 21,
-   "xwlb_total": 0,
-   "scored_total": 21,
-   "pos": 15,
+   "xwlb_total": 15,
+   "scored_total": 36,
+   "pos": 19,
    "neg": 2,
-   "neutral": 4
+   "neutral": 15
   }
  },
  "news_raw": [
@@ -2017,7 +1713,7 @@
   },
   {
    "id": 29239,
-   "title": "来源：微信小程序「晓事儿」｜京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
+   "title": "京沪启动生物类似药集采报量：医院能报厂牌，换药选择开始回到临床",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】生物类似药集采允许医院按厂牌填报需求，让真实用药习惯进入采购入口。患者最终使用哪个产品，仍要经过中选、医院采购和医生处方。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 96.0,
    "category": "时政",
@@ -2065,7 +1761,7 @@
   },
   {
    "id": 29263,
-   "title": "纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
+   "title": "来源：微信小程序「晓事儿」｜纪事| 《自然》年度人物黄燕萍与X(2370)：那个午夜信号，她追了17年",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【纪事金句】17年来，她一直在追问同一件事：那个深夜看到的信号，究竟是什么。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 94.0,
    "category": "纪事",
@@ -2232,5 +1928,96 @@
    "source": "日知录"
   }
  ],
- "xwlb_raw": []
+ "xwlb_raw": [
+  {
+   "id": "xwlb-0",
+   "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-1",
+   "title": "央视快评：坚定文化自信 矢志创新创造 努力实干担当",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-2",
+   "title": "习近平会见波兰总理",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-3",
+   "title": "习近平同冰岛总统就中冰建交55周年互致贺电",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-4",
+   "title": "赵乐际会见波兰总理",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-5",
+   "title": "赵乐际同智利参议长会谈",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-6",
+   "title": "2026两岸企业家峰会年会召开 王沪宁致信祝贺",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-7",
+   "title": "【勇毅前行开新局——2026年中国经济回望】我国持续推进高水平对外开放",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-8",
+   "title": "今年前11个月我国货物贸易进出口49.8万亿元",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-9",
+   "title": "服务业发展促就业行动开展",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-10",
+   "title": "1—11月全国期货市场累计成交额同比增长33.92%",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-11",
+   "title": "首届中非政党对话会在贵州贵阳举行",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-12",
+   "title": "2026年丝绸之路电视共同体高峰论坛在北京举行",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-13",
+   "title": "俄称未就举行新一轮俄美乌会谈达成协议",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "xwlb-14",
+   "title": "伊朗称停火协议须保证避免新军事侵略",
+   "source": "新闻联播",
+   "date": "2026-12-08"
+  }
+ ]
 }

@@ -34,7 +34,7 @@
     "est_date": "2026-12-08",
     "year_pct": -0.27,
     "sector": "纳斯达克100",
-    "sector_pct": 0.9,
+    "sector_pct": 0.32,
     "market_type": "us",
     "weight": 38.63
    },
@@ -108,7 +108,7 @@
     "account": "默认",
     "fund_id": "5773",
     "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
+    "name": "华泰柏瑞中证红利低波动ETF联接A",
     "money": 253.52,
     "earn": 7.28,
     "earn_pct": 2.96,

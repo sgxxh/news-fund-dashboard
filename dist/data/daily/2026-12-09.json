@@ -1,154 +1,13 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T09:41:44",
+ "generated_at": "2026-12-10T13:00:52",
  "session": "auto",
  "digest_title": "12月9日日知录-车机数据正式进入理赔！北京上线国内首个智能网联车险",
  "funds": {
-  "ok": true,
-  "reason": "",
-  "summary": {
-   "hold_cost": 5424.69,
-   "today_income": -11.27,
-   "today_income_rate": -0.25,
-   "total_money": 4430.63,
-   "total_earn": -994.04,
-   "count": 6,
-   "total_earn_pct": -18.32
-  },
-  "holdings": [
-   {
-    "account": "默认",
-    "fund_id": "23918",
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "money": 1711.55,
-    "earn": -188.49,
-    "earn_pct": -9.92,
-    "share": 830.73,
-    "cost": 2.2872,
-    "category": 3,
-    "nav": 2.0603,
-    "day_pct": 0.83,
-    "nav_date": "2026-12-09",
-    "est_pct": 0.83,
-    "est_date": "2026-12-08",
-    "year_pct": -0.27,
-    "sector": "纳斯达克100",
-    "sector_pct": 0.32,
-    "market_type": "us",
-    "weight": 38.63
-   },
-   {
-    "account": "默认",
-    "fund_id": "25645",
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "money": 1106.41,
-    "earn": -176.68,
-    "earn_pct": -13.77,
-    "share": 1022.47,
-    "cost": 1.2549,
-    "category": 3,
-    "nav": 1.0821,
-    "day_pct": -0.45,
-    "nav_date": "2026-12-09",
-    "est_pct": -0.45,
-    "est_date": "2026-12-09",
-    "year_pct": -11.7,
-    "sector": "中证A500",
-    "sector_pct": -0.49,
-    "market_type": "ch",
-    "weight": 24.97
-   },
-   {
-    "account": "默认",
-    "fund_id": "138",
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "money": 841.76,
-    "earn": -611.99,
-    "earn_pct": -42.1,
-    "share": 98.13,
-    "cost": 14.8145,
-    "category": 1,
-    "nav": 8.578,
-    "day_pct": -1.72,
-    "nav_date": "2026-12-09",
-    "est_pct": -1.72,
-    "est_date": "2026-12-09",
-    "year_pct": 6.1,
-    "sector": "PCB",
-    "sector_pct": -2.29,
-    "market_type": "ch",
-    "weight": 19.0
-   },
-   {
-    "account": "默认",
-    "fund_id": "22504",
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "money": 289.77,
-    "earn": -10.23,
-    "earn_pct": -3.41,
-    "share": 222.85,
-    "cost": 1.34619699,
-    "category": 6,
-    "nav": 1.3003,
-    "day_pct": -1.46,
-    "nav_date": "2026-12-09",
-    "est_pct": -1.46,
-    "est_date": "2026-12-09",
-    "year_pct": 5.18,
-    "sector": "港股创新药",
-    "sector_pct": -1.63,
-    "market_type": "hk",
-    "weight": 6.54
-   },
-   {
-    "account": "默认",
-    "fund_id": "5773",
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波动ETF联接A",
-    "money": 253.52,
-    "earn": 7.28,
-    "earn_pct": 2.96,
-    "share": 150.67,
-    "cost": 1.6342938,
-    "category": 3,
-    "nav": 1.6826,
-    "day_pct": -0.43,
-    "nav_date": "2026-12-09",
-    "est_pct": -0.43,
-    "est_date": "2026-12-09",
-    "year_pct": 5.77,
-    "sector": "中证红利低波",
-    "sector_pct": -0.55,
-    "market_type": "ch",
-    "weight": 5.72
-   },
-   {
-    "account": "默认",
-    "fund_id": "11353",
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "money": 227.62,
-    "earn": -13.93,
-    "earn_pct": -5.77,
-    "share": 109.78,
-    "cost": 2.20030971,
-    "category": 2,
-    "nav": 2.0734,
-    "day_pct": -0.12,
-    "nav_date": "2026-12-09",
-    "est_pct": -0.12,
-    "est_date": "2026-12-09",
-    "year_pct": 0.23,
-    "sector": "固收+",
-    "sector_pct": -0.08,
-    "market_type": "ch",
-    "weight": 5.14
-   }
-  ],
+  "ok": false,
+  "reason": "HISTORICAL_NO_SNAPSHOT",
+  "summary": {},
+  "holdings": [],
   "index": []
  },
  "analysis": {
@@ -379,6 +238,11 @@
     "weight": 0.173
    },
    {
+    "word": "城市",
+    "count": 17,
+    "weight": 0.173
+   },
+   {
     "word": "岗位",
     "count": 17,
     "weight": 0.173
@@ -395,11 +259,6 @@
    },
    {
     "word": "法院",
-    "count": 16,
-    "weight": 0.163
-   },
-   {
-    "word": "城市",
     "count": 16,
     "weight": 0.163
    },
@@ -454,383 +313,18 @@
     "weight": 0.153
    }
   ],
-  "market_mood": -12.2,
-  "market_mood_level": "温和偏空",
-  "sector_impacts": {
-   "PCB": {
-    "sector": "PCB",
-    "news_count": 7,
-    "score": 28.8,
-    "level": "温和偏多",
-    "drivers": [
-     {
-      "title": "前11个月外贸49.8万亿元，已超过去年全年：进口跑得更快，生产链正在双向加速",
-      "sentiment": 9,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "回暖",
-       "景气",
-       "订单"
-      ]
-     },
-     {
-      "title": "话题| 107个到付件掏空养老钱：谁围猎老人，谁就该为这笔钱负责！",
-      "sentiment": -2,
-      "heat": 99.0,
-      "hits": [
-       "风险",
-       "调查"
-      ]
-     },
-     {
-      "title": "11月PPI涨5.3%、CPI只涨0.6%：上游涨价先挤向制造环节",
-      "sentiment": 2,
-      "heat": 96.0,
-      "hits": [
-       "上涨",
-       "涨幅",
-       "回落"
-      ]
-     },
-     {
-      "title": "6组数据看2026中国经济：107万亿元背后，新动能快、内需仍弱",
-      "sentiment": 2,
-      "heat": 92.0,
-      "hits": [
-       "增长",
-       "上涨",
-       "涨幅",
-       "下滑"
-      ]
-     }
-    ]
-   },
-   "中证A500": {
-    "sector": "中证A500",
-    "news_count": 15,
-    "score": 12.4,
-    "level": "温和偏多",
-    "drivers": [
-     {
-      "title": "前11个月外贸49.8万亿元，已超过去年全年：进口跑得更快，生产链正在双向加速",
-      "sentiment": 9,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "回暖",
-       "景气",
-       "订单"
-      ]
-     },
-     {
-      "title": "大学生先交1000多元才拿到家教信息：中介先收钱，学生后碰运气",
-      "sentiment": -4,
-      "heat": 89.0,
-      "hits": [
-       "签约",
-       "风险",
-       "违约",
-       "调查"
-      ]
-     },
-     {
-      "title": "人民日报谈房市三大误区：二手房成交反超新房，投资仍降21.6%",
-      "sentiment": 3,
-      "heat": 88.0,
-      "hits": [
-       "增长",
-       "上涨",
-       "扩大",
-       "订单"
-      ]
-     },
-     {
-      "title": "话题| 107个到付件掏空养老钱：谁围猎老人，谁就该为这笔钱负责！",
-      "sentiment": -2,
-      "heat": 99.0,
-      "hits": [
-       "风险",
-       "调查"
-      ]
-     }
-    ]
-   },
-   "中证红利低波": {
-    "sector": "中证红利低波",
-    "news_count": 12,
-    "score": -25.9,
-    "level": "温和偏空",
-    "drivers": [
-     {
-      "title": "售电公司最低交200万元、每天算盈亏：3743家公司进入风控淘汰赛",
-      "sentiment": -8,
-      "heat": 96.0,
-      "hits": [
-       "签约",
-       "亏损",
-       "风险",
-       "违约"
-      ]
-     },
-     {
-      "title": "车机数据正式进入理赔！北京上线国内首个智能网联车险，372款入围",
-      "sentiment": -5,
-      "heat": 94.0,
-      "hits": [
-       "合作",
-       "首个",
-       "亏损",
-       "风险"
-      ]
-     },
-     {
-      "title": "纪事| 电车车险变了：北京试点智能网联车险，保单开始追问谁在开车",
-      "sentiment": -4,
-      "heat": 94.0,
-      "hits": [
-       "首个",
-       "风险",
-       "警告",
-       "事故"
-      ]
-     },
-     {
-      "title": "井下23天后突发耳聋，申请卡在两条路之间：人社应接收材料、作出书面决定",
-      "sentiment": -3,
-      "heat": 93.0,
-      "hits": [
-       "事故",
-       "调查"
-      ]
-     }
-    ]
-   },
-   "固收+": {
-    "sector": "固收+",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "港股创新药": {
-    "sector": "港股创新药",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "纳斯达克100": {
-    "sector": "纳斯达克100",
-    "news_count": 3,
-    "score": 62.9,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "前11个月外贸49.8万亿元，已超过去年全年：进口跑得更快，生产链正在双向加速",
-      "sentiment": 9,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "回暖",
-       "景气",
-       "订单"
-      ]
-     },
-     {
-      "title": "三星145亿美元买下热管理企业Modexus：史上最大收购投给了机房降温",
-      "sentiment": 2,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "加快",
-       "订单",
-       "放量"
-      ]
-     },
-     {
-      "title": "国防部回应美方机构称中国“未来24个月”攻台判断：不容外人置喙",
-      "sentiment": -1,
-      "heat": 90.0,
-      "hits": [
-       "风险"
-      ]
-     }
-    ]
-   }
-  },
-  "advices": [
-   {
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "sector": "PCB",
-    "weight": 19.28,
-    "tiny": false,
-    "earn_pct": -41.08,
-    "day_pct": 1.26,
-    "year_pct": 6.1,
-    "news_score": 28.8,
-    "news_count": 7,
-    "news_level": "温和偏多",
-    "momentum": 25.9,
-    "deviation": -15.7,
-    "total_score": 27.0,
-    "action": "持有偏乐观",
-    "reason": "板块命中 7 条相关新闻，消息面温和偏多；中期动量向上；浮亏 -41.1%，关注补仓成本"
-   },
-   {
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "sector": "港股创新药",
-    "weight": 6.62,
-    "tiny": false,
-    "earn_pct": -1.98,
-    "day_pct": 2.3,
-    "year_pct": 5.18,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": 31.3,
-    "deviation": 60.3,
-    "total_score": 21.5,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；中期动量向上；仓位占比 6.6% 偏低"
-   },
-   {
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "sector": "固收+",
-    "weight": 5.13,
-    "tiny": false,
-    "earn_pct": -5.66,
-    "day_pct": 0.62,
-    "year_pct": 0.23,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": 6.6,
-    "deviation": 69.2,
-    "total_score": 15.8,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 5.1% 偏低"
-   },
-   {
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "sector": "纳斯达克100",
-    "weight": 38.21,
-    "tiny": false,
-    "earn_pct": -10.66,
-    "day_pct": -1.51,
-    "year_pct": -0.27,
-    "news_score": 62.9,
-    "news_count": 3,
-    "news_level": "偏多",
-    "momentum": -14.6,
-    "deviation": -100,
-    "total_score": 15.1,
-    "action": "持有偏乐观",
-    "reason": "板块命中 3 条相关新闻，消息面偏多；动量中性；仓位占比 38.2% 偏集中；浮亏 -10.7%，关注补仓成本"
-   },
-   {
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
-    "sector": "中证红利低波",
-    "weight": 5.73,
-    "tiny": false,
-    "earn_pct": 3.4,
-    "day_pct": -0.26,
-    "year_pct": 5.77,
-    "news_score": -25.9,
-    "news_count": 12,
-    "news_level": "温和偏空",
-    "momentum": 10.7,
-    "deviation": 65.6,
-    "total_score": 3.4,
-    "action": "维持观望",
-    "reason": "板块命中 12 条相关新闻，消息面温和偏空；动量中性；仓位占比 5.7% 偏低"
-   },
-   {
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "sector": "中证A500",
-    "weight": 25.02,
-    "tiny": false,
-    "earn_pct": -13.38,
-    "day_pct": 0.98,
-    "year_pct": -11.7,
-    "news_score": 12.4,
-    "news_count": 15,
-    "news_level": "温和偏多",
-    "momentum": -16.5,
-    "deviation": -50.1,
-    "total_score": -8.8,
-    "action": "维持观望",
-    "reason": "板块命中 15 条相关新闻，消息面温和偏多；动量中性；仓位占比 25.0% 偏集中；浮亏 -13.4%，关注补仓成本"
-   }
-  ],
-  "forecast": [
-   {
-    "sector": "纳斯达克100",
-    "bias": "看多",
-    "prob": 63,
-    "confidence": "中",
-    "news_count": 3,
-    "blend": 37.4,
-    "note": "消息面 +63 / 中期动量 -1"
-   },
-   {
-    "sector": "PCB",
-    "bias": "偏多震荡",
-    "prob": 58,
-    "confidence": "高",
-    "news_count": 7,
-    "blend": 25.3,
-    "note": "消息面 +29 / 中期动量 +20"
-   },
-   {
-    "sector": "港股创新药",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": 6.8,
-    "note": "消息面 +0 / 中期动量 +17"
-   },
-   {
-    "sector": "固收+",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": 0.3,
-    "note": "消息面 +0 / 中期动量 +1"
-   },
-   {
-    "sector": "中证A500",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "高",
-    "news_count": 15,
-    "blend": -7.4,
-    "note": "消息面 +12 / 中期动量 -37"
-   },
-   {
-    "sector": "中证红利低波",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "高",
-    "news_count": 12,
-    "blend": -7.9,
-    "note": "消息面 -26 / 中期动量 +19"
-   }
-  ],
+  "market_mood": -4.7,
+  "market_mood_level": "中性",
+  "sector_impacts": {},
+  "advices": [],
+  "forecast": [],
   "category_dist": {
    "话题": 1,
    "财经": 7,
    "时政": 9,
    "社会": 4,
-   "纪事": 1
+   "纪事": 1,
+   "新闻联播": 20
   },
   "top_news": [
    {
@@ -1098,7 +592,7 @@
    },
    {
     "id": 29282,
-    "title": "16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
+    "title": "来源：微信小程序「晓事儿」｜16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】照护服务要增加岗位，也要让劳动者知道谁签约、谁发工资、出了工伤或纠纷找谁。稳定的用工关系决定了家庭能否获得连续服务。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 96.0,
@@ -1320,7 +814,7 @@
    },
    {
     "id": 29293,
-    "title": "来源：微信小程序「晓事儿」｜选择党首次执掌德国一州：多出的5张匿名票，打开了全国政治防火墙",
+    "title": "选择党首次执掌德国一州：多出的5张匿名票，打开了全国政治防火墙",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】选择党以39席拿到44票，首次执掌德国一州；接下来要看这5张额外选票能否转化为预算、能源和移民政策。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 97.0,
@@ -1407,7 +901,7 @@
    },
    {
     "id": 29282,
-    "title": "16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
+    "title": "来源：微信小程序「晓事儿」｜16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】照护服务要增加岗位，也要让劳动者知道谁签约、谁发工资、出了工伤或纠纷找谁。稳定的用工关系决定了家庭能否获得连续服务。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 96.0,
@@ -1933,15 +1427,324 @@
     "publish_time": "2026-12-09T09:13:42",
     "source": "日知录",
     "story_len": 1757
+   },
+   {
+    "id": "xwlb-0",
+    "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-1",
+    "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-2",
+    "title": "【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "经济"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-3",
+    "title": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 2,
+    "sent_hits": [
+     "繁荣"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-4",
+    "title": "人民日报评论员文章：无愧于时代召唤，无愧于党和人民期待——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-5",
+    "title": "李强举行仪式欢迎波兰总理访华",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-6",
+    "title": "李强同波兰总理会谈",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-7",
+    "title": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-8",
+    "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-9",
+    "title": "韩正会见英国伦敦金融城市长",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-10",
+    "title": "11月份全国居民消费价格指数温和上涨",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 2,
+    "sent_hits": [
+     "上涨"
+    ],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "消费",
+       "居民消费价格"
+      ],
+      "n": 2
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-11",
+    "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-12",
+    "title": "全国基本医保参保人数连续两年增长",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 2,
+    "sent_hits": [
+     "增长"
+    ],
+    "sectors": [
+     {
+      "sector": "香港创新药",
+      "hits": [
+       "医保"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-13",
+    "title": "全国铁路12月28日起实行新的列车运行图",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-14",
+    "title": "前10个月银行业保险业新增25万亿元融资支持实体经济",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 1,
+    "sent_hits": [
+     "支持"
+    ],
+    "sectors": [
+     {
+      "sector": "中证红利低波",
+      "hits": [
+       "银行",
+       "保险"
+      ],
+      "n": 2
+     },
+     {
+      "sector": "中证A500",
+      "hits": [
+       "经济"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-15",
+    "title": "2026金砖国家治国理政研讨会暨人文交流论坛在厦门举办",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-16",
+    "title": "俄称将对日本“再军事化”威胁采取措施",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-17",
+    "title": "沙特利雅得王国中心大厦遭袭 13人受伤",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-18",
+    "title": "法国将建8座核反应堆以增加能源供应",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-19",
+    "title": "英拟实施16岁以下人群社交媒体使用禁令",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
    }
   ],
   "stats": {
    "news_total": 22,
-   "xwlb_total": 0,
-   "scored_total": 22,
-   "pos": 7,
+   "xwlb_total": 20,
+   "scored_total": 42,
+   "pos": 11,
    "neg": 13,
-   "neutral": 2
+   "neutral": 18
   }
  },
  "news_raw": [
@@ -1971,7 +1774,7 @@
   },
   {
    "id": 29293,
-   "title": "来源：微信小程序「晓事儿」｜选择党首次执掌德国一州：多出的5张匿名票，打开了全国政治防火墙",
+   "title": "选择党首次执掌德国一州：多出的5张匿名票，打开了全国政治防火墙",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】选择党以39席拿到44票，首次执掌德国一州；接下来要看这5张额外选票能否转化为预算、能源和移民政策。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 97.0,
    "category": "时政",
@@ -1995,7 +1798,7 @@
   },
   {
    "id": 29282,
-   "title": "16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
+   "title": "来源：微信小程序「晓事儿」｜16部门部署服务业促就业：家政、养老、托育扩岗要把用工保障一起补上",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：【一句话判断】照护服务要增加岗位，也要让劳动者知道谁签约、谁发工资、出了工伤或纠纷找谁。稳定的用工关系决定了家庭能否获得连续服务。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 96.0,
    "category": "时政",
@@ -2210,5 +2013,126 @@
    "source": "日知录"
   }
  ],
- "xwlb_raw": []
+ "xwlb_raw": [
+  {
+   "id": "xwlb-0",
+   "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-1",
+   "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-2",
+   "title": "【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-3",
+   "title": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-4",
+   "title": "人民日报评论员文章：无愧于时代召唤，无愧于党和人民期待——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-5",
+   "title": "李强举行仪式欢迎波兰总理访华",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-6",
+   "title": "李强同波兰总理会谈",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-7",
+   "title": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-8",
+   "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-9",
+   "title": "韩正会见英国伦敦金融城市长",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-10",
+   "title": "11月份全国居民消费价格指数温和上涨",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-11",
+   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-12",
+   "title": "全国基本医保参保人数连续两年增长",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-13",
+   "title": "全国铁路12月28日起实行新的列车运行图",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-14",
+   "title": "前10个月银行业保险业新增25万亿元融资支持实体经济",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-15",
+   "title": "2026金砖国家治国理政研讨会暨人文交流论坛在厦门举办",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-16",
+   "title": "俄称将对日本“再军事化”威胁采取措施",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-17",
+   "title": "沙特利雅得王国中心大厦遭袭 13人受伤",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-18",
+   "title": "法国将建8座核反应堆以增加能源供应",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "xwlb-19",
+   "title": "英拟实施16岁以下人群社交媒体使用禁令",
+   "source": "新闻联播",
+   "date": "2026-12-09"
+  }
+ ]
 }

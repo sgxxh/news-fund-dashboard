@@ -1,17 +1,30 @@
 {
  "dates": [
   {
+   "date": "2026-12-10",
+   "title": "12月10日日知录-美联储加息并预告还要加两次：中国1.16万亿美元顺差撑起空间",
+   "mood": 5.5,
+   "mood_level": "中性",
+   "news_total": 23,
+   "xwlb_total": 17,
+   "total_money": 3349.22,
+   "total_earn": -792.36,
+   "today_income": 25.0,
+   "today_income_rate": 0.75,
+   "generated_at": "2026-12-10T13:01:18"
+  },
+  {
    "date": "2026-12-09",
    "title": "12月9日日知录-车机数据正式进入理赔！北京上线国内首个智能网联车险",
-   "mood": -12.2,
-   "mood_level": "温和偏空",
+   "mood": -4.7,
+   "mood_level": "中性",
    "news_total": 22,
-   "xwlb_total": 0,
-   "total_money": 4430.63,
-   "total_earn": -994.04,
-   "today_income": -11.27,
-   "today_income_rate": -0.25,
-   "generated_at": "2026-12-09T09:41:44"
+   "xwlb_total": 20,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-10T13:00:52"
   },
   {
    "date": "2026-12-08",
@@ -1652,6 +1665,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-09",
- "updated_at": "2026-12-09T18:34:24"
+ "latest": "2026-12-10",
+ "updated_at": "2026-12-10T13:01:18"
 }

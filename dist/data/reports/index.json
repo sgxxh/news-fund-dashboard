@@ -4,10 +4,10 @@
    "key": "2026-W50",
    "label": "周报",
    "date_from": "2026-12-07",
-   "date_to": "2026-12-09",
-   "days": 3,
-   "avg_mood": 9.3,
-   "news_total": 67
+   "date_to": "2026-12-10",
+   "days": 4,
+   "avg_mood": 10.2,
+   "news_total": 90
   },
   {
    "key": "2026-W49",
@@ -204,10 +204,10 @@
    "key": "2026-12",
    "label": "月报",
    "date_from": "2026-12-01",
-   "date_to": "2026-12-09",
-   "days": 8,
-   "avg_mood": 7.0,
-   "news_total": 184
+   "date_to": "2026-12-10",
+   "days": 9,
+   "avg_mood": 7.7,
+   "news_total": 207
   },
   {
    "key": "2026-11",
@@ -260,10 +260,10 @@
    "key": "2026-Q4",
    "label": "季报",
    "date_from": "2026-10-01",
-   "date_to": "2026-12-09",
-   "days": 60,
-   "avg_mood": 5.7,
-   "news_total": 1189
+   "date_to": "2026-12-10",
+   "days": 61,
+   "avg_mood": 5.8,
+   "news_total": 1212
   },
   {
    "key": "2026-Q3",

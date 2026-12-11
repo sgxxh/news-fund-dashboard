@@ -1,0 +1,619 @@
+{
+ "key": "2026-W49",
+ "label": "周报",
+ "type": "week",
+ "date_from": "2026-11-30",
+ "date_to": "2026-12-06",
+ "days": 6,
+ "dates": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-06"
+ ],
+ "avg_mood": 5.3,
+ "mood_series": [
+  {
+   "date": "2026-11-30",
+   "mood": 3.7
+  },
+  {
+   "date": "2026-12-01",
+   "mood": 1.7
+  },
+  {
+   "date": "2026-12-02",
+   "mood": -2.0
+  },
+  {
+   "date": "2026-12-03",
+   "mood": 21.3
+  },
+  {
+   "date": "2026-12-04",
+   "mood": 5.9
+  },
+  {
+   "date": "2026-12-06",
+   "mood": 1.2
+  }
+ ],
+ "keywords": [
+  {
+   "word": "程序",
+   "count": 657,
+   "weight": 1.0
+  },
+  {
+   "word": "微信",
+   "count": 576,
+   "weight": 0.877
+  },
+  {
+   "word": "事儿",
+   "count": 572,
+   "weight": 0.871
+  },
+  {
+   "word": "信息",
+   "count": 339,
+   "weight": 0.516
+  },
+  {
+   "word": "服务",
+   "count": 313,
+   "weight": 0.476
+  },
+  {
+   "word": "整理",
+   "count": 293,
+   "weight": 0.446
+  },
+  {
+   "word": "平台",
+   "count": 196,
+   "weight": 0.298
+  },
+  {
+   "word": "风险",
+   "count": 189,
+   "weight": 0.288
+  },
+  {
+   "word": "订单",
+   "count": 178,
+   "weight": 0.271
+  },
+  {
+   "word": "价格",
+   "count": 171,
+   "weight": 0.26
+  },
+  {
+   "word": "机构",
+   "count": 165,
+   "weight": 0.251
+  },
+  {
+   "word": "核心",
+   "count": 162,
+   "weight": 0.247
+  },
+  {
+   "word": "产品",
+   "count": 158,
+   "weight": 0.24
+  },
+  {
+   "word": "版权",
+   "count": 148,
+   "weight": 0.225
+  },
+  {
+   "word": "国家",
+   "count": 147,
+   "weight": 0.224
+  },
+  {
+   "word": "正文",
+   "count": 143,
+   "weight": 0.218
+  },
+  {
+   "word": "商业用途",
+   "count": 141,
+   "weight": 0.215
+  },
+  {
+   "word": "能力",
+   "count": 134,
+   "weight": 0.204
+  },
+  {
+   "word": "成本",
+   "count": 131,
+   "weight": 0.199
+  },
+  {
+   "word": "客户",
+   "count": 121,
+   "weight": 0.184
+  },
+  {
+   "word": "规则",
+   "count": 110,
+   "weight": 0.167
+  },
+  {
+   "word": "实际",
+   "count": 98,
+   "weight": 0.149
+  },
+  {
+   "word": "学校",
+   "count": 98,
+   "weight": 0.149
+  },
+  {
+   "word": "设备",
+   "count": 92,
+   "weight": 0.14
+  },
+  {
+   "word": "资料",
+   "count": 91,
+   "weight": 0.139
+  },
+  {
+   "word": "材料",
+   "count": 91,
+   "weight": 0.139
+  },
+  {
+   "word": "家庭",
+   "count": 91,
+   "weight": 0.139
+  },
+  {
+   "word": "收费",
+   "count": 91,
+   "weight": 0.139
+  },
+  {
+   "word": "部门",
+   "count": 89,
+   "weight": 0.135
+  },
+  {
+   "word": "口径",
+   "count": 88,
+   "weight": 0.134
+  },
+  {
+   "word": "利率",
+   "count": 82,
+   "weight": 0.125
+  },
+  {
+   "word": "变化",
+   "count": 80,
+   "weight": 0.122
+  },
+  {
+   "word": "人员",
+   "count": 80,
+   "weight": 0.122
+  },
+  {
+   "word": "基金",
+   "count": 79,
+   "weight": 0.12
+  },
+  {
+   "word": "任务",
+   "count": 79,
+   "weight": 0.12
+  },
+  {
+   "word": "标准",
+   "count": 79,
+   "weight": 0.12
+  },
+  {
+   "word": "管理",
+   "count": 78,
+   "weight": 0.119
+  },
+  {
+   "word": "数字",
+   "count": 77,
+   "weight": 0.117
+  },
+  {
+   "word": "系统",
+   "count": 73,
+   "weight": 0.111
+  },
+  {
+   "word": "安全",
+   "count": 71,
+   "weight": 0.108
+  },
+  {
+   "word": "条件",
+   "count": 71,
+   "weight": 0.108
+  },
+  {
+   "word": "银行",
+   "count": 69,
+   "weight": 0.105
+  },
+  {
+   "word": "单位",
+   "count": 66,
+   "weight": 0.1
+  },
+  {
+   "word": "老人",
+   "count": 66,
+   "weight": 0.1
+  },
+  {
+   "word": "生产",
+   "count": 65,
+   "weight": 0.099
+  },
+  {
+   "word": "交易",
+   "count": 60,
+   "weight": 0.091
+  },
+  {
+   "word": "投资",
+   "count": 56,
+   "weight": 0.085
+  },
+  {
+   "word": "专业",
+   "count": 56,
+   "weight": 0.085
+  },
+  {
+   "word": "记录",
+   "count": 52,
+   "weight": 0.079
+  },
+  {
+   "word": "岗位",
+   "count": 52,
+   "weight": 0.079
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "中证A500",
+   "avg_score": 31.8,
+   "max_score": 31.8,
+   "min_score": 31.8,
+   "news_count": 16
+  },
+  {
+   "sector": "中证红利低波",
+   "avg_score": 18.2,
+   "max_score": 18.2,
+   "min_score": 18.2,
+   "news_count": 9
+  },
+  {
+   "sector": "PCB",
+   "avg_score": 5.4,
+   "max_score": 5.4,
+   "min_score": 5.4,
+   "news_count": 12
+  },
+  {
+   "sector": "固收+",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "港股创新药",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": -11.7,
+   "max_score": -11.7,
+   "min_score": -11.7,
+   "news_count": 5
+  }
+ ],
+ "nav_series": [
+  {
+   "date": "2026-12-04",
+   "total": 4526.14,
+   "earn": -899.29,
+   "today_income": -64.06
+  }
+ ],
+ "holding_change": [
+  {
+   "code": "021000",
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "sector": "纳斯达克100",
+   "money": 1766.96,
+   "weight": 39.04,
+   "earn_pct": -7.0,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "022459",
+   "name": "易方达中证A500ETF联接A",
+   "sector": "中证A500",
+   "money": 1105.19,
+   "weight": 24.42,
+   "earn_pct": -13.87,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "720001",
+   "name": "财通价值动量混合A",
+   "sector": "PCB",
+   "money": 885.53,
+   "weight": 19.56,
+   "earn_pct": -39.09,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "019671",
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "sector": "港股创新药",
+   "money": 286.16,
+   "weight": 6.32,
+   "earn_pct": -4.61,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "007466",
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
+   "sector": "中证红利低波",
+   "money": 255.01,
+   "weight": 5.63,
+   "earn_pct": 3.25,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "000143",
+   "name": "鹏华双债加利债券A",
+   "sector": "固收+",
+   "money": 227.29,
+   "weight": 5.02,
+   "earn_pct": -5.9,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  }
+ ],
+ "advice_consistency": [
+  {
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "鹏华双债加利债券A",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "易方达中证A500ETF联接A",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "财通价值动量混合A",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "持有偏谨慎",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏谨慎": 1
+   }
+  }
+ ],
+ "top_events": [
+  {
+   "date": "2026-12-06",
+   "title": "德国天然气库存提前五周跌破50%：寒冬会先挤压工业成本",
+   "heat": 97.0,
+   "sentiment": -13,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "霍尔木兹5艘油轮起火，沙特同时反击胡塞：油价风险先从运费和保险传来",
+   "heat": 98.0,
+   "sentiment": -12,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "NAND五强营收增长25.2%：AI服务器拿走高端产能，手机电脑厂商先吃成本",
+   "heat": 95.0,
+   "sentiment": 11,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "16个先进制造业集群入选：六条赛道，地方拿出了四种执行路径",
+   "heat": 96.0,
+   "sentiment": 10,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "半导体设备订单跑在收入前面：零部件短缺正在拉长整机交付",
+   "heat": 95.0,
+   "sentiment": 7,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "34家券商押注12月金股：电子回到第一，非银增配近一倍",
+   "heat": 88.0,
+   "sentiment": 9,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "DeepSeek开源昇腾推理框架：代码可复现，完整服务还缺两块",
+   "heat": 96.0,
+   "sentiment": 6,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "美国急催后量子迁移，比特币跌破5.1万美元：杠杆先出问题",
+   "heat": 90.0,
+   "sentiment": -8,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "2亿灵活就业者面对一张全额社保账单：参保设计要先分清收入和责任",
+   "heat": 98.0,
+   "sentiment": 5,
+   "category": "时政"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "具身智能前5月收入增22.4%：整机跑得快，核心零部件只增6.8%",
+   "heat": 88.0,
+   "sentiment": 8,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "“小巨人”超过1.9万家：称号扩容后，稀缺的是链主复购和现金回款",
+   "heat": 91.0,
+   "sentiment": 7,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "3.8万亿元通信基建进入实施期：5G-A、万兆光网和卫星互联网先落地",
+   "heat": 92.0,
+   "sentiment": 6,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "初中新生仅3人，校服采购仍由3个家庭表决",
+   "heat": 92.0,
+   "sentiment": -6,
+   "category": "社会"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "黄仁勋承认英伟达芯片被走私入华：卖方合规挡不住下游转卖",
+   "heat": 92.0,
+   "sentiment": -6,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "生物制造2030年产值翻番：中试、分离纯化和产品准入决定谁能量产",
+   "heat": 91.0,
+   "sentiment": 6,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "九部门启动“AI+城市治理”：燃气供水和政务审查先进入场景清单",
+   "heat": 94.0,
+   "sentiment": 5,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "巴菲特96岁逝世：11岁买下第一只股票，伯克希尔61年涨了6.1万倍",
+   "heat": 99.0,
+   "sentiment": 3,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "纪事| 职业病的诊断书写在2002年，31名工人的工伤程序为何等到今天",
+   "heat": 95.0,
+   "sentiment": -4,
+   "category": "纪事"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "纪事| 最高法案例：97岁老人想住在自己家，子女不能强行送养老院",
+   "heat": 95.0,
+   "sentiment": -4,
+   "category": "纪事"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "上海11月二手房网签2.65万套：同比多卖15.5%，七成成交低于300万元",
+   "heat": 89.0,
+   "sentiment": 6,
+   "category": "财经"
+  }
+ ],
+ "stats": {
+  "news_total": 141,
+  "xwlb_total": 138
+ },
+ "generated_at": "2026-12-11T13:43:23",
+ "type_label": "周报"
+}

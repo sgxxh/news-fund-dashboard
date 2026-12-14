@@ -1,6 +1,32 @@
 {
  "dates": [
   {
+   "date": "2026-12-14",
+   "title": "",
+   "mood": 0,
+   "mood_level": "中性",
+   "news_total": 0,
+   "xwlb_total": 0,
+   "total_money": 3296.95,
+   "total_earn": -844.62,
+   "today_income": 20.88,
+   "today_income_rate": 0.64,
+   "generated_at": "2026-12-14T12:29:56"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "12月13日日知录-财政部把提高养老金列入2027年工作部署：涨幅和时间待定",
+   "mood": 13.9,
+   "mood_level": "温和偏多",
+   "news_total": 22,
+   "xwlb_total": 20,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-14T12:28:58"
+  },
+  {
    "date": "2026-12-11",
    "title": "12月11日日知录-习近平将赴美出席G20：增长、能源与AI议题进入两天协调窗口",
    "mood": 18.6,
@@ -1678,6 +1704,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-11",
- "updated_at": "2026-12-11T21:32:02"
+ "latest": "2026-12-14",
+ "updated_at": "2026-12-14T12:29:56"
 }

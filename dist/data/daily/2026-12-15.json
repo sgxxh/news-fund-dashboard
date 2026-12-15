@@ -34,7 +34,7 @@
     "est_date": "2026-12-14",
     "year_pct": -0.75,
     "sector": "纳斯达克100",
-    "sector_pct": 0.1,
+    "sector_pct": -0.5,
     "market_type": "us",
     "weight": 50.83
    },

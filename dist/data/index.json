@@ -1,17 +1,30 @@
 {
  "dates": [
   {
+   "date": "2026-12-15",
+   "title": "12月15日日知录-11月社零增0.5%：限额以上汽车类零售降20.5%",
+   "mood": 14.1,
+   "mood_level": "温和偏多",
+   "news_total": 22,
+   "xwlb_total": 20,
+   "total_money": 3278.92,
+   "total_earn": -862.67,
+   "today_income": -18.06,
+   "today_income_rate": -0.55,
+   "generated_at": "2026-12-15T18:21:23"
+  },
+  {
    "date": "2026-12-14",
-   "title": "",
-   "mood": 0,
+   "title": "12月14日日知录-会宁地震遇上降雪：1.4万件物资须追踪发放",
+   "mood": 8.2,
    "mood_level": "中性",
-   "news_total": 0,
-   "xwlb_total": 0,
-   "total_money": 3296.95,
-   "total_earn": -844.62,
-   "today_income": 20.88,
-   "today_income_rate": 0.64,
-   "generated_at": "2026-12-14T12:29:56"
+   "news_total": 23,
+   "xwlb_total": 24,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-15T18:21:08"
   },
   {
    "date": "2026-12-13",
@@ -1704,6 +1717,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-14",
- "updated_at": "2026-12-14T21:48:29"
+ "latest": "2026-12-15",
+ "updated_at": "2026-12-15T18:21:23"
 }

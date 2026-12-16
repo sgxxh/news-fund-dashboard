@@ -9,9 +9,9 @@
    "xwlb_total": 0,
    "total_money": 3278.92,
    "total_earn": -862.67,
-   "today_income": -18.06,
-   "today_income_rate": -0.55,
-   "generated_at": ""
+   "today_income": 10.64,
+   "today_income_rate": 0.32,
+   "generated_at": "2026-12-16T11:00:25"
   },
   {
    "date": "2026-12-15",
@@ -20,11 +20,11 @@
    "mood_level": "温和偏多",
    "news_total": 22,
    "xwlb_total": 20,
-   "total_money": 3278.92,
-   "total_earn": -862.67,
-   "today_income": -18.06,
-   "today_income_rate": -0.55,
-   "generated_at": "2026-12-15T18:21:23"
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-16T11:00:04"
   },
   {
    "date": "2026-12-14",
@@ -1731,5 +1731,5 @@
   }
  ],
  "latest": "2026-12-16",
- "updated_at": "2026-12-16T00:49:35"
+ "updated_at": "2026-12-16T11:00:25"
 }

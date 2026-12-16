@@ -3,8 +3,8 @@
  "label": "季报",
  "type": "quarter",
  "date_from": "2026-10-01",
- "date_to": "2026-12-15",
- "days": 65,
+ "date_to": "2026-12-16",
+ "days": 66,
  "dates": [
   "2026-10-01",
   "2026-10-02",
@@ -70,9 +70,10 @@
   "2026-12-11",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "avg_mood": 6.3,
+ "avg_mood": 6.2,
  "mood_series": [
   {
    "date": "2026-10-01",
@@ -333,6 +334,10 @@
   {
    "date": "2026-12-15",
    "mood": 14.1
+  },
+  {
+   "date": "2026-12-16",
+   "mood": 0
   }
  ],
  "keywords": [
@@ -589,32 +594,32 @@
  ],
  "sectors": [
   {
-   "sector": "中证红利低波",
-   "avg_score": 13.8,
-   "max_score": 72.2,
-   "min_score": 0.0,
-   "news_count": 42
-  },
-  {
    "sector": "中证A500",
-   "avg_score": 11.7,
+   "avg_score": 8.6,
    "max_score": 39.3,
    "min_score": 0.0,
-   "news_count": 67
+   "news_count": 52
   },
   {
-   "sector": "纳斯达克100",
-   "avg_score": 4.6,
-   "max_score": 40.7,
-   "min_score": -11.7,
-   "news_count": 23
+   "sector": "中证红利低波",
+   "avg_score": 7.8,
+   "max_score": 40.5,
+   "min_score": 0.0,
+   "news_count": 34
   },
   {
    "sector": "PCB",
    "avg_score": 4.5,
    "max_score": 39.3,
-   "min_score": -0.4,
-   "news_count": 31
+   "min_score": 0.0,
+   "news_count": 26
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": 0.9,
+   "max_score": 11.2,
+   "min_score": -11.7,
+   "news_count": 20
   },
   {
    "sector": "混债",
@@ -713,10 +718,10 @@
    "today_income": -73.15
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "total": 3278.92,
    "earn": -862.67,
-   "today_income": -18.06
+   "today_income": 10.64
   }
  ],
  "holding_change": [
@@ -806,23 +811,23 @@
   {
    "name": "华泰柏瑞中证红利低波动ETF联接A",
    "dominant": "持有偏乐观",
-   "days": 9,
+   "days": 10,
    "total_days": 12,
-   "ratio": 75,
+   "ratio": 83,
    "detail": {
-    "持有偏乐观": 9,
-    "可考虑加仓": 3
+    "持有偏乐观": 10,
+    "可考虑加仓": 2
    }
   },
   {
    "name": "南方纳斯达克100指数发起(QDII)I",
    "dominant": "持有偏谨慎",
-   "days": 8,
+   "days": 9,
    "total_days": 12,
-   "ratio": 67,
+   "ratio": 75,
    "detail": {
-    "持有偏谨慎": 8,
-    "维持观望": 4
+    "持有偏谨慎": 9,
+    "维持观望": 3
    }
   },
   {
@@ -997,6 +1002,6 @@
   "news_total": 1300,
   "xwlb_total": 1235
  },
- "generated_at": "2026-12-15T18:21:23",
+ "generated_at": "2026-12-16T11:00:25",
  "type_label": "季报"
 }

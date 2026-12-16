@@ -3,13 +3,14 @@
  "label": "周报",
  "type": "week",
  "date_from": "2026-12-14",
- "date_to": "2026-12-15",
- "days": 2,
+ "date_to": "2026-12-16",
+ "days": 3,
  "dates": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "avg_mood": 11.1,
+ "avg_mood": 7.4,
  "mood_series": [
   {
    "date": "2026-12-14",
@@ -18,6 +19,10 @@
   {
    "date": "2026-12-15",
    "mood": 14.1
+  },
+  {
+   "date": "2026-12-16",
+   "mood": 0
   }
  ],
  "keywords": [
@@ -274,25 +279,25 @@
  ],
  "sectors": [
   {
-   "sector": "中证红利低波",
-   "avg_score": 72.2,
-   "max_score": 72.2,
-   "min_score": 72.2,
-   "news_count": 8
-  },
-  {
-   "sector": "纳斯达克100",
-   "avg_score": 40.7,
-   "max_score": 40.7,
-   "min_score": 40.7,
-   "news_count": 3
+   "sector": "PCB",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
   },
   {
    "sector": "中证A500",
-   "avg_score": 36.8,
-   "max_score": 36.8,
-   "min_score": 36.8,
-   "news_count": 15
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "中证红利低波",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
   },
   {
    "sector": "固收+",
@@ -309,19 +314,19 @@
    "news_count": 0
   },
   {
-   "sector": "PCB",
-   "avg_score": -0.4,
-   "max_score": -0.4,
-   "min_score": -0.4,
-   "news_count": 5
+   "sector": "纳斯达克100",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
   }
  ],
  "nav_series": [
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "total": 3278.92,
    "earn": -862.67,
-   "today_income": -18.06
+   "today_income": 10.64
   }
  ],
  "holding_change": [
@@ -389,12 +394,12 @@
  "advice_consistency": [
   {
    "name": "华泰柏瑞中证红利低波动ETF联接A",
-   "dominant": "可考虑加仓",
+   "dominant": "持有偏乐观",
    "days": 1,
    "total_days": 1,
    "ratio": 100,
    "detail": {
-    "可考虑加仓": 1
+    "持有偏乐观": 1
    }
   },
   {
@@ -408,27 +413,7 @@
    }
   },
   {
-   "name": "易方达中证A500ETF联接A",
-   "dominant": "零头持仓·可并入同类",
-   "days": 1,
-   "total_days": 1,
-   "ratio": 100,
-   "detail": {
-    "零头持仓·可并入同类": 1
-   }
-  },
-  {
    "name": "广发港股创新药ETF联接(QDII)C",
-   "dominant": "维持观望",
-   "days": 1,
-   "total_days": 1,
-   "ratio": 100,
-   "detail": {
-    "维持观望": 1
-   }
-  },
-  {
-   "name": "南方纳斯达克100指数发起(QDII)I",
    "dominant": "维持观望",
    "days": 1,
    "total_days": 1,
@@ -445,6 +430,26 @@
    "ratio": 100,
    "detail": {
     "维持观望": 1
+   }
+  },
+  {
+   "name": "易方达中证A500ETF联接A",
+   "dominant": "零头持仓·可并入同类",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "零头持仓·可并入同类": 1
+   }
+  },
+  {
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "持有偏谨慎",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏谨慎": 1
    }
   }
  ],
@@ -510,6 +515,6 @@
   "news_total": 45,
   "xwlb_total": 44
  },
- "generated_at": "2026-12-15T18:21:23",
+ "generated_at": "2026-12-16T11:00:25",
  "type_label": "周报"
 }

@@ -3,8 +3,8 @@
  "label": "月报",
  "type": "month",
  "date_from": "2026-12-01",
- "date_to": "2026-12-15",
- "days": 13,
+ "date_to": "2026-12-16",
+ "days": 14,
  "dates": [
   "2026-12-01",
   "2026-12-02",
@@ -18,9 +18,10 @@
   "2026-12-11",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "avg_mood": 9.5,
+ "avg_mood": 8.8,
  "mood_series": [
   {
    "date": "2026-12-01",
@@ -73,6 +74,10 @@
   {
    "date": "2026-12-15",
    "mood": 14.1
+  },
+  {
+   "date": "2026-12-16",
+   "mood": 0
   }
  ],
  "keywords": [
@@ -329,32 +334,25 @@
  ],
  "sectors": [
   {
-   "sector": "中证红利低波",
-   "avg_score": 43.6,
-   "max_score": 72.2,
-   "min_score": 18.2,
-   "news_count": 29
+   "sector": "中证A500",
+   "avg_score": 21.4,
+   "max_score": 32.5,
+   "min_score": 0.0,
+   "news_count": 35
   },
   {
-   "sector": "中证A500",
-   "avg_score": 33.7,
-   "max_score": 36.8,
-   "min_score": 31.8,
-   "news_count": 50
+   "sector": "中证红利低波",
+   "avg_score": 19.6,
+   "max_score": 40.5,
+   "min_score": 0.0,
+   "news_count": 21
   },
   {
    "sector": "PCB",
-   "avg_score": 14.8,
+   "avg_score": 14.9,
    "max_score": 39.3,
-   "min_score": -0.4,
-   "news_count": 23
-  },
-  {
-   "sector": "纳斯达克100",
-   "avg_score": 13.4,
-   "max_score": 40.7,
-   "min_score": -11.7,
-   "news_count": 17
+   "min_score": 0.0,
+   "news_count": 18
   },
   {
    "sector": "固收+",
@@ -369,6 +367,13 @@
    "max_score": 0.0,
    "min_score": 0.0,
    "news_count": 0
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": -0.2,
+   "max_score": 11.2,
+   "min_score": -11.7,
+   "news_count": 14
   }
  ],
  "nav_series": [
@@ -385,10 +390,10 @@
    "today_income": -73.15
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "total": 3278.92,
    "earn": -862.67,
-   "today_income": -18.06
+   "today_income": 10.64
   }
  ],
  "holding_change": [
@@ -465,14 +470,24 @@
    }
   },
   {
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "持有偏谨慎",
+   "days": 3,
+   "total_days": 3,
+   "ratio": 100,
+   "detail": {
+    "持有偏谨慎": 3
+   }
+  },
+  {
    "name": "华泰柏瑞中证红利低波动ETF联接A",
-   "dominant": "可考虑加仓",
+   "dominant": "持有偏乐观",
    "days": 2,
    "total_days": 3,
    "ratio": 67,
    "detail": {
-    "持有偏乐观": 1,
-    "可考虑加仓": 2
+    "持有偏乐观": 2,
+    "可考虑加仓": 1
    }
   },
   {
@@ -506,17 +521,6 @@
    "detail": {
     "维持观望": 2,
     "持有偏乐观": 1
-   }
-  },
-  {
-   "name": "南方纳斯达克100指数发起(QDII)I",
-   "dominant": "持有偏谨慎",
-   "days": 2,
-   "total_days": 3,
-   "ratio": 67,
-   "detail": {
-    "持有偏谨慎": 2,
-    "维持观望": 1
    }
   }
  ],
@@ -666,6 +670,6 @@
   "news_total": 295,
   "xwlb_total": 279
  },
- "generated_at": "2026-12-15T18:21:23",
+ "generated_at": "2026-12-16T11:00:25",
  "type_label": "月报"
 }

@@ -1,6 +1,19 @@
 {
  "dates": [
   {
+   "date": "2026-12-17",
+   "title": "",
+   "mood": 0,
+   "mood_level": "中性",
+   "news_total": 0,
+   "xwlb_total": 0,
+   "total_money": 3285.08,
+   "total_earn": -856.5,
+   "today_income": 49.82,
+   "today_income_rate": 1.52,
+   "generated_at": ""
+  },
+  {
    "date": "2026-12-16",
    "title": "",
    "mood": 0,
@@ -1730,6 +1743,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-16",
- "updated_at": "2026-12-16T15:42:15"
+ "latest": "2026-12-17",
+ "updated_at": "2026-12-17T07:52:11"
 }

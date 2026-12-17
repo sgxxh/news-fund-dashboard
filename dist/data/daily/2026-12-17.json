@@ -4,12 +4,12 @@
   "reason": "",
   "summary": {
    "hold_cost": 4141.59,
-   "today_income": 49.82,
-   "today_income_rate": 1.52,
-   "total_money": 3285.08,
-   "total_earn": -856.5,
+   "today_income": 48.18,
+   "today_income_rate": 1.47,
+   "total_money": 3318.28,
+   "total_earn": -823.3,
    "count": 6,
-   "total_earn_pct": -20.68
+   "total_earn_pct": -19.88
   },
   "holdings": [
    {
@@ -17,22 +17,22 @@
     "fund_id": "23918",
     "code": "021000",
     "name": "南方纳斯达克100指数发起(QDII)I",
-    "money": 1653.07,
-    "earn": -246.98,
-    "earn_pct": -13.0,
+    "money": 1685.22,
+    "earn": -214.83,
+    "earn_pct": -11.31,
     "share": 830.73,
     "cost": 2.2872,
     "category": 3,
-    "nav": 1.9899,
-    "day_pct": -0.81,
-    "nav_date": "2026-12-15",
-    "est_pct": 2.04,
+    "nav": 2.0286,
+    "day_pct": 1.94,
+    "nav_date": "2026-12-17",
+    "est_pct": 1.94,
     "est_date": "2026-12-16",
     "year_pct": -2.87,
     "sector": "纳斯达克100",
     "sector_pct": 2.04,
     "market_type": "us",
-    "weight": 50.32
+    "weight": 50.79
    },
    {
     "account": "默认",
@@ -54,29 +54,29 @@
     "sector": "PCB",
     "sector_pct": 1.94,
     "market_type": "ch",
-    "weight": 26.34
+    "weight": 26.07
    },
    {
     "account": "默认",
     "fund_id": "22504",
     "code": "019671",
     "name": "广发港股创新药ETF联接(QDII)C",
-    "money": 286.18,
-    "earn": -13.82,
-    "earn_pct": -4.61,
+    "money": 287.23,
+    "earn": -12.77,
+    "earn_pct": -4.26,
     "share": 222.85,
     "cost": 1.34619699,
     "category": 6,
-    "nav": 1.2842,
-    "day_pct": 1.52,
-    "nav_date": "2026-12-16",
-    "est_pct": 0.39,
+    "nav": 1.2889,
+    "day_pct": 0.37,
+    "nav_date": "2026-12-17",
+    "est_pct": 0.37,
     "est_date": "2026-12-17",
     "year_pct": 2.36,
     "sector": "港股创新药",
-    "sector_pct": 0.18,
+    "sector_pct": 0.35,
     "market_type": "hk",
-    "weight": 8.71
+    "weight": 8.66
    },
    {
     "account": "默认",
@@ -98,7 +98,7 @@
     "sector": "中证红利低波",
     "sector_pct": -0.48,
     "market_type": "ch",
-    "weight": 7.7
+    "weight": 7.62
    },
    {
     "account": "默认",
@@ -120,7 +120,7 @@
     "sector": "固收+",
     "sector_pct": 0.01,
     "market_type": "ch",
-    "weight": 6.93
+    "weight": 6.86
    },
    {
     "account": "默认",

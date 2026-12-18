@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "title": "",
    "mood": 0,
    "mood_level": "中性",
    "news_total": 0,
    "xwlb_total": 0,
-   "total_money": 3318.28,
-   "total_earn": -823.3,
-   "today_income": 48.18,
-   "today_income_rate": 1.47,
-   "generated_at": ""
+   "total_money": 3331.2,
+   "total_earn": -810.38,
+   "today_income": 71.68,
+   "today_income_rate": 2.15,
+   "generated_at": "2026-12-18T03:57:53"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "12月17日日知录-中美贸易休战1月10日到期后是否继续？商务部称将进一步延期",
+   "mood": -6.4,
+   "mood_level": "中性",
+   "news_total": 22,
+   "xwlb_total": 21,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-18T03:57:16"
   },
   {
    "date": "2026-12-16",
@@ -1743,6 +1756,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-17",
- "updated_at": "2026-12-17T11:19:41"
+ "latest": "2026-12-18",
+ "updated_at": "2026-12-18T03:57:53"
 }

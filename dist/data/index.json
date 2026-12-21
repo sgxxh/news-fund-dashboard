@@ -1,6 +1,32 @@
 {
  "dates": [
   {
+   "date": "2026-12-21",
+   "title": "",
+   "mood": 0,
+   "mood_level": "中性",
+   "news_total": 0,
+   "xwlb_total": 0,
+   "total_money": 3386.29,
+   "total_earn": -755.29,
+   "today_income": 35.18,
+   "today_income_rate": 1.04,
+   "generated_at": "2026-12-21T03:59:15"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "12月20日日知录-全国建成8.2万余个老年助餐点，地方要把午饭做成稳定服务",
+   "mood": 6.4,
+   "mood_level": "中性",
+   "news_total": 25,
+   "xwlb_total": 20,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-21T03:58:58"
+  },
+  {
    "date": "2026-12-18",
    "title": "",
    "mood": 0,
@@ -1756,6 +1782,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-18",
- "updated_at": "2026-12-18T10:52:03"
+ "latest": "2026-12-21",
+ "updated_at": "2026-12-21T03:59:15"
 }

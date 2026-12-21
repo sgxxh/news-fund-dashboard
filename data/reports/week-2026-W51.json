@@ -3,16 +3,17 @@
  "label": "周报",
  "type": "week",
  "date_from": "2026-12-14",
- "date_to": "2026-12-18",
- "days": 5,
+ "date_to": "2026-12-20",
+ "days": 6,
  "dates": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-20"
  ],
- "avg_mood": 3.2,
+ "avg_mood": 3.7,
  "mood_series": [
   {
    "date": "2026-12-14",
@@ -33,258 +34,262 @@
   {
    "date": "2026-12-18",
    "mood": 0
+  },
+  {
+   "date": "2026-12-20",
+   "mood": 6.4
   }
  ],
  "keywords": [
   {
    "word": "程序",
-   "count": 287,
+   "count": 390,
    "weight": 1.0
   },
   {
    "word": "微信",
-   "count": 274,
-   "weight": 0.955
+   "count": 376,
+   "weight": 0.964
   },
   {
    "word": "事儿",
-   "count": 272,
-   "weight": 0.948
+   "count": 373,
+   "weight": 0.956
   },
   {
    "word": "整理",
-   "count": 136,
-   "weight": 0.474
+   "count": 186,
+   "weight": 0.477
   },
   {
    "word": "信息",
-   "count": 122,
-   "weight": 0.425
+   "count": 160,
+   "weight": 0.41
   },
   {
    "word": "美国",
    "count": 104,
-   "weight": 0.362
-  },
-  {
-   "word": "公告",
-   "count": 83,
-   "weight": 0.289
-  },
-  {
-   "word": "学校",
-   "count": 72,
-   "weight": 0.251
+   "weight": 0.267
   },
   {
    "word": "口径",
-   "count": 71,
-   "weight": 0.247
+   "count": 100,
+   "weight": 0.256
   },
   {
-   "word": "正文",
-   "count": 70,
+   "word": "服务",
+   "count": 95,
    "weight": 0.244
   },
   {
    "word": "核心",
-   "count": 69,
-   "weight": 0.24
+   "count": 95,
+   "weight": 0.244
+  },
+  {
+   "word": "正文",
+   "count": 95,
+   "weight": 0.244
   },
   {
    "word": "版权",
-   "count": 67,
-   "weight": 0.233
+   "count": 92,
+   "weight": 0.236
   },
   {
    "word": "商业用途",
-   "count": 67,
-   "weight": 0.233
+   "count": 92,
+   "weight": 0.236
   },
   {
-   "word": "服务",
-   "count": 64,
-   "weight": 0.223
+   "word": "机构",
+   "count": 90,
+   "weight": 0.231
+  },
+  {
+   "word": "公告",
+   "count": 83,
+   "weight": 0.213
   },
   {
    "word": "实际",
-   "count": 64,
-   "weight": 0.223
+   "count": 83,
+   "weight": 0.213
   },
   {
    "word": "调查",
+   "count": 80,
+   "weight": 0.205
+  },
+  {
+   "word": "投资",
+   "count": 74,
+   "weight": 0.19
+  },
+  {
+   "word": "学校",
+   "count": 72,
+   "weight": 0.185
+  },
+  {
+   "word": "产品",
+   "count": 71,
+   "weight": 0.182
+  },
+  {
+   "word": "部门",
+   "count": 68,
+   "weight": 0.174
+  },
+  {
+   "word": "价格",
+   "count": 67,
+   "weight": 0.172
+  },
+  {
+   "word": "资料",
+   "count": 65,
+   "weight": 0.167
+  },
+  {
+   "word": "成本",
    "count": 60,
-   "weight": 0.209
+   "weight": 0.154
+  },
+  {
+   "word": "记录",
+   "count": 58,
+   "weight": 0.149
+  },
+  {
+   "word": "岗位",
+   "count": 55,
+   "weight": 0.141
+  },
+  {
+   "word": "风险",
+   "count": 55,
+   "weight": 0.141
   },
   {
    "word": "汽车",
    "count": 52,
-   "weight": 0.181
-  },
-  {
-   "word": "部门",
-   "count": 51,
-   "weight": 0.178
+   "weight": 0.133
   },
   {
    "word": "销售",
    "count": 51,
-   "weight": 0.178
+   "weight": 0.131
   },
   {
-   "word": "机构",
+   "word": "材料",
    "count": 51,
-   "weight": 0.178
+   "weight": 0.131
   },
   {
    "word": "客户",
    "count": 50,
-   "weight": 0.174
+   "weight": 0.128
+  },
+  {
+   "word": "资金",
+   "count": 46,
+   "weight": 0.118
+  },
+  {
+   "word": "国家",
+   "count": 46,
+   "weight": 0.118
   },
   {
    "word": "评价",
    "count": 45,
-   "weight": 0.157
-  },
-  {
-   "word": "记录",
-   "count": 44,
-   "weight": 0.153
-  },
-  {
-   "word": "资料",
-   "count": 44,
-   "weight": 0.153
+   "weight": 0.115
   },
   {
    "word": "贷款",
    "count": 42,
-   "weight": 0.146
-  },
-  {
-   "word": "投资",
-   "count": 42,
-   "weight": 0.146
+   "weight": 0.108
   },
   {
    "word": "条件",
    "count": 41,
-   "weight": 0.143
+   "weight": 0.105
   },
   {
    "word": "设备",
    "count": 41,
-   "weight": 0.143
+   "weight": 0.105
   },
   {
    "word": "订单",
    "count": 41,
-   "weight": 0.143
+   "weight": 0.105
+  },
+  {
+   "word": "交易",
+   "count": 41,
+   "weight": 0.105
   },
   {
    "word": "家庭",
    "count": 40,
-   "weight": 0.139
+   "weight": 0.103
   },
   {
    "word": "影响",
    "count": 40,
-   "weight": 0.139
+   "weight": 0.103
   },
   {
-   "word": "产品",
-   "count": 40,
-   "weight": 0.139
-  },
-  {
-   "word": "成本",
+   "word": "安全",
    "count": 39,
-   "weight": 0.136
+   "weight": 0.1
   },
   {
    "word": "规则",
    "count": 39,
-   "weight": 0.136
+   "weight": 0.1
   },
   {
    "word": "检测",
    "count": 38,
-   "weight": 0.132
+   "weight": 0.097
+  },
+  {
+   "word": "进口",
+   "count": 38,
+   "weight": 0.097
   },
   {
    "word": "措施",
    "count": 37,
-   "weight": 0.129
+   "weight": 0.095
   },
   {
    "word": "商品",
    "count": 37,
-   "weight": 0.129
-  },
-  {
-   "word": "岗位",
-   "count": 36,
-   "weight": 0.125
-  },
-  {
-   "word": "材料",
-   "count": 36,
-   "weight": 0.125
+   "weight": 0.095
   },
   {
    "word": "变化",
    "count": 36,
-   "weight": 0.125
+   "weight": 0.092
+  },
+  {
+   "word": "同比",
+   "count": 36,
+   "weight": 0.092
   },
   {
    "word": "证书",
    "count": 35,
-   "weight": 0.122
-  },
-  {
-   "word": "风险",
-   "count": 35,
-   "weight": 0.122
+   "weight": 0.09
   },
   {
    "word": "政策",
    "count": 35,
-   "weight": 0.122
-  },
-  {
-   "word": "业务",
-   "count": 33,
-   "weight": 0.115
-  },
-  {
-   "word": "价格",
-   "count": 33,
-   "weight": 0.115
-  },
-  {
-   "word": "芯片",
-   "count": 33,
-   "weight": 0.115
-  },
-  {
-   "word": "银行",
-   "count": 32,
-   "weight": 0.111
-  },
-  {
-   "word": "学生",
-   "count": 29,
-   "weight": 0.101
-  },
-  {
-   "word": "范围",
-   "count": 29,
-   "weight": 0.101
-  },
-  {
-   "word": "越南",
-   "count": 28,
-   "weight": 0.098
+   "weight": 0.09
   }
  ],
  "sectors": [
@@ -342,7 +347,7 @@
    "date": "2026-12-18",
    "total": 3331.2,
    "earn": -810.38,
-   "today_income": 71.68
+   "today_income": 58.41
   }
  ],
  "holding_change": [
@@ -528,6 +533,20 @@
    "category": "财经"
   },
   {
+   "date": "2026-12-20",
+   "title": "六张网预计投超26万亿，订单要走完招标和交付",
+   "heat": 85.0,
+   "sentiment": 7,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "世界人工智能合作组织实体化运行：内规与秘书长就位，年度计划仍待核",
+   "heat": 90.0,
+   "sentiment": 5,
+   "category": "时政"
+  },
+  {
    "date": "2026-12-15",
    "title": "梁杰财募款已重开，表弟寻求专业人士管理善款",
    "heat": 92.0,
@@ -542,6 +561,13 @@
    "category": "时政"
   },
   {
+   "date": "2026-12-20",
+   "title": "快递前11月1869.9亿件：冲向2000亿，收入跑赢件量",
+   "heat": 82.0,
+   "sentiment": 7,
+   "category": "财经"
+  },
+  {
    "date": "2026-12-14",
    "title": "会宁地震遇上降雪：1.4万余件物资调拨后还要追踪发放",
    "heat": 98.0,
@@ -554,12 +580,19 @@
    "heat": 92.0,
    "sentiment": -3,
    "category": "时政"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "税务总局、商务部规范大宗贸易，仓单交易要核货权、资金和风险",
+   "heat": 86.0,
+   "sentiment": -5,
+   "category": "财经"
   }
  ],
  "stats": {
-  "news_total": 67,
-  "xwlb_total": 65
+  "news_total": 92,
+  "xwlb_total": 85
  },
- "generated_at": "2026-12-18T03:57:53",
+ "generated_at": "2026-12-21T03:59:15",
  "type_label": "周报"
 }

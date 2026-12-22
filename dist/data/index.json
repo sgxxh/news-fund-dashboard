@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "title": "",
    "mood": 0,
    "mood_level": "中性",
    "news_total": 0,
    "xwlb_total": 0,
-   "total_money": 3461.05,
-   "total_earn": -730.55,
-   "today_income": 24.54,
-   "today_income_rate": 0.71,
-   "generated_at": "2026-12-21T03:59:15"
+   "total_money": 3511.15,
+   "total_earn": -730.46,
+   "today_income": -34.47,
+   "today_income_rate": -0.98,
+   "generated_at": "2026-12-22T05:35:59"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "12月21日日知录-黑龙江提级调查病猪案：60人被采取强制措施，肉品流向仍待公布",
+   "mood": 10.4,
+   "mood_level": "中性",
+   "news_total": 24,
+   "xwlb_total": 24,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-22T05:35:26"
   },
   {
    "date": "2026-12-20",
@@ -1782,6 +1795,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-21",
- "updated_at": "2026-12-21T12:26:20"
+ "latest": "2026-12-22",
+ "updated_at": "2026-12-22T05:35:59"
 }

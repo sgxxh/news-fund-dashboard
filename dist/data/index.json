@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "title": "",
    "mood": 0,
    "mood_level": "中性",
    "news_total": 0,
    "xwlb_total": 0,
-   "total_money": 3458.19,
-   "total_earn": -783.41,
-   "today_income": -52.94,
-   "today_income_rate": -1.51,
-   "generated_at": "2026-12-22T05:35:59"
+   "total_money": 3508.19,
+   "total_earn": -783.44,
+   "today_income": -39.02,
+   "today_income_rate": -1.11,
+   "generated_at": "2026-12-23T04:49:24"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "12月22日日知录-十余地首季发债计划近万亿：江苏1月六成拟再融资，黑龙江3月九成拟新增",
+   "mood": 12.4,
+   "mood_level": "温和偏多",
+   "news_total": 21,
+   "xwlb_total": 25,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-23T04:49:05"
   },
   {
    "date": "2026-12-21",
@@ -1795,6 +1808,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-22",
- "updated_at": "2026-12-22T12:16:10"
+ "latest": "2026-12-23",
+ "updated_at": "2026-12-23T04:49:24"
 }

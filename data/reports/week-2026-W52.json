@@ -1,0 +1,586 @@
+{
+ "key": "2026-W52",
+ "label": "周报",
+ "type": "week",
+ "date_from": "2026-12-21",
+ "date_to": "2026-12-25",
+ "days": 5,
+ "dates": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "avg_mood": 6.6,
+ "mood_series": [
+  {
+   "date": "2026-12-21",
+   "mood": 10.4
+  },
+  {
+   "date": "2026-12-22",
+   "mood": 12.4
+  },
+  {
+   "date": "2026-12-23",
+   "mood": -1.7
+  },
+  {
+   "date": "2026-12-24",
+   "mood": 12.0
+  },
+  {
+   "date": "2026-12-25",
+   "mood": 0
+  }
+ ],
+ "keywords": [
+  {
+   "word": "程序",
+   "count": 410,
+   "weight": 1.0
+  },
+  {
+   "word": "微信",
+   "count": 370,
+   "weight": 0.902
+  },
+  {
+   "word": "事儿",
+   "count": 368,
+   "weight": 0.898
+  },
+  {
+   "word": "整理",
+   "count": 184,
+   "weight": 0.449
+  },
+  {
+   "word": "平台",
+   "count": 173,
+   "weight": 0.422
+  },
+  {
+   "word": "信息",
+   "count": 166,
+   "weight": 0.405
+  },
+  {
+   "word": "服务",
+   "count": 159,
+   "weight": 0.388
+  },
+  {
+   "word": "记录",
+   "count": 134,
+   "weight": 0.327
+  },
+  {
+   "word": "核心",
+   "count": 112,
+   "weight": 0.273
+  },
+  {
+   "word": "实际",
+   "count": 108,
+   "weight": 0.263
+  },
+  {
+   "word": "资料",
+   "count": 106,
+   "weight": 0.259
+  },
+  {
+   "word": "银行",
+   "count": 103,
+   "weight": 0.251
+  },
+  {
+   "word": "订单",
+   "count": 101,
+   "weight": 0.246
+  },
+  {
+   "word": "公告",
+   "count": 98,
+   "weight": 0.239
+  },
+  {
+   "word": "正文",
+   "count": 97,
+   "weight": 0.237
+  },
+  {
+   "word": "调查",
+   "count": 92,
+   "weight": 0.224
+  },
+  {
+   "word": "版权",
+   "count": 91,
+   "weight": 0.222
+  },
+  {
+   "word": "商业用途",
+   "count": 91,
+   "weight": 0.222
+  },
+  {
+   "word": "规则",
+   "count": 87,
+   "weight": 0.212
+  },
+  {
+   "word": "出口",
+   "count": 84,
+   "weight": 0.205
+  },
+  {
+   "word": "国家",
+   "count": 84,
+   "weight": 0.205
+  },
+  {
+   "word": "医保",
+   "count": 77,
+   "weight": 0.188
+  },
+  {
+   "word": "产品",
+   "count": 75,
+   "weight": 0.183
+  },
+  {
+   "word": "条件",
+   "count": 73,
+   "weight": 0.178
+  },
+  {
+   "word": "报价",
+   "count": 67,
+   "weight": 0.163
+  },
+  {
+   "word": "价格",
+   "count": 65,
+   "weight": 0.159
+  },
+  {
+   "word": "芯片",
+   "count": 62,
+   "weight": 0.151
+  },
+  {
+   "word": "人员",
+   "count": 60,
+   "weight": 0.146
+  },
+  {
+   "word": "口径",
+   "count": 59,
+   "weight": 0.144
+  },
+  {
+   "word": "文件",
+   "count": 59,
+   "weight": 0.144
+  },
+  {
+   "word": "交易",
+   "count": 58,
+   "weight": 0.141
+  },
+  {
+   "word": "设备",
+   "count": 55,
+   "weight": 0.134
+  },
+  {
+   "word": "通报",
+   "count": 55,
+   "weight": 0.134
+  },
+  {
+   "word": "标准",
+   "count": 53,
+   "weight": 0.129
+  },
+  {
+   "word": "范围",
+   "count": 53,
+   "weight": 0.129
+  },
+  {
+   "word": "材料",
+   "count": 53,
+   "weight": 0.129
+  },
+  {
+   "word": "员工",
+   "count": 51,
+   "weight": 0.124
+  },
+  {
+   "word": "商品",
+   "count": 48,
+   "weight": 0.117
+  },
+  {
+   "word": "证明",
+   "count": 46,
+   "weight": 0.112
+  },
+  {
+   "word": "法院",
+   "count": 46,
+   "weight": 0.112
+  },
+  {
+   "word": "机构",
+   "count": 44,
+   "weight": 0.107
+  },
+  {
+   "word": "变化",
+   "count": 43,
+   "weight": 0.105
+  },
+  {
+   "word": "电池",
+   "count": 42,
+   "weight": 0.102
+  },
+  {
+   "word": "患者",
+   "count": 40,
+   "weight": 0.098
+  },
+  {
+   "word": "美国",
+   "count": 40,
+   "weight": 0.098
+  },
+  {
+   "word": "个人",
+   "count": 40,
+   "weight": 0.098
+  },
+  {
+   "word": "销售",
+   "count": 39,
+   "weight": 0.095
+  },
+  {
+   "word": "关系",
+   "count": 38,
+   "weight": 0.093
+  },
+  {
+   "word": "上海",
+   "count": 35,
+   "weight": 0.085
+  },
+  {
+   "word": "集团",
+   "count": 35,
+   "weight": 0.085
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "PCB",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "中证A500",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "中证红利低波",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "固收+",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "港股创新药",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": 0.0,
+   "max_score": 0.0,
+   "min_score": 0.0,
+   "news_count": 0
+  }
+ ],
+ "nav_series": [
+  {
+   "date": "2026-12-25",
+   "total": 3581.36,
+   "earn": -810.25,
+   "today_income": -13.34
+  }
+ ],
+ "holding_change": [
+  {
+   "code": "021000",
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "sector": "纳斯达克100",
+   "money": 2034.92,
+   "weight": 56.82,
+   "earn_pct": -5.36,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "720001",
+   "name": "财通价值动量混合A",
+   "sector": "PCB",
+   "money": 773.26,
+   "weight": 21.59,
+   "earn_pct": -46.81,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "019671",
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "sector": "港股创新药",
+   "money": 294.07,
+   "weight": 8.21,
+   "earn_pct": -1.98,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "007466",
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
+   "sector": "中证红利低波",
+   "money": 253.73,
+   "weight": 7.08,
+   "earn_pct": 3.04,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "000143",
+   "name": "鹏华双债加利债券A",
+   "sector": "固收+",
+   "money": 225.38,
+   "weight": 6.29,
+   "earn_pct": -6.69,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  },
+  {
+   "code": "022459",
+   "name": "易方达中证A500ETF联接A",
+   "sector": "中证A500",
+   "money": 0.0,
+   "weight": 0.0,
+   "earn_pct": 0.0,
+   "money_delta": 0.0,
+   "earn_pct_delta": 0.0
+  }
+ ],
+ "advice_consistency": [
+  {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "鹏华双债加利债券A",
+   "dominant": "持有偏乐观",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "财通价值动量混合A",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "易方达中证A500ETF联接A",
+   "dominant": "零头持仓·可并入同类",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "零头持仓·可并入同类": 1
+   }
+  },
+  {
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "持有偏谨慎",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "持有偏谨慎": 1
+   }
+  }
+ ],
+ "top_events": [
+  {
+   "date": "2026-12-21",
+   "title": "中国经济年会谈2027年：扩内需先看居民增收与就业",
+   "heat": 86.0,
+   "sentiment": 10,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "纪事| 浏阳烟花厂38人遇难报告出炉：查出重大隐患，监管仍放行？",
+   "heat": 95.0,
+   "sentiment": -6,
+   "category": "纪事"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "话题| 上海打车平均等15分钟，特惠单少六成：下班回家为何更难了？",
+   "heat": 90.0,
+   "sentiment": 7,
+   "category": "话题"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "十余地首季发债计划近万亿：江苏1月六成拟再融资，黑龙江3月九成拟新增",
+   "heat": 85.0,
+   "sentiment": 8,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "央视揭社保挂靠“自掏2600元发工资”：违规缴费记录可能被清退",
+   "heat": 90.0,
+   "sentiment": -6,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "父亲签约，31岁女儿被撬窗带走：亲属委托不能代替本人同意",
+   "heat": 90.0,
+   "sentiment": -6,
+   "category": "社会"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "快递年业务量首破2000亿件：中西部份额升，工厂物流争服务收入",
+   "heat": 86.0,
+   "sentiment": 7,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "12月LPR维持3.0%和3.5%：11月企业新贷利率同比降、住房新贷利率同比基本持平",
+   "heat": 90.0,
+   "sentiment": 5,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "长鑫拟投26.44亿港元入股中兴：存储厂把钱投向客户和测试设备",
+   "heat": 84.0,
+   "sentiment": 7,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "小鹏Robotaxi向广州公众开放：天河黄埔可叫车，主驾仍有安全员",
+   "heat": 83.0,
+   "sentiment": 7,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "纪事| 从个别猪贩的违法交易到持证企业的查验检疫，问题出在哪儿？",
+   "heat": 95.0,
+   "sentiment": -2,
+   "category": "纪事"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "易炼红被双开：通报同时点出干预司法、助长统计造假与涉嫌受贿",
+   "heat": 95.0,
+   "sentiment": -2,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "滴滴高德享道集体表态：全力接住乘客打车需求",
+   "heat": 80.0,
+   "sentiment": 7,
+   "category": "社会"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "纪事| 汽车站老去但跨省大巴复苏：车和路换了办法，到底省下了啥？",
+   "heat": 88.0,
+   "sentiment": 4,
+   "category": "纪事"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "高能同步辐射光源通过国家验收、向全球开放：航发叶片的微裂纹已经照出来了",
+   "heat": 85.0,
+   "sentiment": 5,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "世行将中国2026年增速预测调至4.5%：出口预计增9.2%，居民消费增4.2%",
+   "heat": 90.0,
+   "sentiment": 2,
+   "category": "财经"
+  }
+ ],
+ "stats": {
+  "news_total": 91,
+  "xwlb_total": 98
+ },
+ "generated_at": "2026-12-25T04:41:07",
+ "type_label": "周报"
+}

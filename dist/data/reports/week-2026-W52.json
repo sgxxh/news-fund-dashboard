@@ -3,16 +3,17 @@
  "label": "周报",
  "type": "week",
  "date_from": "2026-12-21",
- "date_to": "2026-12-25",
- "days": 5,
+ "date_to": "2026-12-27",
+ "days": 6,
  "dates": [
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-27"
  ],
- "avg_mood": 6.6,
+ "avg_mood": 7.8,
  "mood_series": [
   {
    "date": "2026-12-21",
@@ -33,258 +34,262 @@
   {
    "date": "2026-12-25",
    "mood": 0
+  },
+  {
+   "date": "2026-12-27",
+   "mood": 13.9
   }
  ],
  "keywords": [
   {
    "word": "程序",
-   "count": 410,
+   "count": 493,
    "weight": 1.0
   },
   {
    "word": "微信",
-   "count": 370,
-   "weight": 0.902
+   "count": 453,
+   "weight": 0.919
   },
   {
    "word": "事儿",
-   "count": 368,
-   "weight": 0.898
+   "count": 450,
+   "weight": 0.913
   },
   {
    "word": "整理",
-   "count": 184,
-   "weight": 0.449
+   "count": 222,
+   "weight": 0.45
   },
   {
    "word": "平台",
-   "count": 173,
-   "weight": 0.422
+   "count": 194,
+   "weight": 0.394
   },
   {
    "word": "信息",
-   "count": 166,
-   "weight": 0.405
+   "count": 190,
+   "weight": 0.385
   },
   {
    "word": "服务",
-   "count": 159,
-   "weight": 0.388
+   "count": 187,
+   "weight": 0.379
   },
   {
    "word": "记录",
    "count": 134,
-   "weight": 0.327
+   "weight": 0.272
   },
   {
    "word": "核心",
-   "count": 112,
-   "weight": 0.273
-  },
-  {
-   "word": "实际",
-   "count": 108,
-   "weight": 0.263
+   "count": 132,
+   "weight": 0.268
   },
   {
    "word": "资料",
-   "count": 106,
-   "weight": 0.259
+   "count": 122,
+   "weight": 0.247
+  },
+  {
+   "word": "实际",
+   "count": 121,
+   "weight": 0.245
+  },
+  {
+   "word": "正文",
+   "count": 116,
+   "weight": 0.235
+  },
+  {
+   "word": "版权",
+   "count": 110,
+   "weight": 0.223
+  },
+  {
+   "word": "商业用途",
+   "count": 110,
+   "weight": 0.223
+  },
+  {
+   "word": "国家",
+   "count": 108,
+   "weight": 0.219
   },
   {
    "word": "银行",
    "count": 103,
-   "weight": 0.251
+   "weight": 0.209
   },
   {
    "word": "订单",
    "count": 101,
-   "weight": 0.246
+   "weight": 0.205
   },
   {
    "word": "公告",
    "count": 98,
-   "weight": 0.239
-  },
-  {
-   "word": "正文",
-   "count": 97,
-   "weight": 0.237
+   "weight": 0.199
   },
   {
    "word": "调查",
    "count": 92,
-   "weight": 0.224
-  },
-  {
-   "word": "版权",
-   "count": 91,
-   "weight": 0.222
-  },
-  {
-   "word": "商业用途",
-   "count": 91,
-   "weight": 0.222
+   "weight": 0.187
   },
   {
    "word": "规则",
    "count": 87,
-   "weight": 0.212
+   "weight": 0.176
   },
   {
    "word": "出口",
    "count": 84,
-   "weight": 0.205
+   "weight": 0.17
   },
   {
-   "word": "国家",
-   "count": 84,
-   "weight": 0.205
+   "word": "交易",
+   "count": 78,
+   "weight": 0.158
+  },
+  {
+   "word": "口径",
+   "count": 77,
+   "weight": 0.156
   },
   {
    "word": "医保",
    "count": 77,
-   "weight": 0.188
+   "weight": 0.156
   },
   {
    "word": "产品",
    "count": 75,
-   "weight": 0.183
+   "weight": 0.152
+  },
+  {
+   "word": "人员",
+   "count": 73,
+   "weight": 0.148
   },
   {
    "word": "条件",
    "count": 73,
-   "weight": 0.178
+   "weight": 0.148
   },
   {
    "word": "报价",
    "count": 67,
-   "weight": 0.163
+   "weight": 0.136
+  },
+  {
+   "word": "范围",
+   "count": 66,
+   "weight": 0.134
   },
   {
    "word": "价格",
    "count": 65,
-   "weight": 0.159
+   "weight": 0.132
+  },
+  {
+   "word": "材料",
+   "count": 63,
+   "weight": 0.128
   },
   {
    "word": "芯片",
    "count": 62,
-   "weight": 0.151
-  },
-  {
-   "word": "人员",
-   "count": 60,
-   "weight": 0.146
-  },
-  {
-   "word": "口径",
-   "count": 59,
-   "weight": 0.144
+   "weight": 0.126
   },
   {
    "word": "文件",
    "count": 59,
-   "weight": 0.144
+   "weight": 0.12
   },
   {
-   "word": "交易",
+   "word": "机构",
+   "count": 59,
+   "weight": 0.12
+  },
+  {
+   "word": "变化",
    "count": 58,
-   "weight": 0.141
+   "weight": 0.118
   },
   {
    "word": "设备",
    "count": 55,
-   "weight": 0.134
+   "weight": 0.112
   },
   {
    "word": "通报",
    "count": 55,
-   "weight": 0.134
+   "weight": 0.112
+  },
+  {
+   "word": "电池",
+   "count": 55,
+   "weight": 0.112
   },
   {
    "word": "标准",
    "count": 53,
-   "weight": 0.129
-  },
-  {
-   "word": "范围",
-   "count": 53,
-   "weight": 0.129
-  },
-  {
-   "word": "材料",
-   "count": 53,
-   "weight": 0.129
+   "weight": 0.108
   },
   {
    "word": "员工",
    "count": 51,
-   "weight": 0.124
+   "weight": 0.103
   },
   {
    "word": "商品",
    "count": 48,
-   "weight": 0.117
+   "weight": 0.097
+  },
+  {
+   "word": "风险",
+   "count": 47,
+   "weight": 0.095
   },
   {
    "word": "证明",
    "count": 46,
-   "weight": 0.112
+   "weight": 0.093
   },
   {
    "word": "法院",
    "count": 46,
-   "weight": 0.112
+   "weight": 0.093
   },
   {
-   "word": "机构",
-   "count": 44,
-   "weight": 0.107
-  },
-  {
-   "word": "变化",
+   "word": "生产",
    "count": 43,
-   "weight": 0.105
+   "weight": 0.087
   },
   {
-   "word": "电池",
+   "word": "成本",
    "count": 42,
-   "weight": 0.102
+   "weight": 0.085
   },
   {
    "word": "患者",
    "count": 40,
-   "weight": 0.098
+   "weight": 0.081
   },
   {
    "word": "美国",
    "count": 40,
-   "weight": 0.098
+   "weight": 0.081
+  },
+  {
+   "word": "研究",
+   "count": 40,
+   "weight": 0.081
   },
   {
    "word": "个人",
    "count": 40,
-   "weight": 0.098
-  },
-  {
-   "word": "销售",
-   "count": 39,
-   "weight": 0.095
-  },
-  {
-   "word": "关系",
-   "count": 38,
-   "weight": 0.093
-  },
-  {
-   "word": "上海",
-   "count": 35,
-   "weight": 0.085
-  },
-  {
-   "word": "集团",
-   "count": 35,
-   "weight": 0.085
+   "weight": 0.081
   }
  ],
  "sectors": [
@@ -334,9 +339,9 @@
  "nav_series": [
   {
    "date": "2026-12-25",
-   "total": 3581.36,
-   "earn": -810.25,
-   "today_income": -13.34
+   "total": 3565.62,
+   "earn": -825.99,
+   "today_income": -17.17
   }
  ],
  "holding_change": [
@@ -344,9 +349,9 @@
    "code": "021000",
    "name": "南方纳斯达克100指数发起(QDII)I",
    "sector": "纳斯达克100",
-   "money": 2034.92,
-   "weight": 56.82,
-   "earn_pct": -5.36,
+   "money": 2043.35,
+   "weight": 57.31,
+   "earn_pct": -4.96,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -354,9 +359,9 @@
    "code": "720001",
    "name": "财通价值动量混合A",
    "sector": "PCB",
-   "money": 773.26,
-   "weight": 21.59,
-   "earn_pct": -46.81,
+   "money": 748.04,
+   "weight": 20.98,
+   "earn_pct": -48.54,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -364,9 +369,9 @@
    "code": "019671",
    "name": "广发港股创新药ETF联接(QDII)C",
    "sector": "港股创新药",
-   "money": 294.07,
-   "weight": 8.21,
-   "earn_pct": -1.98,
+   "money": 293.87,
+   "weight": 8.24,
+   "earn_pct": -2.04,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -374,9 +379,9 @@
    "code": "007466",
    "name": "华泰柏瑞中证红利低波动ETF联接A",
    "sector": "中证红利低波",
-   "money": 253.73,
-   "weight": 7.08,
-   "earn_pct": 3.04,
+   "money": 254.98,
+   "weight": 7.15,
+   "earn_pct": 3.55,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -385,7 +390,7 @@
    "name": "鹏华双债加利债券A",
    "sector": "固收+",
    "money": 225.38,
-   "weight": 6.29,
+   "weight": 6.32,
    "earn_pct": -6.69,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
@@ -514,6 +519,13 @@
    "category": "财经"
   },
   {
+   "date": "2026-12-27",
+   "title": "大众首次出口在华研发新能源车：上汽大众ID. ERA 9X在越南上市",
+   "heat": 83.0,
+   "sentiment": 8,
+   "category": "财经"
+  },
+  {
    "date": "2026-12-21",
    "title": "12月LPR维持3.0%和3.5%：11月企业新贷利率同比降、住房新贷利率同比基本持平",
    "heat": 90.0,
@@ -533,6 +545,20 @@
    "heat": 83.0,
    "sentiment": 7,
    "category": "财经"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "11月工业利润增速降至4.9%：前11月钢铁、汽车利润均降逾25%",
+   "heat": 95.0,
+   "sentiment": 3,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "厄瓜多尔暴雨波及37.3万人：厄尔尼诺冲击道路与学校",
+   "heat": 87.0,
+   "sentiment": -5,
+   "category": "社会"
   },
   {
    "date": "2026-12-21",
@@ -570,6 +596,13 @@
    "category": "科技"
   },
   {
+   "date": "2026-12-27",
+   "title": "SK海力士提前量产HBM4E：客户需求转向8层32GB产品",
+   "heat": 85.0,
+   "sentiment": 5,
+   "category": "科技"
+  },
+  {
    "date": "2026-12-21",
    "title": "世行将中国2026年增速预测调至4.5%：出口预计增9.2%，居民消费增4.2%",
    "heat": 90.0,
@@ -578,9 +611,9 @@
   }
  ],
  "stats": {
-  "news_total": 91,
-  "xwlb_total": 98
+  "news_total": 110,
+  "xwlb_total": 119
  },
- "generated_at": "2026-12-25T04:41:07",
+ "generated_at": "2026-12-28T04:49:41",
  "type_label": "周报"
 }

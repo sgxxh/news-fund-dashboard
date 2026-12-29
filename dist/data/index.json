@@ -9,8 +9,8 @@
    "xwlb_total": 0,
    "total_money": 3616.03,
    "total_earn": -825.61,
-   "today_income": 13.9,
-   "today_income_rate": 0.38,
+   "today_income": 15.73,
+   "today_income_rate": 0.44,
    "generated_at": "2026-12-29T05:57:09"
   },
   {
@@ -1874,5 +1874,5 @@
   }
  ],
  "latest": "2026-12-29",
- "updated_at": "2026-12-29T05:57:09"
+ "updated_at": "2026-12-29T08:54:36"
 }

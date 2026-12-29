@@ -3,40 +3,303 @@
  "label": "周报",
  "type": "week",
  "date_from": "2026-12-28",
- "date_to": "2026-12-28",
- "days": 1,
+ "date_to": "2026-12-29",
+ "days": 2,
  "dates": [
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
- "avg_mood": 0.0,
+ "avg_mood": 9.8,
  "mood_series": [
   {
    "date": "2026-12-28",
-   "mood": 0
+   "mood": 3.3
+  },
+  {
+   "date": "2026-12-29",
+   "mood": 16.3
   }
  ],
- "keywords": [],
+ "keywords": [
+  {
+   "word": "程序",
+   "count": 163,
+   "weight": 1.0
+  },
+  {
+   "word": "微信",
+   "count": 152,
+   "weight": 0.933
+  },
+  {
+   "word": "事儿",
+   "count": 150,
+   "weight": 0.92
+  },
+  {
+   "word": "整理",
+   "count": 76,
+   "weight": 0.466
+  },
+  {
+   "word": "调查",
+   "count": 65,
+   "weight": 0.399
+  },
+  {
+   "word": "产品",
+   "count": 59,
+   "weight": 0.362
+  },
+  {
+   "word": "信息",
+   "count": 59,
+   "weight": 0.362
+  },
+  {
+   "word": "美国",
+   "count": 54,
+   "weight": 0.331
+  },
+  {
+   "word": "实际",
+   "count": 42,
+   "weight": 0.258
+  },
+  {
+   "word": "核心",
+   "count": 40,
+   "weight": 0.245
+  },
+  {
+   "word": "资料",
+   "count": 39,
+   "weight": 0.239
+  },
+  {
+   "word": "机构",
+   "count": 38,
+   "weight": 0.233
+  },
+  {
+   "word": "版权",
+   "count": 38,
+   "weight": 0.233
+  },
+  {
+   "word": "商业用途",
+   "count": 37,
+   "weight": 0.227
+  },
+  {
+   "word": "正文",
+   "count": 37,
+   "weight": 0.227
+  },
+  {
+   "word": "服务",
+   "count": 37,
+   "weight": 0.227
+  },
+  {
+   "word": "草案",
+   "count": 36,
+   "weight": 0.221
+  },
+  {
+   "word": "合作",
+   "count": 33,
+   "weight": 0.202
+  },
+  {
+   "word": "口径",
+   "count": 33,
+   "weight": 0.202
+  },
+  {
+   "word": "设备",
+   "count": 32,
+   "weight": 0.196
+  },
+  {
+   "word": "进口",
+   "count": 32,
+   "weight": 0.196
+  },
+  {
+   "word": "管理",
+   "count": 30,
+   "weight": 0.184
+  },
+  {
+   "word": "出口",
+   "count": 29,
+   "weight": 0.178
+  },
+  {
+   "word": "新华社",
+   "count": 28,
+   "weight": 0.172
+  },
+  {
+   "word": "科学",
+   "count": 28,
+   "weight": 0.172
+  },
+  {
+   "word": "研究",
+   "count": 27,
+   "weight": 0.166
+  },
+  {
+   "word": "国家",
+   "count": 26,
+   "weight": 0.16
+  },
+  {
+   "word": "税率",
+   "count": 26,
+   "weight": 0.16
+  },
+  {
+   "word": "公告",
+   "count": 25,
+   "weight": 0.153
+  },
+  {
+   "word": "古巴",
+   "count": 24,
+   "weight": 0.147
+  },
+  {
+   "word": "安全",
+   "count": 24,
+   "weight": 0.147
+  },
+  {
+   "word": "技能",
+   "count": 24,
+   "weight": 0.147
+  },
+  {
+   "word": "净值",
+   "count": 24,
+   "weight": 0.147
+  },
+  {
+   "word": "规则",
+   "count": 23,
+   "weight": 0.141
+  },
+  {
+   "word": "垃圾",
+   "count": 23,
+   "weight": 0.141
+  },
+  {
+   "word": "总统",
+   "count": 22,
+   "weight": 0.135
+  },
+  {
+   "word": "政府",
+   "count": 20,
+   "weight": 0.123
+  },
+  {
+   "word": "南极",
+   "count": 20,
+   "weight": 0.123
+  },
+  {
+   "word": "飞机",
+   "count": 19,
+   "weight": 0.117
+  },
+  {
+   "word": "生产",
+   "count": 19,
+   "weight": 0.117
+  },
+  {
+   "word": "试点",
+   "count": 19,
+   "weight": 0.117
+  },
+  {
+   "word": "法案",
+   "count": 18,
+   "weight": 0.11
+  },
+  {
+   "word": "客户",
+   "count": 18,
+   "weight": 0.11
+  },
+  {
+   "word": "球员",
+   "count": 18,
+   "weight": 0.11
+  },
+  {
+   "word": "工人",
+   "count": 18,
+   "weight": 0.11
+  },
+  {
+   "word": "学生",
+   "count": 18,
+   "weight": 0.11
+  },
+  {
+   "word": "技术",
+   "count": 17,
+   "weight": 0.104
+  },
+  {
+   "word": "物业",
+   "count": 17,
+   "weight": 0.104
+  },
+  {
+   "word": "供水",
+   "count": 17,
+   "weight": 0.104
+  },
+  {
+   "word": "风险",
+   "count": 16,
+   "weight": 0.098
+  }
+ ],
  "sectors": [
   {
    "sector": "PCB",
-   "avg_score": 0.0,
-   "max_score": 0.0,
-   "min_score": 0.0,
-   "news_count": 0
-  },
-  {
-   "sector": "中证A500",
-   "avg_score": 0.0,
-   "max_score": 0.0,
-   "min_score": 0.0,
-   "news_count": 0
+   "avg_score": 78.2,
+   "max_score": 78.2,
+   "min_score": 78.2,
+   "news_count": 4
   },
   {
    "sector": "中证红利低波",
-   "avg_score": 0.0,
-   "max_score": 0.0,
-   "min_score": 0.0,
-   "news_count": 0
+   "avg_score": 60.9,
+   "max_score": 60.9,
+   "min_score": 60.9,
+   "news_count": 3
+  },
+  {
+   "sector": "纳斯达克100",
+   "avg_score": 44.1,
+   "max_score": 44.1,
+   "min_score": 44.1,
+   "news_count": 4
+  },
+  {
+   "sector": "中证A500",
+   "avg_score": 43.8,
+   "max_score": 43.8,
+   "min_score": 43.8,
+   "news_count": 9
   },
   {
    "sector": "固收+",
@@ -47,13 +310,6 @@
   },
   {
    "sector": "港股创新药",
-   "avg_score": 0.0,
-   "max_score": 0.0,
-   "min_score": 0.0,
-   "news_count": 0
-  },
-  {
-   "sector": "纳斯达克100",
    "avg_score": 0.0,
    "max_score": 0.0,
    "min_score": 0.0,
@@ -62,10 +318,10 @@
  ],
  "nav_series": [
   {
-   "date": "2026-12-28",
-   "total": 3564.17,
-   "earn": -827.44,
-   "today_income": 21.55
+   "date": "2026-12-29",
+   "total": 3616.03,
+   "earn": -825.61,
+   "today_income": 13.9
   }
  ],
  "holding_change": [
@@ -73,9 +329,9 @@
    "code": "021000",
    "name": "南方纳斯达克100指数发起(QDII)I",
    "sector": "纳斯达克100",
-   "money": 2043.35,
-   "weight": 57.33,
-   "earn_pct": -4.96,
+   "money": 2092.22,
+   "weight": 57.86,
+   "earn_pct": -4.9,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -83,9 +339,9 @@
    "code": "720001",
    "name": "财通价值动量混合A",
    "sector": "PCB",
-   "money": 748.04,
-   "weight": 20.99,
-   "earn_pct": -48.54,
+   "money": 761.39,
+   "weight": 21.06,
+   "earn_pct": -47.63,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -93,9 +349,9 @@
    "code": "019671",
    "name": "广发港股创新药ETF联接(QDII)C",
    "sector": "港股创新药",
-   "money": 293.87,
-   "weight": 8.25,
-   "earn_pct": -2.04,
+   "money": 283.02,
+   "weight": 7.83,
+   "earn_pct": -5.66,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -103,9 +359,9 @@
    "code": "007466",
    "name": "华泰柏瑞中证红利低波ETF联接A",
    "sector": "中证红利低波",
-   "money": 254.98,
-   "weight": 7.15,
-   "earn_pct": 3.55,
+   "money": 255.84,
+   "weight": 7.08,
+   "earn_pct": 3.9,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -113,9 +369,9 @@
    "code": "000143",
    "name": "鹏华双债加利债券A",
    "sector": "固收+",
-   "money": 223.93,
-   "weight": 6.28,
-   "earn_pct": -7.29,
+   "money": 223.56,
+   "weight": 6.18,
+   "earn_pct": -7.45,
    "money_delta": 0.0,
    "earn_pct_delta": 0.0
   },
@@ -133,32 +389,22 @@
  "advice_consistency": [
   {
    "name": "华泰柏瑞中证红利低波ETF联接A",
-   "dominant": "持有偏乐观",
+   "dominant": "可考虑加仓",
    "days": 1,
    "total_days": 1,
    "ratio": 100,
    "detail": {
-    "持有偏乐观": 1
+    "可考虑加仓": 1
    }
   },
   {
-   "name": "广发港股创新药ETF联接(QDII)C",
-   "dominant": "持有偏乐观",
+   "name": "财通价值动量混合A",
+   "dominant": "可考虑加仓",
    "days": 1,
    "total_days": 1,
    "ratio": 100,
    "detail": {
-    "持有偏乐观": 1
-   }
-  },
-  {
-   "name": "鹏华双债加利债券A",
-   "dominant": "维持观望",
-   "days": 1,
-   "total_days": 1,
-   "ratio": 100,
-   "detail": {
-    "维持观望": 1
+    "可考虑加仓": 1
    }
   },
   {
@@ -172,31 +418,98 @@
    }
   },
   {
-   "name": "南方纳斯达克100指数发起(QDII)I",
-   "dominant": "持有偏谨慎",
+   "name": "鹏华双债加利债券A",
+   "dominant": "持有偏乐观",
    "days": 1,
    "total_days": 1,
    "ratio": 100,
    "detail": {
-    "持有偏谨慎": 1
+    "持有偏乐观": 1
    }
   },
   {
-   "name": "财通价值动量混合A",
-   "dominant": "持有偏谨慎",
+   "name": "南方纳斯达克100指数发起(QDII)I",
+   "dominant": "维持观望",
    "days": 1,
    "total_days": 1,
    "ratio": 100,
    "detail": {
-    "持有偏谨慎": 1
+    "维持观望": 1
+   }
+  },
+  {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "维持观望",
+   "days": 1,
+   "total_days": 1,
+   "ratio": 100,
+   "detail": {
+    "维持观望": 1
    }
   }
  ],
- "top_events": [],
+ "top_events": [
+  {
+   "date": "2026-12-29",
+   "title": "美国11月货物贸易逆差创纪录：资本品进口已占货物进口近一半",
+   "heat": 93.0,
+   "sentiment": 8,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "话题| 楼道堆物被清后索赔万元遭驳回：你家门前不是你家地盘",
+   "heat": 94.0,
+   "sentiment": -6,
+   "category": "话题"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "上海设定2028年AI目标：重点领域智能体普及率85%，2万台具身机器人实景应用",
+   "heat": 90.0,
+   "sentiment": 7,
+   "category": "科技"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "来源：微信小程序「晓事儿」｜2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
+   "heat": 92.0,
+   "sentiment": 6,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "比亚迪拟追投地平线：首笔3.9亿港元，另3.9亿取决于行权",
+   "heat": 88.0,
+   "sentiment": 7,
+   "category": "财经"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "古巴宣布与美国断交：要求美外交人员撤离，安理会将紧急开会",
+   "heat": 96.0,
+   "sentiment": -4,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "商务部完成两起对美贸易壁垒调查：涉及供应链和绿色产品，结论待公布",
+   "heat": 91.0,
+   "sentiment": -4,
+   "category": "时政"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "南水进京12周年：累计124亿立方米，已占北京中心城区近八成供水",
+   "heat": 88.0,
+   "sentiment": 5,
+   "category": "时政"
+  }
+ ],
  "stats": {
-  "news_total": 0,
-  "xwlb_total": 0
+  "news_total": 37,
+  "xwlb_total": 18
  },
- "generated_at": "2026-12-28T04:49:41",
+ "generated_at": "2026-12-29T05:57:09",
  "type_label": "周报"
 }

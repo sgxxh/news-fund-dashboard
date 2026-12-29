@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-28",
-   "title": "",
-   "mood": 0,
-   "mood_level": "中性",
-   "news_total": 0,
+   "date": "2026-12-29",
+   "title": "12月29日日知录-古巴宣布与美国断交：安理会将紧急开会",
+   "mood": 16.3,
+   "mood_level": "温和偏多",
+   "news_total": 19,
    "xwlb_total": 0,
-   "total_money": 3566.03,
-   "total_earn": -825.59,
-   "today_income": 1.85,
-   "today_income_rate": 0.05,
-   "generated_at": "2026-12-28T04:49:40"
+   "total_money": 3616.03,
+   "total_earn": -825.61,
+   "today_income": 13.9,
+   "today_income_rate": 0.38,
+   "generated_at": "2026-12-29T05:57:09"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "12月28日日知录-人工智能法草案初审：拟对关键人工智能作特别规定",
+   "mood": 3.3,
+   "mood_level": "中性",
+   "news_total": 18,
+   "xwlb_total": 18,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-29T05:56:35"
   },
   {
    "date": "2026-12-27",
@@ -1860,6 +1873,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-28",
- "updated_at": "2026-12-28T13:46:17"
+ "latest": "2026-12-29",
+ "updated_at": "2026-12-29T05:57:09"
 }

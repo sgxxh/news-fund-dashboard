@@ -1,154 +1,13 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T05:57:09",
+ "generated_at": "2026-12-30T04:57:59",
  "session": "auto",
  "digest_title": "12月29日日知录-古巴宣布与美国断交：安理会将紧急开会",
  "funds": {
-  "ok": true,
-  "reason": "",
-  "summary": {
-   "hold_cost": 4441.65,
-   "today_income": 13.64,
-   "today_income_rate": 0.38,
-   "total_money": 3629.67,
-   "total_earn": -811.98,
-   "count": 6,
-   "total_earn_pct": -18.28
-  },
-  "holdings": [
-   {
-    "account": "默认",
-    "fund_id": "23918",
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "money": 2086.98,
-    "earn": -113.13,
-    "earn_pct": -5.14,
-    "share": 971.05,
-    "cost": 2.2657,
-    "category": 3,
-    "nav": 2.1492,
-    "day_pct": -0.25,
-    "nav_date": "2026-12-29",
-    "est_pct": -0.25,
-    "est_date": "2026-12-28",
-    "year_pct": 5.16,
-    "sector": "纳斯达克100",
-    "sector_pct": -0.28,
-    "market_type": "us",
-    "weight": 57.5
-   },
-   {
-    "account": "默认",
-    "fund_id": "138",
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "money": 775.13,
-    "earn": -678.62,
-    "earn_pct": -46.68,
-    "share": 98.13,
-    "cost": 14.8145,
-    "category": 1,
-    "nav": 7.899,
-    "day_pct": 1.8,
-    "nav_date": "2026-12-29",
-    "est_pct": 1.8,
-    "est_date": "2026-12-29",
-    "year_pct": -5.68,
-    "sector": "PCB",
-    "sector_pct": 1.78,
-    "market_type": "ch",
-    "weight": 21.36
-   },
-   {
-    "account": "默认",
-    "fund_id": "22504",
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "money": 286.79,
-    "earn": -13.21,
-    "earn_pct": -4.4,
-    "share": 222.85,
-    "cost": 1.34619699,
-    "category": 6,
-    "nav": 1.2869,
-    "day_pct": 1.33,
-    "nav_date": "2026-12-29",
-    "est_pct": 1.33,
-    "est_date": "2026-12-29",
-    "year_pct": 1.23,
-    "sector": "港股创新药",
-    "sector_pct": 1.43,
-    "market_type": "hk",
-    "weight": 7.9
-   },
-   {
-    "account": "默认",
-    "fund_id": "5773",
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
-    "money": 256.76,
-    "earn": 10.52,
-    "earn_pct": 4.27,
-    "share": 150.67,
-    "cost": 1.6342938,
-    "category": 3,
-    "nav": 1.7041,
-    "day_pct": 0.36,
-    "nav_date": "2026-12-29",
-    "est_pct": 0.36,
-    "est_date": "2026-12-29",
-    "year_pct": 6.28,
-    "sector": "中证红利低波",
-    "sector_pct": 0.39,
-    "market_type": "ch",
-    "weight": 7.07
-   },
-   {
-    "account": "默认",
-    "fund_id": "11353",
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "money": 224.01,
-    "earn": -17.54,
-    "earn_pct": -7.26,
-    "share": 109.78,
-    "cost": 2.20030971,
-    "category": 2,
-    "nav": 2.0405,
-    "day_pct": 0.2,
-    "nav_date": "2026-12-29",
-    "est_pct": 0.2,
-    "est_date": "2026-12-29",
-    "year_pct": -1.67,
-    "sector": "固收+",
-    "sector_pct": 0.11,
-    "market_type": "ch",
-    "weight": 6.17
-   },
-   {
-    "account": "默认",
-    "fund_id": "25645",
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "money": 0.0,
-    "earn": 0.0,
-    "earn_pct": 0.0,
-    "share": 0.0,
-    "cost": 1.2549,
-    "category": 3,
-    "nav": 1.0568,
-    "day_pct": 0.22,
-    "nav_date": "2026-12-29",
-    "est_pct": 0.22,
-    "est_date": "2026-12-29",
-    "year_pct": -14.34,
-    "sector": "中证A500",
-    "sector_pct": 0.22,
-    "market_type": "ch",
-    "weight": 0.0
-   }
-  ],
+  "ok": false,
+  "reason": "HISTORICAL_NO_SNAPSHOT",
+  "summary": {},
+  "holdings": [],
   "index": []
  },
  "analysis": {
@@ -175,8 +34,8 @@
    },
    {
     "word": "美国",
-    "count": 35,
-    "weight": 0.422
+    "count": 37,
+    "weight": 0.446
    },
    {
     "word": "进口",
@@ -200,8 +59,13 @@
    },
    {
     "word": "调查",
-    "count": 27,
-    "weight": 0.325
+    "count": 28,
+    "weight": 0.337
+   },
+   {
+    "word": "古巴",
+    "count": 26,
+    "weight": 0.313
    },
    {
     "word": "实际",
@@ -212,11 +76,6 @@
     "word": "税率",
     "count": 26,
     "weight": 0.313
-   },
-   {
-    "word": "古巴",
-    "count": 24,
-    "weight": 0.289
    },
    {
     "word": "安全",
@@ -424,6 +283,11 @@
     "weight": 0.145
    },
    {
+    "word": "会议",
+    "count": 12,
+    "weight": 0.145
+   },
+   {
     "word": "研究",
     "count": 12,
     "weight": 0.145
@@ -447,380 +311,13 @@
     "word": "GDP",
     "count": 12,
     "weight": 0.145
-   },
-   {
-    "word": "教育",
-    "count": 12,
-    "weight": 0.145
    }
   ],
-  "market_mood": 16.3,
-  "market_mood_level": "温和偏多",
-  "sector_impacts": {
-   "PCB": {
-    "sector": "PCB",
-    "news_count": 4,
-    "score": 78.2,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "美国11月货物贸易逆差创纪录：资本品进口已占货物进口近一半",
-      "sentiment": 8,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "利好",
-       "新高",
-       "扩大"
-      ]
-     },
-     {
-      "title": "上海设定2028年AI目标：重点领域智能体普及率85%，2万台具身机器人实景应用",
-      "sentiment": 7,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "量产",
-       "创新",
-       "订单"
-      ]
-     },
-     {
-      "title": "香港11月出口同比增43.3%：机电、电脑及通信类商品贡献逾九成增量",
-      "sentiment": 3,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "订单"
-      ]
-     },
-     {
-      "title": "30尾亚成体中华鲟在舟山入海：科研团队计划追踪3至5年",
-      "sentiment": -1,
-      "heat": 85.0,
-      "hits": [
-       "调查"
-      ]
-     }
-    ]
-   },
-   "中证A500": {
-    "sector": "中证A500",
-    "news_count": 9,
-    "score": 43.8,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "美国11月货物贸易逆差创纪录：资本品进口已占货物进口近一半",
-      "sentiment": 8,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "利好",
-       "新高",
-       "扩大"
-      ]
-     },
-     {
-      "title": "上海设定2028年AI目标：重点领域智能体普及率85%，2万台具身机器人实景应用",
-      "sentiment": 7,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "量产",
-       "创新",
-       "订单"
-      ]
-     },
-     {
-      "title": "来源：微信小程序「晓事儿」｜2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
-      "sentiment": 6,
-      "heat": 92.0,
-      "hits": [
-       "增长",
-       "扩大",
-       "盈利",
-       "订单"
-      ]
-     },
-     {
-      "title": "元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
-      "sentiment": -4,
-      "heat": 93.0,
-      "hits": [
-       "下调",
-       "关税"
-      ]
-     }
-    ]
-   },
-   "中证红利低波": {
-    "sector": "中证红利低波",
-    "news_count": 3,
-    "score": 60.9,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "美国11月货物贸易逆差创纪录：资本品进口已占货物进口近一半",
-      "sentiment": 8,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "利好",
-       "新高",
-       "扩大"
-      ]
-     },
-     {
-      "title": "产业工人队伍建设法草案初审：拟推动技能等级与待遇、晋升挂钩",
-      "sentiment": 1,
-      "heat": 90.0,
-      "hits": [
-       "创新"
-      ]
-     },
-     {
-      "title": "工银首只五年期养老理财到期：累计净值增14.35%，发行基准年化5%—7%",
-      "sentiment": 1,
-      "heat": 90.0,
-      "hits": [
-       "增长",
-       "风险"
-      ]
-     }
-    ]
-   },
-   "固收+": {
-    "sector": "固收+",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "港股创新药": {
-    "sector": "港股创新药",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "纳斯达克100": {
-    "sector": "纳斯达克100",
-    "news_count": 4,
-    "score": 44.1,
-    "level": "偏多",
-    "drivers": [
-     {
-      "title": "美国11月货物贸易逆差创纪录：资本品进口已占货物进口近一半",
-      "sentiment": 8,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "利好",
-       "新高",
-       "扩大"
-      ]
-     },
-     {
-      "title": "古巴宣布与美国断交：要求美外交人员撤离，安理会将紧急开会",
-      "sentiment": -4,
-      "heat": 96.0,
-      "hits": [
-       "合作",
-       "危机",
-       "撤离",
-       "紧张"
-      ]
-     },
-     {
-      "title": "纪事| 国产固定翼飞机飞抵南极：科学的远方，需要一条能够往返的路",
-      "sentiment": 3,
-      "heat": 95.0,
-      "hits": [
-       "突破",
-       "支持",
-       "合作",
-       "调查"
-      ]
-     },
-     {
-      "title": "香港11月出口同比增43.3%：机电、电脑及通信类商品贡献逾九成增量",
-      "sentiment": 3,
-      "heat": 93.0,
-      "hits": [
-       "增长",
-       "订单"
-      ]
-     }
-    ]
-   }
-  },
-  "advices": [
-   {
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波ETF联接A",
-    "sector": "中证红利低波",
-    "weight": 7.08,
-    "tiny": false,
-    "earn_pct": 3.9,
-    "day_pct": 0.34,
-    "year_pct": 6.28,
-    "news_score": 60.9,
-    "news_count": 3,
-    "news_level": "偏多",
-    "momentum": 17.8,
-    "deviation": 57.5,
-    "total_score": 47.3,
-    "action": "可考虑加仓",
-    "reason": "板块命中 3 条相关新闻，消息面偏多；动量中性；仓位占比 7.1% 偏低"
-   },
-   {
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "sector": "PCB",
-    "weight": 21.06,
-    "tiny": false,
-    "earn_pct": -47.63,
-    "day_pct": 1.78,
-    "year_pct": -5.68,
-    "news_score": 78.2,
-    "news_count": 4,
-    "news_level": "偏多",
-    "momentum": 2.9,
-    "deviation": -26.4,
-    "total_score": 42.7,
-    "action": "可考虑加仓",
-    "reason": "板块命中 4 条相关新闻，消息面偏多；动量中性；浮亏 -47.6%，关注补仓成本"
-   },
-   {
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "sector": "中证A500",
-    "weight": 0.0,
-    "tiny": true,
-    "earn_pct": 0.0,
-    "day_pct": -0.13,
-    "year_pct": -14.34,
-    "news_score": 43.8,
-    "news_count": 9,
-    "news_level": "偏多",
-    "momentum": -32.4,
-    "deviation": 0.0,
-    "total_score": 12.2,
-    "action": "零头持仓·可并入同类",
-    "reason": "仅占 0.00%，属尾数份额；板块消息面偏多，建议与同标的主份额合并管理，单独调仓意义不大"
-   },
-   {
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "sector": "固收+",
-    "weight": 6.18,
-    "tiny": false,
-    "earn_pct": -7.45,
-    "day_pct": -0.17,
-    "year_pct": -1.67,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": -5.6,
-    "deviation": 62.9,
-    "total_score": 10.9,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 6.2% 偏低"
-   },
-   {
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "sector": "纳斯达克100",
-    "weight": 57.86,
-    "tiny": false,
-    "earn_pct": -4.9,
-    "day_pct": -0.06,
-    "year_pct": 5.16,
-    "news_score": 44.1,
-    "news_count": 4,
-    "news_level": "偏多",
-    "momentum": 11.3,
-    "deviation": -100,
-    "total_score": 5.4,
-    "action": "维持观望",
-    "reason": "板块命中 4 条相关新闻，消息面偏多；动量中性；仓位占比 57.9% 偏集中"
-   },
-   {
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "sector": "港股创新药",
-    "weight": 7.83,
-    "tiny": false,
-    "earn_pct": -5.66,
-    "day_pct": -3.69,
-    "year_pct": 1.23,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": -22.4,
-    "deviation": 53.0,
-    "total_score": 3.9,
-    "action": "维持观望",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 7.8% 偏低"
-   }
-  ],
-  "forecast": [
-   {
-    "sector": "中证红利低波",
-    "bias": "看多",
-    "prob": 66,
-    "confidence": "中",
-    "news_count": 3,
-    "blend": 44.8,
-    "note": "消息面 +61 / 中期动量 +21"
-   },
-   {
-    "sector": "PCB",
-    "bias": "看多",
-    "prob": 64,
-    "confidence": "中",
-    "news_count": 4,
-    "blend": 39.4,
-    "note": "消息面 +78 / 中期动量 -19"
-   },
-   {
-    "sector": "纳斯达克100",
-    "bias": "看多",
-    "prob": 62,
-    "confidence": "中",
-    "news_count": 4,
-    "blend": 33.3,
-    "note": "消息面 +44 / 中期动量 +17"
-   },
-   {
-    "sector": "中证A500",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "高",
-    "news_count": 9,
-    "blend": 8.5,
-    "note": "消息面 +44 / 中期动量 -44"
-   },
-   {
-    "sector": "港股创新药",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": 1.6,
-    "note": "消息面 +0 / 中期动量 +4"
-   },
-   {
-    "sector": "固收+",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": -2.2,
-    "note": "消息面 +0 / 中期动量 -6"
-   }
-  ],
+  "market_mood": 9.6,
+  "market_mood_level": "中性",
+  "sector_impacts": {},
+  "advices": [],
+  "forecast": [],
   "category_dist": {
    "时政": 7,
    "纪事": 1,
@@ -828,7 +325,8 @@
    "财经": 4,
    "社会": 3,
    "体育": 1,
-   "科技": 2
+   "科技": 2,
+   "新闻联播": 19
   },
   "top_news": [
    {
@@ -931,7 +429,7 @@
    },
    {
     "id": 30050,
-    "title": "来源：微信小程序「晓事儿」｜2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
+    "title": "2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：国家统计局12月28日公布2025年GDP最终核实结果，实际增速仍为5.0%，现价总量较初步核算减少1306亿元。两次统计描画出的产业冷热却有区别：建筑业降幅更大，住宿餐饮业增速更高，房地产业由微增改为微降。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "财经",
     "heat": 92.0,
@@ -987,7 +485,7 @@
    },
    {
     "id": 30033,
-    "title": "元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
+    "title": "来源：微信小程序「晓事儿」｜元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：2027年1月1日起，936项商品将适用低于最惠国税率的进口暂定税率。除单焦外的人工晶状体新增2%的暂定税率，燃料电池用气体扩散层由9%降至5%；部分成熟工业品则取消进口优惠。这份清单真正改变的是具体货物的进口税费。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 93.0,
@@ -1272,7 +770,7 @@
    },
    {
     "id": 30033,
-    "title": "元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
+    "title": "来源：微信小程序「晓事儿」｜元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：2027年1月1日起，936项商品将适用低于最惠国税率的进口暂定税率。除单焦外的人工晶状体新增2%的暂定税率，燃料电池用气体扩散层由9%降至5%；部分成熟工业品则取消进口优惠。这份清单真正改变的是具体货物的进口税费。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 93.0,
@@ -1406,7 +904,7 @@
    },
    {
     "id": 30050,
-    "title": "来源：微信小程序「晓事儿」｜2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
+    "title": "2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：国家统计局12月28日公布2025年GDP最终核实结果，实际增速仍为5.0%，现价总量较初步核算减少1306亿元。两次统计描画出的产业冷热却有区别：建筑业降幅更大，住宿餐饮业增速更高，房地产业由微增改为微降。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "财经",
     "heat": 92.0,
@@ -1699,15 +1197,288 @@
     "publish_time": "2026-12-29T08:36:10",
     "source": "日知录",
     "story_len": 1508
+   },
+   {
+    "id": "xwlb-0",
+    "title": "【我们的2026】于细微处暖民生",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-1",
+    "title": "李强分别会见泰国总理、越南总理、老挝总理",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-2",
+    "title": "李强分别会见缅甸总统、柬埔寨首相",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-3",
+    "title": "十四届全国人大常委会第二十六次会议举行第二次全体会议",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-4",
+    "title": "赵乐际同全国人大常委会会议列席代表座谈",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-5",
+    "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-6",
+    "title": "中央军委表彰全军军事训练先进单位和先进个人",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-7",
+    "title": "我国将延续并优化实施财政金融协同促内需政策“组合拳”",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 1,
+    "sent_hits": [
+     "优化"
+    ],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "内需",
+       "政策",
+       "财政"
+      ],
+      "n": 3
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-8",
+    "title": "2026年我国航天发射次数创历史新高",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 3,
+    "sent_hits": [
+     "新高"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-9",
+    "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-10",
+    "title": "国内联播快讯",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-11",
+    "title": "元旦食品安全专项抽检显示节日热销食品安全状况总体稳定",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-12",
+    "title": "两项出入境便利新政发布",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-13",
+    "title": "西藏装机规模最大的风电基地一期项目全容量并网发电",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-14",
+    "title": "总台《2027年春节联欢晚会》分会场发布",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-15",
+    "title": "古巴宣布与美国断交 称绝不放弃自卫权 多国政府与国际组织反对美国对古巴发动军事行动",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [
+     {
+      "sector": "纳斯达克100",
+      "hits": [
+       "美国"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-16",
+    "title": "国际联播快讯",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-17",
+    "title": "普京称将调查俄导弹因技术故障误入芬兰",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": -1,
+    "sent_hits": [
+     "调查"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-18",
+    "title": "伊朗称两艘油轮在霍尔木兹海峡触雷爆炸",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": -2,
+    "sent_hits": [
+     "爆炸"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
    }
   ],
   "stats": {
    "news_total": 19,
-   "xwlb_total": 0,
-   "scored_total": 19,
-   "pos": 11,
-   "neg": 8,
-   "neutral": 0
+   "xwlb_total": 19,
+   "scored_total": 38,
+   "pos": 13,
+   "neg": 10,
+   "neutral": 15
   }
  },
  "news_raw": [
@@ -1749,7 +1520,7 @@
   },
   {
    "id": 30033,
-   "title": "元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
+   "title": "来源：微信小程序「晓事儿」｜元旦起进口关税调整：非单焦人工晶状体暂定2%，燃料电池气体扩散层降至5%",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：2027年1月1日起，936项商品将适用低于最惠国税率的进口暂定税率。除单焦外的人工晶状体新增2%的暂定税率，燃料电池用气体扩散层由9%降至5%；部分成熟工业品则取消进口优惠。这份清单真正改变的是具体货物的进口税费。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 93.0,
    "category": "时政",
@@ -1785,7 +1556,7 @@
   },
   {
    "id": 30050,
-   "title": "来源：微信小程序「晓事儿」｜2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
+   "title": "2025年GDP最终核实仍增5.0%：建筑业降幅扩大，住宿餐饮增速上修",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：国家统计局12月28日公布2025年GDP最终核实结果，实际增速仍为5.0%，现价总量较初步核算减少1306亿元。两次统计描画出的产业冷热却有区别：建筑业降幅更大，住宿餐饮业增速更高，房地产业由微增改为微降。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 92.0,
    "category": "财经",
@@ -1940,5 +1711,120 @@
    "source": "日知录"
   }
  ],
- "xwlb_raw": []
+ "xwlb_raw": [
+  {
+   "id": "xwlb-0",
+   "title": "【我们的2026】于细微处暖民生",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-1",
+   "title": "李强分别会见泰国总理、越南总理、老挝总理",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-2",
+   "title": "李强分别会见缅甸总统、柬埔寨首相",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-3",
+   "title": "十四届全国人大常委会第二十六次会议举行第二次全体会议",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-4",
+   "title": "赵乐际同全国人大常委会会议列席代表座谈",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-5",
+   "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-6",
+   "title": "中央军委表彰全军军事训练先进单位和先进个人",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-7",
+   "title": "我国将延续并优化实施财政金融协同促内需政策“组合拳”",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-8",
+   "title": "2026年我国航天发射次数创历史新高",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-9",
+   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-10",
+   "title": "国内联播快讯",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-11",
+   "title": "元旦食品安全专项抽检显示节日热销食品安全状况总体稳定",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-12",
+   "title": "两项出入境便利新政发布",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-13",
+   "title": "西藏装机规模最大的风电基地一期项目全容量并网发电",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-14",
+   "title": "总台《2027年春节联欢晚会》分会场发布",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-15",
+   "title": "古巴宣布与美国断交 称绝不放弃自卫权 多国政府与国际组织反对美国对古巴发动军事行动",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-16",
+   "title": "国际联播快讯",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-17",
+   "title": "普京称将调查俄导弹因技术故障误入芬兰",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "xwlb-18",
+   "title": "伊朗称两艘油轮在霍尔木兹海峡触雷爆炸",
+   "source": "新闻联播",
+   "date": "2026-12-29"
+  }
+ ]
 }

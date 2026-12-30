@@ -1,17 +1,30 @@
 {
  "dates": [
   {
+   "date": "2026-12-30",
+   "title": "",
+   "mood": 0,
+   "mood_level": "中性",
+   "news_total": 0,
+   "xwlb_total": 0,
+   "total_money": 3679.66,
+   "total_earn": -812.0,
+   "today_income": -42.47,
+   "today_income_rate": -1.15,
+   "generated_at": "2026-12-30T04:58:16"
+  },
+  {
    "date": "2026-12-29",
    "title": "12月29日日知录-古巴宣布与美国断交：安理会将紧急开会",
-   "mood": 16.3,
-   "mood_level": "温和偏多",
+   "mood": 9.6,
+   "mood_level": "中性",
    "news_total": 19,
-   "xwlb_total": 0,
-   "total_money": 3629.67,
-   "total_earn": -811.98,
-   "today_income": 13.64,
-   "today_income_rate": 0.38,
-   "generated_at": "2026-12-29T05:57:09"
+   "xwlb_total": 19,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-30T04:57:59"
   },
   {
    "date": "2026-12-28",
@@ -1873,6 +1886,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-29",
- "updated_at": "2026-12-29T13:12:03"
+ "latest": "2026-12-30",
+ "updated_at": "2026-12-30T04:58:17"
 }

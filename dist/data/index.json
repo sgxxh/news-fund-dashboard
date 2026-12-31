@@ -1,17 +1,30 @@
 {
  "dates": [
   {
-   "date": "2026-12-30",
-   "title": "",
-   "mood": 0,
+   "date": "2026-12-31",
+   "title": "12月31日日知录-12月制造业PMI为49.5：生产走强，订单走弱",
+   "mood": 3.6,
    "mood_level": "中性",
-   "news_total": 0,
+   "news_total": 20,
    "xwlb_total": 0,
-   "total_money": 3653.52,
-   "total_earn": -838.14,
-   "today_income": -26.13,
-   "today_income_rate": -0.71,
-   "generated_at": "2026-12-30T04:58:16"
+   "total_money": 3703.52,
+   "total_earn": -838.15,
+   "today_income": -16.0,
+   "today_income_rate": -0.43,
+   "generated_at": "2026-12-31T05:01:33"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "12月30日日知录-明年国补调整：新购新能源车最高补1.3万元，适老用品入列",
+   "mood": 7.3,
+   "mood_level": "中性",
+   "news_total": 20,
+   "xwlb_total": 24,
+   "total_money": 0,
+   "total_earn": 0,
+   "today_income": 0,
+   "today_income_rate": 0,
+   "generated_at": "2026-12-31T05:00:41"
   },
   {
    "date": "2026-12-29",
@@ -1886,6 +1899,6 @@
    "generated_at": "2026-08-09T20:12:59"
   }
  ],
- "latest": "2026-12-30",
- "updated_at": "2026-12-30T12:24:53"
+ "latest": "2026-12-31",
+ "updated_at": "2026-12-31T05:01:33"
 }

@@ -7,10 +7,10 @@
    "mood_level": "中性",
    "news_total": 20,
    "xwlb_total": 0,
-   "total_money": 3703.52,
-   "total_earn": -838.15,
-   "today_income": -10.85,
-   "today_income_rate": -0.29,
+   "total_money": 3696.17,
+   "total_earn": -845.49,
+   "today_income": -10.06,
+   "today_income_rate": -0.27,
    "generated_at": "2026-12-31T05:01:33"
   },
   {
@@ -1900,5 +1900,5 @@
   }
  ],
  "latest": "2026-12-31",
- "updated_at": "2026-12-31T08:43:04"
+ "updated_at": "2026-12-31T12:47:06"
 }

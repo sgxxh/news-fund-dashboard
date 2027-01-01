@@ -4,9 +4,9 @@
    "key": "2026-W53",
    "label": "周报",
    "date_from": "2026-12-28",
-   "date_to": "2026-12-31",
-   "days": 4,
-   "avg_mood": 6.0,
+   "date_to": "2027-01-01",
+   "days": 5,
+   "avg_mood": 4.7,
    "news_total": 77
   },
   {
@@ -228,6 +228,15 @@
  ],
  "month": [
   {
+   "key": "2027-01",
+   "label": "月报",
+   "date_from": "2027-01-01",
+   "date_to": "2027-01-01",
+   "days": 1,
+   "avg_mood": 0.0,
+   "news_total": 0
+  },
+  {
    "key": "2026-12",
    "label": "月报",
    "date_from": "2026-12-01",
@@ -283,6 +292,15 @@
   }
  ],
  "quarter": [
+  {
+   "key": "2027-Q1",
+   "label": "季报",
+   "date_from": "2027-01-01",
+   "date_to": "2027-01-01",
+   "days": 1,
+   "avg_mood": 0.0,
+   "news_total": 0
+  },
   {
    "key": "2026-Q4",
    "label": "季报",

@@ -142,7 +142,7 @@
   },
   {
    "date": "2026-12-31",
-   "mood": 3.6
+   "mood": 3.1
   }
  ],
  "keywords": [
@@ -178,7 +178,7 @@
   },
   {
    "word": "平台",
-   "count": 605,
+   "count": 606,
    "weight": 0.254
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "word": "国家",
-   "count": 476,
+   "count": 478,
    "weight": 0.2
   },
   {
@@ -400,24 +400,24 @@
  "sectors": [
   {
    "sector": "中证A500",
-   "avg_score": 11.6,
+   "avg_score": 12.9,
    "max_score": 32.5,
    "min_score": 0.0,
-   "news_count": 45
+   "news_count": 35
   },
   {
    "sector": "中证红利低波",
-   "avg_score": 11.3,
+   "avg_score": 11.7,
    "max_score": 40.5,
    "min_score": 0.0,
-   "news_count": 25
+   "news_count": 21
   },
   {
    "sector": "PCB",
-   "avg_score": 4.8,
+   "avg_score": 8.9,
    "max_score": 39.3,
-   "min_score": -15.9,
-   "news_count": 25
+   "min_score": 0.0,
+   "news_count": 18
   },
   {
    "sector": "固收+",
@@ -435,10 +435,10 @@
   },
   {
    "sector": "纳斯达克100",
-   "avg_score": -7.2,
+   "avg_score": -0.1,
    "max_score": 11.2,
-   "min_score": -42.6,
-   "news_count": 17
+   "min_score": -11.7,
+   "news_count": 14
   }
  ],
  "nav_series": [
@@ -471,12 +471,6 @@
    "total": 3565.62,
    "earn": -825.99,
    "today_income": -17.17
-  },
-  {
-   "date": "2026-12-31",
-   "total": 3703.52,
-   "earn": -838.15,
-   "today_income": -16.0
   }
  ],
  "holding_change": [
@@ -484,51 +478,51 @@
    "code": "021000",
    "name": "南方纳斯达克100指数发起(QDII)I",
    "sector": "纳斯达克100",
-   "money": 2174.24,
-   "weight": 58.71,
-   "earn_pct": -5.47,
-   "money_delta": 407.28,
-   "earn_pct_delta": 1.53
+   "money": 2043.35,
+   "weight": 57.31,
+   "earn_pct": -4.96,
+   "money_delta": 276.39,
+   "earn_pct_delta": 2.04
   },
   {
    "code": "720001",
    "name": "财通价值动量混合A",
    "sector": "PCB",
-   "money": 757.96,
-   "weight": 20.47,
-   "earn_pct": -47.86,
-   "money_delta": -127.57,
-   "earn_pct_delta": -8.77
+   "money": 748.04,
+   "weight": 20.98,
+   "earn_pct": -48.54,
+   "money_delta": -137.49,
+   "earn_pct_delta": -9.45
   },
   {
    "code": "019671",
    "name": "广发港股创新药ETF联接(QDII)C",
    "sector": "港股创新药",
-   "money": 287.63,
-   "weight": 7.77,
-   "earn_pct": -4.12,
-   "money_delta": 1.47,
-   "earn_pct_delta": 0.49
+   "money": 293.87,
+   "weight": 8.24,
+   "earn_pct": -2.04,
+   "money_delta": 7.71,
+   "earn_pct_delta": 2.57
   },
   {
    "code": "007466",
    "name": "华泰柏瑞中证红利低波动ETF联接A",
    "sector": "中证红利低波",
-   "money": 259.41,
-   "weight": 7.0,
-   "earn_pct": 5.35,
-   "money_delta": 4.4,
-   "earn_pct_delta": 2.1
+   "money": 254.98,
+   "weight": 7.15,
+   "earn_pct": 3.55,
+   "money_delta": -0.03,
+   "earn_pct_delta": 0.3
   },
   {
    "code": "000143",
    "name": "鹏华双债加利债券A",
    "sector": "固收+",
-   "money": 224.28,
-   "weight": 6.06,
-   "earn_pct": -7.15,
-   "money_delta": -3.01,
-   "earn_pct_delta": -1.25
+   "money": 225.38,
+   "weight": 6.32,
+   "earn_pct": -6.69,
+   "money_delta": -1.91,
+   "earn_pct_delta": -0.79
   },
   {
    "code": "022459",
@@ -545,67 +539,65 @@
   {
    "name": "鹏华双债加利债券A",
    "dominant": "持有偏乐观",
-   "days": 6,
-   "total_days": 6,
+   "days": 5,
+   "total_days": 5,
    "ratio": 100,
    "detail": {
-    "持有偏乐观": 6
-   }
-  },
-  {
-   "name": "华泰柏瑞中证红利低波动ETF联接A",
-   "dominant": "持有偏乐观",
-   "days": 5,
-   "total_days": 6,
-   "ratio": 83,
-   "detail": {
-    "持有偏乐观": 5,
-    "可考虑加仓": 1
-   }
-  },
-  {
-   "name": "易方达中证A500ETF联接A",
-   "dominant": "零头持仓·可并入同类",
-   "days": 5,
-   "total_days": 6,
-   "ratio": 83,
-   "detail": {
-    "维持观望": 1,
-    "零头持仓·可并入同类": 5
+    "持有偏乐观": 5
    }
   },
   {
    "name": "南方纳斯达克100指数发起(QDII)I",
    "dominant": "持有偏谨慎",
    "days": 5,
-   "total_days": 6,
-   "ratio": 83,
+   "total_days": 5,
+   "ratio": 100,
    "detail": {
-    "持有偏谨慎": 5,
-    "建议减仓": 1
+    "持有偏谨慎": 5
    }
   },
   {
-   "name": "广发港股创新药ETF联接(QDII)C",
+   "name": "华泰柏瑞中证红利低波动ETF联接A",
    "dominant": "持有偏乐观",
    "days": 4,
-   "total_days": 6,
-   "ratio": 67,
+   "total_days": 5,
+   "ratio": 80,
    "detail": {
     "持有偏乐观": 4,
-    "维持观望": 2
+    "可考虑加仓": 1
+   }
+  },
+  {
+   "name": "易方达中证A500ETF联接A",
+   "dominant": "零头持仓·可并入同类",
+   "days": 4,
+   "total_days": 5,
+   "ratio": 80,
+   "detail": {
+    "维持观望": 1,
+    "零头持仓·可并入同类": 4
    }
   },
   {
    "name": "财通价值动量混合A",
    "dominant": "维持观望",
    "days": 4,
-   "total_days": 6,
-   "ratio": 67,
+   "total_days": 5,
+   "ratio": 80,
    "detail": {
     "维持观望": 4,
-    "持有偏乐观": 1,
-    "持有偏谨慎": 1
+    "持有偏乐观": 1
+   }
+  },
+  {
+   "name": "广发港股创新药ETF联接(QDII)C",
+   "dominant": "持有偏乐观",
+   "days": 3,
+   "total_days": 5,
+   "ratio": 60,
+   "detail": {
+    "持有偏乐观": 3,
+    "维持观望": 2
    }
   }
  ],
@@ -753,8 +745,8 @@
  ],
  "stats": {
   "news_total": 529,
-  "xwlb_total": 500
+  "xwlb_total": 521
  },
- "generated_at": "2026-12-31T05:01:33",
+ "generated_at": "2027-01-01T05:24:39",
  "type_label": "月报"
 }

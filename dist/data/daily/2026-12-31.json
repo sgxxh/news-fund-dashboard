@@ -1,154 +1,13 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T05:01:33",
+ "generated_at": "2027-01-01T05:24:18",
  "session": "auto",
  "digest_title": "12月31日日知录-12月制造业PMI为49.5：生产走强，订单走弱",
  "funds": {
-  "ok": true,
-  "reason": "",
-  "summary": {
-   "hold_cost": 4541.67,
-   "today_income": -10.06,
-   "today_income_rate": -0.27,
-   "total_money": 3696.17,
-   "total_earn": -845.49,
-   "count": 6,
-   "total_earn_pct": -18.62
-  },
-  "holdings": [
-   {
-    "account": "默认",
-    "fund_id": "23918",
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "money": 2159.07,
-    "earn": -141.05,
-    "earn_pct": -6.13,
-    "share": 1017.71,
-    "cost": 2.2601,
-    "category": 3,
-    "nav": 2.1215,
-    "day_pct": -0.7,
-    "nav_date": "2026-12-31",
-    "est_pct": -0.7,
-    "est_date": "2026-12-30",
-    "year_pct": 4.28,
-    "sector": "纳斯达克100",
-    "sector_pct": -0.72,
-    "market_type": "us",
-    "weight": 58.41
-   },
-   {
-    "account": "默认",
-    "fund_id": "138",
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "money": 757.96,
-    "earn": -695.79,
-    "earn_pct": -47.86,
-    "share": 98.13,
-    "cost": 14.8145,
-    "category": 1,
-    "nav": 7.724,
-    "day_pct": 0.0,
-    "nav_date": "2026-12-31",
-    "est_pct": 0.0,
-    "est_date": "2026-12-31",
-    "year_pct": -6.1,
-    "sector": "PCB",
-    "sector_pct": 0.28,
-    "market_type": "ch",
-    "weight": 20.51
-   },
-   {
-    "account": "默认",
-    "fund_id": "22504",
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "money": 294.32,
-    "earn": -5.68,
-    "earn_pct": -1.89,
-    "share": 222.85,
-    "cost": 1.34619699,
-    "category": 6,
-    "nav": 1.3207,
-    "day_pct": 2.32,
-    "nav_date": "2026-12-31",
-    "est_pct": 2.32,
-    "est_date": "2026-12-31",
-    "year_pct": 2.88,
-    "sector": "港股创新药",
-    "sector_pct": 2.51,
-    "market_type": "hk",
-    "weight": 7.96
-   },
-   {
-    "account": "默认",
-    "fund_id": "5773",
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波动ETF联接A",
-    "money": 259.41,
-    "earn": 13.17,
-    "earn_pct": 5.35,
-    "share": 150.67,
-    "cost": 1.6342938,
-    "category": 3,
-    "nav": 1.7217,
-    "day_pct": 1.03,
-    "nav_date": "2026-12-30",
-    "est_pct": -1.05,
-    "est_date": "2026-12-31",
-    "year_pct": 7.76,
-    "sector": "中证红利低波",
-    "sector_pct": -1.05,
-    "market_type": "ch",
-    "weight": 7.02
-   },
-   {
-    "account": "默认",
-    "fund_id": "11353",
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "money": 225.41,
-    "earn": -16.14,
-    "earn_pct": -6.68,
-    "share": 109.78,
-    "cost": 2.20030971,
-    "category": 2,
-    "nav": 2.0533,
-    "day_pct": 0.5,
-    "nav_date": "2026-12-31",
-    "est_pct": 0.5,
-    "est_date": "2026-12-31",
-    "year_pct": -1.35,
-    "sector": "固收+",
-    "sector_pct": 0.13,
-    "market_type": "ch",
-    "weight": 6.1
-   },
-   {
-    "account": "默认",
-    "fund_id": "25645",
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "money": 0.0,
-    "earn": 0.0,
-    "earn_pct": 0.0,
-    "share": 0.0,
-    "cost": 1.2549,
-    "category": 3,
-    "nav": 1.065,
-    "day_pct": 0.78,
-    "nav_date": "2026-12-30",
-    "est_pct": 1.28,
-    "est_date": "2026-12-31",
-    "year_pct": -13.48,
-    "sector": "中证A500",
-    "sector_pct": 1.28,
-    "market_type": "ch",
-    "weight": 0.0
-   }
-  ],
+  "ok": false,
+  "reason": "HISTORICAL_NO_SNAPSHOT",
+  "summary": {},
+  "holdings": [],
   "index": []
  },
  "analysis": {
@@ -170,8 +29,8 @@
    },
    {
     "word": "平台",
-    "count": 44,
-    "weight": 0.494
+    "count": 45,
+    "weight": 0.506
    },
    {
     "word": "信息",
@@ -194,14 +53,19 @@
     "weight": 0.315
    },
    {
+    "word": "国家",
+    "count": 27,
+    "weight": 0.303
+   },
+   {
     "word": "实际",
     "count": 25,
     "weight": 0.281
    },
    {
-    "word": "国家",
-    "count": 25,
-    "weight": 0.281
+    "word": "补贴",
+    "count": 23,
+    "weight": 0.258
    },
    {
     "word": "核心",
@@ -210,11 +74,6 @@
    },
    {
     "word": "口径",
-    "count": 22,
-    "weight": 0.247
-   },
-   {
-    "word": "补贴",
     "count": 22,
     "weight": 0.247
    },
@@ -454,365 +313,19 @@
     "weight": 0.09
    }
   ],
-  "market_mood": 3.6,
+  "market_mood": 3.1,
   "market_mood_level": "中性",
-  "sector_impacts": {
-   "PCB": {
-    "sector": "PCB",
-    "news_count": 7,
-    "score": -15.9,
-    "level": "温和偏空",
-    "drivers": [
-     {
-      "title": "美联储纪要释放加息信号：几乎所有与会者预计还需继续加息",
-      "sentiment": -7,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "支持",
-       "关税",
-       "通胀"
-      ]
-     },
-     {
-      "title": "话题| App年度报告刷屏：点得最多的，未必是你最在乎的",
-      "sentiment": -3,
-      "heat": 96.0,
-      "hits": [
-       "调查",
-       "限制"
-      ]
-     },
-     {
-      "title": "两件年末钱袋子里的事：2026育儿补贴今晚截止，明年个税扣除应及时确认",
-      "sentiment": 3,
-      "heat": 95.0,
-      "hits": [
-       "减税",
-       "开放"
-      ]
-     },
-     {
-      "title": "市场监管总局发布外卖补贴十条：不得强迫商家参加、转嫁补贴成本",
-      "sentiment": 1,
-      "heat": 98.0,
-      "hits": [
-       "订单"
-      ]
-     }
-    ]
-   },
-   "中证A500": {
-    "sector": "中证A500",
-    "news_count": 10,
-    "score": 5.2,
-    "level": "中性",
-    "drivers": [
-     {
-      "title": "美联储纪要释放加息信号：几乎所有与会者预计还需继续加息",
-      "sentiment": -7,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "支持",
-       "关税",
-       "通胀"
-      ]
-     },
-     {
-      "title": "12月制造业PMI微升至49.5：生产加快，新订单反而走弱",
-      "sentiment": 6,
-      "heat": 98.0,
-      "hits": [
-       "加快",
-       "回暖",
-       "景气",
-       "订单"
-      ]
-     },
-     {
-      "title": "话题| App年度报告刷屏：点得最多的，未必是你最在乎的",
-      "sentiment": -3,
-      "heat": 96.0,
-      "hits": [
-       "调查",
-       "限制"
-      ]
-     },
-     {
-      "title": "两件年末钱袋子里的事：2026育儿补贴今晚截止，明年个税扣除应及时确认",
-      "sentiment": 3,
-      "heat": 95.0,
-      "hits": [
-       "减税",
-       "开放"
-      ]
-     }
-    ]
-   },
-   "中证红利低波": {
-    "sector": "中证红利低波",
-    "news_count": 4,
-    "score": 9.0,
-    "level": "中性",
-    "drivers": [
-     {
-      "title": "国家能源局：2030年抽水蓄能装机目标1.6亿千瓦，重点布局8小时以上项目",
-      "sentiment": 3,
-      "heat": 95.0,
-      "hits": [
-       "投产",
-       "订单",
-       "充足",
-       "紧张"
-      ]
-     },
-     {
-      "title": "厦门通报“鲸鱼”平台涉非法吸存案：30人被采取强制措施，App明天关闭",
-      "sentiment": -1,
-      "heat": 96.0,
-      "hits": [
-       "风险"
-      ]
-     },
-     {
-      "title": "元旦起新能源车船税调整：插混、增程旧车也要缴，纯电乘用车不征",
-      "sentiment": 0,
-      "heat": 95.0,
-      "hits": []
-     },
-     {
-      "title": "外汇局公布前三季度经常账户顺差4.54万亿：货物贸易顺差超6万亿",
-      "sentiment": 0,
-      "heat": 94.0,
-      "hits": []
-     }
-    ]
-   },
-   "固收+": {
-    "sector": "固收+",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "港股创新药": {
-    "sector": "港股创新药",
-    "news_count": 0,
-    "score": 0.0,
-    "level": "中性",
-    "drivers": []
-   },
-   "纳斯达克100": {
-    "sector": "纳斯达克100",
-    "news_count": 3,
-    "score": -42.6,
-    "level": "偏空",
-    "drivers": [
-     {
-      "title": "美联储纪要释放加息信号：几乎所有与会者预计还需继续加息",
-      "sentiment": -7,
-      "heat": 98.0,
-      "hits": [
-       "增长",
-       "支持",
-       "关税",
-       "通胀"
-      ]
-     },
-     {
-      "title": "来源：微信小程序「晓事儿」｜纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
-      "sentiment": -1,
-      "heat": 96.0,
-      "hits": [
-       "支持",
-       "冲突"
-      ]
-     },
-     {
-      "title": "俄乌首日各移交350名被俘人员：俄方称1月或在阿联酋重启谈判",
-      "sentiment": 1,
-      "heat": 96.0,
-      "hits": [
-       "合作"
-      ]
-     }
-    ]
-   }
-  },
-  "advices": [
-   {
-    "code": "007466",
-    "name": "华泰柏瑞中证红利低波动ETF联接A",
-    "sector": "中证红利低波",
-    "weight": 7.0,
-    "tiny": false,
-    "earn_pct": 5.35,
-    "day_pct": 1.03,
-    "year_pct": 7.76,
-    "news_score": 9.0,
-    "news_count": 4,
-    "news_level": "中性",
-    "momentum": 27.6,
-    "deviation": 58.0,
-    "total_score": 24.4,
-    "action": "持有偏乐观",
-    "reason": "板块命中 4 条相关新闻，消息面中性；中期动量向上；仓位占比 7.0% 偏低"
-   },
-   {
-    "code": "019671",
-    "name": "广发港股创新药ETF联接(QDII)C",
-    "sector": "港股创新药",
-    "weight": 7.77,
-    "tiny": false,
-    "earn_pct": -4.12,
-    "day_pct": 0.3,
-    "year_pct": 2.88,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": 9.7,
-    "deviation": 53.4,
-    "total_score": 13.6,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 7.8% 偏低"
-   },
-   {
-    "code": "000143",
-    "name": "鹏华双债加利债券A",
-    "sector": "固收+",
-    "weight": 6.06,
-    "tiny": false,
-    "earn_pct": -7.15,
-    "day_pct": 0.12,
-    "year_pct": -1.35,
-    "news_score": 0.0,
-    "news_count": 0,
-    "news_level": "中性",
-    "momentum": -1.9,
-    "deviation": 63.6,
-    "total_score": 12.1,
-    "action": "持有偏乐观",
-    "reason": "当日无直接相关新闻，消息面中性；动量中性；仓位占比 6.1% 偏低"
-   },
-   {
-    "code": "022459",
-    "name": "易方达中证A500ETF联接A",
-    "sector": "中证A500",
-    "weight": 0.0,
-    "tiny": true,
-    "earn_pct": 0.0,
-    "day_pct": 0.78,
-    "year_pct": -13.48,
-    "news_score": 5.2,
-    "news_count": 10,
-    "news_level": "中性",
-    "momentum": -21.9,
-    "deviation": 0.0,
-    "total_score": -4.0,
-    "action": "零头持仓·可并入同类",
-    "reason": "仅占 0.00%，属尾数份额；板块消息面中性，建议与同标的主份额合并管理，单独调仓意义不大"
-   },
-   {
-    "code": "720001",
-    "name": "财通价值动量混合A",
-    "sector": "PCB",
-    "weight": 20.47,
-    "tiny": false,
-    "earn_pct": -47.86,
-    "day_pct": -2.22,
-    "year_pct": -6.1,
-    "news_score": -15.9,
-    "news_count": 7,
-    "news_level": "温和偏空",
-    "momentum": -32.9,
-    "deviation": -22.8,
-    "total_score": -22.4,
-    "action": "持有偏谨慎",
-    "reason": "板块命中 7 条相关新闻，消息面温和偏空；中期动量走弱；浮亏 -47.9%，关注补仓成本"
-   },
-   {
-    "code": "021000",
-    "name": "南方纳斯达克100指数发起(QDII)I",
-    "sector": "纳斯达克100",
-    "weight": 58.71,
-    "tiny": false,
-    "earn_pct": -5.47,
-    "day_pct": -0.6,
-    "year_pct": 4.28,
-    "news_score": -42.6,
-    "news_count": 3,
-    "news_level": "偏空",
-    "momentum": 4.0,
-    "deviation": -100,
-    "total_score": -40.1,
-    "action": "建议减仓",
-    "reason": "板块命中 3 条相关新闻，消息面偏空；动量中性；仓位占比 58.7% 偏集中"
-   }
-  ],
-  "forecast": [
-   {
-    "sector": "中证红利低波",
-    "bias": "偏多震荡",
-    "prob": 55,
-    "confidence": "中",
-    "news_count": 4,
-    "blend": 15.5,
-    "note": "消息面 +9 / 中期动量 +25"
-   },
-   {
-    "sector": "港股创新药",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": 3.8,
-    "note": "消息面 +0 / 中期动量 +10"
-   },
-   {
-    "sector": "固收+",
-    "bias": "区间震荡",
-    "prob": 55,
-    "confidence": "低",
-    "news_count": 0,
-    "blend": -1.8,
-    "note": "消息面 +0 / 中期动量 -4"
-   },
-   {
-    "sector": "中证A500",
-    "bias": "偏空震荡",
-    "prob": 54,
-    "confidence": "高",
-    "news_count": 10,
-    "blend": -13.7,
-    "note": "消息面 +5 / 中期动量 -42"
-   },
-   {
-    "sector": "PCB",
-    "bias": "偏空震荡",
-    "prob": 55,
-    "confidence": "高",
-    "news_count": 7,
-    "blend": -17.6,
-    "note": "消息面 -16 / 中期动量 -20"
-   },
-   {
-    "sector": "纳斯达克100",
-    "bias": "偏空震荡",
-    "prob": 56,
-    "confidence": "中",
-    "news_count": 3,
-    "blend": -19.9,
-    "note": "消息面 -43 / 中期动量 +14"
-   }
-  ],
+  "sector_impacts": {},
+  "advices": [],
+  "forecast": [],
   "category_dist": {
    "财经": 6,
    "时政": 7,
    "纪事": 1,
    "话题": 1,
    "社会": 3,
-   "科技": 2
+   "科技": 2,
+   "新闻联播": 21
   },
   "top_news": [
    {
@@ -1013,7 +526,7 @@
    },
    {
     "id": 30126,
-    "title": "来源：微信小程序「晓事儿」｜纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
+    "title": "纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：各国的分歧不可能因为有了联合国就消失。联合国的价值，是让彼此有分歧的国家仍有一张桌子坐下来，还有事情可以共同去做。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "纪事",
     "heat": 96.0,
@@ -1271,7 +784,7 @@
    },
    {
     "id": 30126,
-    "title": "来源：微信小程序「晓事儿」｜纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
+    "title": "纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：各国的分歧不可能因为有了联合国就消失。联合国的价值，是让彼此有分歧的国家仍有一张桌子坐下来，还有事情可以共同去做。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "纪事",
     "heat": 96.0,
@@ -1379,7 +892,7 @@
    },
    {
     "id": 30120,
-    "title": "元旦起新能源车船税调整：插混、增程旧车也要缴，纯电乘用车不征",
+    "title": "来源：微信小程序「晓事儿」｜元旦起新能源车船税调整：插混、增程旧车也要缴，纯电乘用车不征",
     "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：三部门2026年7月已公布的车船税公告明日起实施：取消节能汽车减半征税及纯电商用车、插混增程汽车、燃料电池商用车免税。此前已购上述车辆也按规定缴税；纯电动乘用车和燃料电池乘用车不在征税范围。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
     "category": "时政",
     "heat": 95.0,
@@ -1679,15 +1192,300 @@
     "publish_time": "2026-12-31T08:43:42",
     "source": "日知录",
     "story_len": 644
+   },
+   {
+    "id": "xwlb-0",
+    "title": "国家主席习近平发表二〇二七年新年贺词",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-1",
+    "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-2",
+    "title": "央视快评：辉煌靠实干铸就",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-3",
+    "title": "新年戏曲晚会在京举行",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-4",
+    "title": "习近平致信祝贺中国国际电视台开播10周年强调 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 1,
+    "sent_hits": [
+     "创新"
+    ],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-5",
+    "title": "央视快评：为深化文明交流互鉴 推动构建人类命运共同体作出新贡献",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-6",
+    "title": "习近平签署国家主席令",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-7",
+    "title": "中俄两国元首互致新年贺电 中俄两国总理互致新年贺电",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-8",
+    "title": "应习近平邀请 刚果（布）总统将访华",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-9",
+    "title": "李强主持召开国务院常务会议",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-10",
+    "title": "十四届全国人大常委会第二十六次会议在京闭幕 决定十四届全国人大五次会议2027年3月5日在北京召开",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-11",
+    "title": "全国政协主席会议建议明年3月4日召开全国政协十四届五次会议",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-12",
+    "title": "人民日报社论：用新的奋斗书写新的华章——元旦献词",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-13",
+    "title": "各地装扮一新迎新年",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-14",
+    "title": "元旦假期交通出行以短途为主",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-15",
+    "title": "元旦假期总台节目精彩纷呈",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-16",
+    "title": "2027年1月1日起一批国家标准将实施",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-17",
+    "title": "我国制造业景气水平持续回升",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 2,
+    "sent_hits": [
+     "景气"
+    ],
+    "sectors": [
+     {
+      "sector": "中证A500",
+      "hits": [
+       "制造业"
+      ],
+      "n": 1
+     }
+    ],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-18",
+    "title": "《外卖平台补贴行为规范十条》公布",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-19",
+    "title": "中国向加沙地带提供新一批人道主义援助",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
+   },
+   {
+    "id": "xwlb-20",
+    "title": "俄乌第二轮临时停火今天生效",
+    "summary": "",
+    "category": "新闻联播",
+    "heat": 70,
+    "sentiment": 0,
+    "sent_hits": [],
+    "sectors": [],
+    "publish_time": "",
+    "source": "新闻联播",
+    "story_len": 0
    }
   ],
   "stats": {
    "news_total": 20,
-   "xwlb_total": 0,
-   "scored_total": 20,
-   "pos": 8,
+   "xwlb_total": 21,
+   "scored_total": 41,
+   "pos": 10,
    "neg": 6,
-   "neutral": 6
+   "neutral": 25
   }
  },
  "news_raw": [
@@ -1729,7 +1527,7 @@
   },
   {
    "id": 30126,
-   "title": "来源：微信小程序「晓事儿」｜纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
+   "title": "纪事| 古特雷斯今日卸任：65年来首次代理交接，联合国不能停摆",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：各国的分歧不可能因为有了联合国就消失。联合国的价值，是让彼此有分歧的国家仍有一张桌子坐下来，还有事情可以共同去做。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 96.0,
    "category": "纪事",
@@ -1777,7 +1575,7 @@
   },
   {
    "id": 30120,
-   "title": "元旦起新能源车船税调整：插混、增程旧车也要缴，纯电乘用车不征",
+   "title": "来源：微信小程序「晓事儿」｜元旦起新能源车船税调整：插混、增程旧车也要缴，纯电乘用车不征",
    "summary": "据微信小程序「晓事儿」整理，本条新闻的核心信息是：三部门2026年7月已公布的车船税公告明日起实施：取消节能汽车减半征税及纯电商用车、插混增程汽车、燃料电池商用车免税。此前已购上述车辆也按规定缴税；纯电动乘用车和燃料电池乘用车不在征税范围。\n\n版权内容来自微信小程序「晓事儿」。正常展示、引用或转载时，必须注明来源。未经授权禁止转载、复制、改编或用于商业用途。\n来源：微信小程序「晓事儿」",
    "heat": 95.0,
    "category": "时政",
@@ -1932,5 +1730,132 @@
    "source": "日知录"
   }
  ],
- "xwlb_raw": []
+ "xwlb_raw": [
+  {
+   "id": "xwlb-0",
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-1",
+   "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-2",
+   "title": "央视快评：辉煌靠实干铸就",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-3",
+   "title": "新年戏曲晚会在京举行",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-4",
+   "title": "习近平致信祝贺中国国际电视台开播10周年强调 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-5",
+   "title": "央视快评：为深化文明交流互鉴 推动构建人类命运共同体作出新贡献",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-6",
+   "title": "习近平签署国家主席令",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-7",
+   "title": "中俄两国元首互致新年贺电 中俄两国总理互致新年贺电",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-8",
+   "title": "应习近平邀请 刚果（布）总统将访华",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-9",
+   "title": "李强主持召开国务院常务会议",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-10",
+   "title": "十四届全国人大常委会第二十六次会议在京闭幕 决定十四届全国人大五次会议2027年3月5日在北京召开",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-11",
+   "title": "全国政协主席会议建议明年3月4日召开全国政协十四届五次会议",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-12",
+   "title": "人民日报社论：用新的奋斗书写新的华章——元旦献词",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-13",
+   "title": "各地装扮一新迎新年",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-14",
+   "title": "元旦假期交通出行以短途为主",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-15",
+   "title": "元旦假期总台节目精彩纷呈",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-16",
+   "title": "2027年1月1日起一批国家标准将实施",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-17",
+   "title": "我国制造业景气水平持续回升",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-18",
+   "title": "《外卖平台补贴行为规范十条》公布",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-19",
+   "title": "中国向加沙地带提供新一批人道主义援助",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xwlb-20",
+   "title": "俄乌第二轮临时停火今天生效",
+   "source": "新闻联播",
+   "date": "2026-12-31"
+  }
+ ]
 }
